@@ -1,5 +1,62 @@
 [
   {
+    "id": "https://www.cio.com/article/4254285/ai로-코딩-시간은-줄었는데-외주비는-그대로-견적서의.html",
+    "platform": "CIO",
+    "title": "칼럼 | AI로 코딩 시간은 줄었는데 외주비는 그대로? 견적서의 검토·검증 비용부터 보라",
+    "lang": "ko",
+    "author": {
+      "name": "CIO 코리아",
+      "handle": "@CIO_KR",
+      "avatar_color": "#E51937",
+      "avatar_url": null
+    },
+    "content": "칼럼 | AI로 코딩 시간은 줄었는데 외주비는 그대로? 견적서의 검토·검증 비용부터 보라",
+    "summary_ko": "생성형 AI는 기업의 소프트웨어 개발에 대한 기대를 근본적으로 바꿨다. AI 코딩 도구 덕분에 코드를 훨씬 빠르게 작성할 수 있게 되면서, 많은 IT 리더는 외주 개발 비용도 크게 떨어질 것이라고 기대한다. 하지만 개발 파트너가 보내온 월별 청구서를 보면 이야기가 다르다. 코드를 짜는 속도는 크게 빨라졌는데 비용은 제자리다. 이 차이만으로 계약 조건이 잘못됐거나 비용이 부풀려졌다고 판단하기는 어렵다. 소프트웨어 엔지니어링에서 시간과 비용이 드는 일이 달라졌기 때문이다. 코드를 작성하는 데 들던 시간과 비용이 코드를 검토하고 관리하는 데로 옮겨갔다.",
+    "url": "https://www.cio.com/article/4254285/ai로-코딩-시간은-줄었는데-외주비는-그대로-견적서의.html",
+    "image": null,
+    "date": "2026-11-30T02:06:52.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "https://www.cio.com/article/4254278/sap-2년-만에-1만-명-감원-검토-cio가-주목해야-할-이유.html",
+    "platform": "CIO",
+    "title": "SAP, 2년 만에 1만 명 감원 검토…CIO가 주목해야 할 이유",
+    "lang": "ko",
+    "author": {
+      "name": "CIO 코리아",
+      "handle": "@CIO_KR",
+      "avatar_color": "#E51937",
+      "avatar_url": null
+    },
+    "content": "SAP, 2년 만에 1만 명 감원 검토…CIO가 주목해야 할 이유",
+    "summary_ko": "2024년 SAP가 약 1만 개 직무를 대상으로 구조조정을 단행했을 때 경영진은 클라우드 컴퓨팅과 AI에 대비하기 위한 인력 재편이라고 설명했다. 2년 뒤 SAP가 다시 1만 개 일자리를 줄이는 방안을 검토 중이라는 보도가 나왔다. 이번에는 구조조정의 배경이 달라 보인다. 애널리스트들은 이번 구조조정 검토에 AI가 장기적으로 필요한 인력 자체를 줄일 수 있다는 기술 기업들의 인식이 반영됐다고 분석했다.",
+    "url": "https://www.cio.com/article/4254278/sap-2년-만에-1만-명-감원-검토-cio가-주목해야-할-이유.html",
+    "image": null,
+    "date": "2026-11-30T01:56:35.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "https://www.cio.com/article/4254274/gpt-6-2-한도-최대-40-더-빨리-소진-기업-ai-예산에-초과-사용료.html",
+    "platform": "CIO",
+    "title": "GPT-6.2 한도 최대 40% 더 빨리 소진…기업 AI 예산에 ‘초과 사용료’ 변수",
+    "lang": "ko",
+    "author": {
+      "name": "CIO 코리아",
+      "handle": "@CIO_KR",
+      "avatar_color": "#E51937",
+      "avatar_url": null
+    },
+    "content": "GPT-6.2 한도 최대 40% 더 빨리 소진…기업 AI 예산에 ‘초과 사용료’ 변수",
+    "summary_ko": "오픈AI가 GPT-6. 2 아스트라(Astra)와 솔(Sol)의 사용량을 실제보다 적게 집계한 과금 오류를 수정했다. 오픈AI는 이제 같은 작업을 처리해도 구독 요금제에서 제공하는 사용량이 더 많이 차감돼 한도에 최대 40% 더 빨리 도달할 수 있다고 밝혔다. 오픈AI에서 챗GPT와 코덱스를 담당하는 티보 소티오에 따르면 이번 수정은 두 모델 사용자 대부분에게 영향을 미친다. 소티오는 X에 올린 글에서 아스트라 사용자는 지난주보다 40%, 솔 사용자는 25% 더 빨리 요금제 한도에 도달할 것이라고 설명했다. 소티오는 “GPT-6.",
+    "url": "https://www.cio.com/article/4254274/gpt-6-2-한도-최대-40-더-빨리-소진-기업-ai-예산에-초과-사용료.html",
+    "image": null,
+    "date": "2026-11-30T01:55:26.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
     "id": "https://www.cio.com/article/4253851/에이전틱-엔터프라이즈-구축-벤츠-존핸콕-에스티로.html",
     "platform": "CIO",
     "title": "에이전틱 엔터프라이즈를 구축하려면…벤츠·존핸콕·에스티로더 사례로 본 7가지 과제",
@@ -2353,108 +2410,6 @@
     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xk8s6z/betelgeuse_running_qwen_38_flash_next_at_22_toks/",
     "image": "https://external-preview.redd.it/MHBxZnUwMjVuc3loMf6cJBR025efvWrD2XCjAiBgMTC0twf5SvBtR0_E6AIp.png?width=640&crop=smart&auto=webp&s=9df97dd7f80d1a38f8f509937180724668483df1",
     "date": "2026-10-31T12:20:02.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.reddit.com/r/LocalLLaMA/comments/1xjwtrv/fable_5gguf_when/",
-    "platform": "Reddit",
-    "title": "Fable 5.gguf when?",
-    "author": {
-      "name": "/u/speedb0at",
-      "handle": "/u//u/speedb0at",
-      "avatar_color": "#ff4500"
-    },
-    "content": "Fable 5.gguf when?",
-    "summary_ko": "Fable 5.gguf 언제?",
-    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xjwtrv/fable_5gguf_when/",
-    "image": "https://preview.redd.it/r2djpeb0cpyh1.jpeg?width=140&height=140&crop=1:1,smart&auto=webp&s=38d2904991aa2802453493637aeed92cec26782b",
-    "date": "2026-10-31T01:00:26.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.reddit.com/r/singularity/comments/1xjwpz8/real_human_brains_cells_being_used_for_ai/",
-    "platform": "Reddit",
-    "title": "Real human brains cells being used for AI. Exciting times",
-    "author": {
-      "name": "/u/EmotionalGuess9229",
-      "handle": "/u//u/EmotionalGuess9229",
-      "avatar_color": "#ff4500"
-    },
-    "content": "Real human brains cells being used for AI. Exciting times",
-    "summary_ko": "실제 인간 뇌세포가 AI에 사용되고 있다. 신나는 시간",
-    "url": "https://www.reddit.com/r/singularity/comments/1xjwpz8/real_human_brains_cells_being_used_for_ai/",
-    "image": "https://preview.redd.it/50kaz104bpyh1.jpeg?width=640&crop=smart&auto=webp&s=fb116f0e80d9ad31c0b78b615f390c18aed82586",
-    "date": "2026-10-31T00:55:23.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.reddit.com/r/singularity/comments/1xjleej/every_time_i_visit_the_antiai_sub/",
-    "platform": "Reddit",
-    "title": "Every time I visit the antiai sub",
-    "author": {
-      "name": "/u/Lowmax2",
-      "handle": "/u//u/Lowmax2",
-      "avatar_color": "#ff4500"
-    },
-    "content": "Every time I visit the antiai sub",
-    "summary_ko": "안티아이 서브를 방문할 때마다",
-    "url": "https://www.reddit.com/r/singularity/comments/1xjleej/every_time_i_visit_the_antiai_sub/",
-    "image": "https://preview.redd.it/amfwbxmf1nyh1.jpeg?width=640&crop=smart&auto=webp&s=bfef2a56037a04c997fb78d24ef0a108300969da",
-    "date": "2026-10-30T17:17:34.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.reddit.com/r/LocalLLaMA/comments/1xjgfuv/another_reason_to_own_your_own_compute_your/",
-    "platform": "Reddit",
-    "title": "Another reason to own your own compute. Your account may get banned in a sneaky update.",
-    "author": {
-      "name": "/u/Bestlife73",
-      "handle": "/u//u/Bestlife73",
-      "avatar_color": "#ff4500"
-    },
-    "content": "Another reason to own your own compute. Your account may get banned in a sneaky update.",
-    "summary_ko": "자신만의 컴퓨팅을 소유해야 하는 또 다른 이유입니다. 귀하의 계정은 교활한 업데이트로 인해 금지될 수 있습니다.",
-    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xjgfuv/another_reason_to_own_your_own_compute_your/",
-    "image": "https://preview.redd.it/ovexr6k74myh1.jpeg?width=640&crop=smart&auto=webp&s=2ee5767a3630f769802696a08b9be979a8aae2c3",
-    "date": "2026-10-30T14:11:29.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.reddit.com/r/OpenAI/comments/1xjd83r/what_if_everything_leaked_every_photo_every_text/",
-    "platform": "Reddit",
-    "title": "What if everything leaked? Every photo, every text",
-    "author": {
-      "name": "/u/Puzzleheaded-King584",
-      "handle": "/u//u/Puzzleheaded-King584",
-      "avatar_color": "#ff4500"
-    },
-    "content": "What if everything leaked? Every photo, every text",
-    "summary_ko": "다 유출되면 어쩌지? 모든 사진, 모든 텍스트",
-    "url": "https://www.reddit.com/r/OpenAI/comments/1xjd83r/what_if_everything_leaked_every_photo_every_text/",
-    "image": "https://external-preview.redd.it/M3B1dG5ocTBmbHloMYsB9h30dLUhqp2Mvch01t_5NJMyrAd4biEeQGC0XRZG.png?width=320&crop=smart&auto=webp&s=7062de3916307ef35b188598014ea7d669a40dcb",
-    "date": "2026-10-30T11:50:29.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.reddit.com/r/singularity/comments/1xjanx9/dgaf/",
-    "platform": "Reddit",
-    "title": "dgaf?",
-    "author": {
-      "name": "/u/someoneyouulove",
-      "handle": "/u//u/someoneyouulove",
-      "avatar_color": "#ff4500"
-    },
-    "content": "dgaf?",
-    "summary_ko": "ㅋㅋㅋ?",
-    "url": "https://www.reddit.com/r/singularity/comments/1xjanx9/dgaf/",
-    "image": "https://preview.redd.it/t9zriva2pkyh1.png?width=640&crop=smart&auto=webp&s=5979c530b54e7069d0955550f6a15fca3ac1a6b8",
-    "date": "2026-10-30T09:24:58.000Z",
     "likes": 0,
     "comments": 0
   }
