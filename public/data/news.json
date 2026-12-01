@@ -1,5 +1,77 @@
 [
   {
+    "id": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+    "platform": "Hugging Face",
+    "title": "State of Open Source on Hugging Face: Fall 2026",
+    "author": {
+      "name": "Hugging Face Blog",
+      "handle": "@huggingface",
+      "avatar_color": "#FFD21E",
+      "avatar_url": null
+    },
+    "content": "State of Open Source on Hugging Face: Fall 2026",
+    "summary_ko": "Hugging Face 오픈소스 현황: 2026년 가을",
+    "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+    "image": null,
+    "date": "2026-11-30T22:15:02.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/",
+    "platform": "Google",
+    "title": "Bringing climate risk into focus with GenFocal",
+    "author": {
+      "name": "Google Research",
+      "handle": "@GoogleAI",
+      "avatar_color": "#4285F4",
+      "avatar_url": null
+    },
+    "content": "Climate & Sustainability",
+    "summary_ko": "Gen Focal을 통해 기후 위험에 초점을 맞추다",
+    "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/",
+    "image": null,
+    "date": "2026-11-30T19:25:53.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "https://huggingface.co/blog/allenai/olmicro",
+    "platform": "Hugging Face",
+    "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+    "author": {
+      "name": "Hugging Face Blog",
+      "handle": "@huggingface",
+      "avatar_color": "#FFD21E",
+      "avatar_url": null
+    },
+    "content": "Introducing Olmicro: Small, efficient hybrid models built in the open",
+    "summary_ko": "Olmicro 소개: 개방형 환경에 구축된 작고 효율적인 하이브리드 모델",
+    "url": "https://huggingface.co/blog/allenai/olmicro",
+    "image": null,
+    "date": "2026-11-30T16:17:39.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "https://openai.com/business/customer-stories/netomi-2026",
+    "platform": "OpenAI",
+    "title": "Netomi unlocks the agentic web for the enterprise",
+    "author": {
+      "name": "OpenAI News",
+      "handle": "@OpenAI",
+      "avatar_color": "#10A37F",
+      "avatar_url": null
+    },
+    "content": "Netomi’s Agentic Digital Experience Studio uses Open AI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
+    "summary_ko": "Netomi의 Agentic Digital Experience Studio는 Open AI의 최첨단 인텔리전스를 사용하여 각 고객이 탐색할 때 브랜드의 디지털 세계를 형성합니다.",
+    "url": "https://openai.com/business/customer-stories/netomi-2026",
+    "image": null,
+    "date": "2026-11-30T08:00:00.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
     "id": "https://www.cio.com/article/4254285/ai로-코딩-시간은-줄었는데-외주비는-그대로-견적서의.html",
     "platform": "CIO",
     "title": "칼럼 | AI로 코딩 시간은 줄었는데 외주비는 그대로? 견적서의 검토·검증 비용부터 보라",
@@ -53,6 +125,24 @@
     "url": "https://www.cio.com/article/4254274/gpt-6-2-한도-최대-40-더-빨리-소진-기업-ai-예산에-초과-사용료.html",
     "image": null,
     "date": "2026-11-30T01:55:26.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+    "platform": "OpenAI",
+    "title": "People must remain in control of the future",
+    "author": {
+      "name": "OpenAI News",
+      "handle": "@OpenAI",
+      "avatar_color": "#10A37F",
+      "avatar_url": null
+    },
+    "content": "Open AI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+    "summary_ko": "Open AI는 AI의 능력이 향상됨에 따라 사람들이 통제권을 유지할 수 있도록 공유 AI 안전 표준의 출발점을 제안합니다.",
+    "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
+    "image": null,
+    "date": "2026-11-30T00:00:00.000Z",
     "likes": 0,
     "comments": 0
   },
@@ -2359,57 +2449,6 @@
     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xl2tcm/heretic_20_released_model_modification_for/",
     "image": null,
     "date": "2026-11-01T13:16:24.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.reddit.com/r/OpenAI/comments/1xkqzgx/consent_is_key/",
-    "platform": "Reddit",
-    "title": "Consent is key",
-    "author": {
-      "name": "/u/Famous-Garlic3838",
-      "handle": "/u//u/Famous-Garlic3838",
-      "avatar_color": "#ff4500"
-    },
-    "content": "Consent is key",
-    "summary_ko": "동의가 핵심입니다",
-    "url": "https://www.reddit.com/r/OpenAI/comments/1xkqzgx/consent_is_key/",
-    "image": "https://preview.redd.it/z0ae25rgnwyh1.jpeg?width=640&crop=smart&auto=webp&s=75ca79e59b68da9cc5e3a5587902ecb2bf13c8a4",
-    "date": "2026-11-01T01:37:57.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.reddit.com/r/singularity/comments/1xkbjrz/every_time_i_visit_the_antiai_sub_wall_street/",
-    "platform": "Reddit",
-    "title": "Every time I visit the antiai sub [wall street apes edition]",
-    "author": {
-      "name": "/u/RollingMeteors",
-      "handle": "/u//u/RollingMeteors",
-      "avatar_color": "#ff4500"
-    },
-    "content": "Every time I visit the antiai sub [wall street apes edition]",
-    "summary_ko": "안티아이 서브 [월스트리트 유인원 에디션]을 방문할 때마다",
-    "url": "https://www.reddit.com/r/singularity/comments/1xkbjrz/every_time_i_visit_the_antiai_sub_wall_street/",
-    "image": "https://preview.redd.it/aaq6fxaebtyh1.png?width=640&crop=smart&auto=webp&s=5493f55b06895f8c98e40d315a910521155473b4",
-    "date": "2026-10-31T14:24:16.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.reddit.com/r/LocalLLaMA/comments/1xk8s6z/betelgeuse_running_qwen_38_flash_next_at_22_toks/",
-    "platform": "Reddit",
-    "title": "Betelgeuse: Running Qwen 3.8 Flash Next at 22 tok/s sustained (spiking to 48 tok/s) on an RTX 3060 12GB + 16GB DDR4 RAM 100% bit-exact!",
-    "author": {
-      "name": "/u/zyxciss",
-      "handle": "/u//u/zyxciss",
-      "avatar_color": "#ff4500"
-    },
-    "content": "Betelgeuse: Running Qwen 3.8 Flash Next at 22 tok/s sustained (spiking to 48 tok/s) on an RTX 3060 12GB + 16GB DDR4 RAM 100% bit-exact!",
-    "summary_ko": "Betelgeuse: RTX 3060 12GB + 16GB DDR4 RAM에서 22 tok/s 지속 속도(48 tok/s로 급증)로 Qwen 3.8 Flash Next 실행 100% 비트 정확!",
-    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xk8s6z/betelgeuse_running_qwen_38_flash_next_at_22_toks/",
-    "image": "https://external-preview.redd.it/MHBxZnUwMjVuc3loMf6cJBR025efvWrD2XCjAiBgMTC0twf5SvBtR0_E6AIp.png?width=640&crop=smart&auto=webp&s=9df97dd7f80d1a38f8f509937180724668483df1",
-    "date": "2026-10-31T12:20:02.000Z",
     "likes": 0,
     "comments": 0
   }
