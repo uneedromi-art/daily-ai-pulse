@@ -1,5 +1,172 @@
 [
   {
+    "id": "https://huggingface.co/blog/allenai/molmoweb2",
+    "platform": "Hugging Face",
+    "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+    "author": {
+      "name": "Hugging Face Blog",
+      "handle": "@huggingface",
+      "avatar_color": "#FFD21E",
+      "avatar_url": null
+    },
+    "content": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+    "summary_ko": "Molmo Web 2 소개: 강화 학습을 통해 개방형 시각적 웹 에이전트 발전",
+    "url": "https://huggingface.co/blog/allenai/molmoweb2",
+    "image": null,
+    "date": "2026-12-02T15:59:23.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+    "platform": "Hugging Face",
+    "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+    "author": {
+      "name": "Hugging Face Blog",
+      "handle": "@huggingface",
+      "avatar_color": "#FFD21E",
+      "avatar_url": null
+    },
+    "content": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
+    "summary_ko": "EVA-Bench의 다국어 지원: 영어 점수가 알려주지 않는 것",
+    "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
+    "image": null,
+    "date": "2026-12-02T15:06:47.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "https://www.cio.com/article/4255552/지켜야-할-자산부터-파악하라김승주-교수가-짚은-ai.html",
+    "platform": "CIO",
+    "title": "지켜야 할 자산부터 파악하라…김승주 교수가 짚은 AI 시대 보안기 3가지",
+    "lang": "ko",
+    "author": {
+      "name": "CIO 코리아",
+      "handle": "@CIO_KR",
+      "avatar_color": "#E51937",
+      "avatar_url": null
+    },
+    "content": "지켜야 할 자산부터 파악하라…김승주 교수가 짚은 AI 시대 보안기 3가지",
+    "summary_ko": "김 교수는 2일 서울에서 열린 ‘2026 ACDC(AI Cyber Defense Contest·AI)’에서 ‘AI 해킹 시대에 기본이 중요해지는 이유’를 주제로 발표했다. 이번 행사는 과학기술정보통신부가 주최하고 한국인터넷진흥원(KISA)과 한국정보보호산업협회(KISIA)가 공동 주관했다. 고려대에서 CIO와 CISO 역할을 맡고 있는 그는 “출근하면 매일 하는 일이 업데이트다”라고 말했다. 취약점이 한꺼번에 쏟아지면 패치를 만드는 데도, 패치가 제대로 작동하는지 시험하는 데도 시간이 부족하다는 설명이다.",
+    "url": "https://www.cio.com/article/4255552/지켜야-할-자산부터-파악하라김승주-교수가-짚은-ai.html",
+    "image": null,
+    "date": "2026-12-02T06:07:00.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "https://www.cio.com/article/4255535/너도나도-ai-에이전트-플랫폼-출시-cio는-몇-개까지-허용.html",
+    "platform": "CIO",
+    "title": "너도나도 AI 에이전트 플랫폼 출시…CIO는 몇 개까지 허용해야 할까",
+    "lang": "ko",
+    "author": {
+      "name": "CIO 코리아",
+      "handle": "@CIO_KR",
+      "avatar_color": "#E51937",
+      "avatar_url": null
+    },
+    "content": "너도나도 AI 에이전트 플랫폼 출시…CIO는 몇 개까지 허용해야 할까",
+    "summary_ko": "AI 에이전트 도입이 본격화하면서 에이전틱 플랫폼 시장의 주도권 경쟁도 치열해질 전망이다. 대형 IT 업체와 수십 곳의 중소 업체가 시장에서 입지를 확보하기 위해 경쟁하고 있다. 업계에서는 에이전틱 AI를 둘러싼 공급업체 생태계가 복잡하게 형성되고 있다고 본다. 구글, 마이크로소프트, 앤트로픽, 오픈AI 등 대형 IT 업체들이 저마다 CIO의 선택을 받으려 하지만, 당분간 한두 곳이 뚜렷한 선두로 떠오르기는 어려워 보인다.",
+    "url": "https://www.cio.com/article/4255535/너도나도-ai-에이전트-플랫폼-출시-cio는-몇-개까지-허용.html",
+    "image": null,
+    "date": "2026-12-02T03:58:17.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "https://www.cio.com/article/4255543/쓰지-마라-승인받아라-현장에서-외면받는-ai-정책의-공.html",
+    "platform": "CIO",
+    "title": "“쓰지 마라, 승인받아라”…현장에서 외면받는 AI 정책의 공통점",
+    "lang": "ko",
+    "author": {
+      "name": "CIO 코리아",
+      "handle": "@CIO_KR",
+      "avatar_color": "#E51937",
+      "avatar_url": null
+    },
+    "content": "“쓰지 마라, 승인받아라”…현장에서 외면받는 AI 정책의 공통점",
+    "summary_ko": "올여름 EY는 매출 10억 달러가 넘는 미국 상장사의 AI 부문 고위 의사결정권자 202명을 조사했다. 응답자의 98%는 공식 AI 거버넌스 절차를 갖추고 있다고 답했다. 하지만 도입이 시급했을 때 이 절차를 건너뛴 응답자도 절반 가까이 됐다. 문제는 회사에 규정이 있다는 사실을 보여주기 위해 정책을 만들면서, 정작 그 규정을 지키며 어떻게 일할 수 있는지는 알려주지 않을 때 시작된다. 업무는 계속된다. 다만 회사가 파악하지 못하는 곳에서, 합의한 적도 없는 조건으로 진행된다. 다른 곳에 넘겼다고 여긴 책임도 여전히 회사에 남는다.",
+    "url": "https://www.cio.com/article/4255543/쓰지-마라-승인받아라-현장에서-외면받는-ai-정책의-공.html",
+    "image": null,
+    "date": "2026-12-02T03:57:06.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "https://www.cio.com/article/4255538/ai-에이전트의-집요함을-역이용하는-보안팀-가짜-취약.html",
+    "platform": "CIO",
+    "title": "AI 에이전트의 집요함을 역이용하는 보안팀…가짜 취약점으로 공격을 늦춘다",
+    "lang": "ko",
+    "author": {
+      "name": "CIO 코리아",
+      "handle": "@CIO_KR",
+      "avatar_color": "#E51937",
+      "avatar_url": null
+    },
+    "content": "AI 에이전트의 집요함을 역이용하는 보안팀…가짜 취약점으로 공격을 늦춘다",
+    "summary_ko": "AI 시대에 접어들면서 사이버 기만 기술이 빠르게 달라지고 있다. 보안팀은 새로운 도구와 기법을 활용해 내외부에서 위협이 되는 AI 에이전트를 탐지하고 함정으로 유인할 수 있게 됐다. AI가 등장하기 전에도 보안팀은 가짜 IT 자산을 미끼로 공격자를 디지털 함정에 빠뜨리는 사이버 기만 기술을 써왔다. 다만 정교한 기만 환경을 구축하려면 비용 부담이 컸다. 복잡한 허니팟이나 그 밖의 기만 작전에 값비싼 디지털·물리 인프라를 따로 할당하거나 ‘희생’할 여력이 있는 대형 기관과 정부가 주로 도입했다.",
+    "url": "https://www.cio.com/article/4255538/ai-에이전트의-집요함을-역이용하는-보안팀-가짜-취약.html",
+    "image": null,
+    "date": "2026-12-02T03:43:07.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "https://www.cio.com/article/4255529/ai-서비스가-멈춰도-업무는-계속되는가-cio가-준비할-플.html",
+    "platform": "CIO",
+    "title": "칼럼 | AI 서비스가 멈춰도 업무는 계속되는가…CIO가 준비할 ‘플랜 B’",
+    "lang": "ko",
+    "author": {
+      "name": "CIO 코리아",
+      "handle": "@CIO_KR",
+      "avatar_color": "#E51937",
+      "avatar_url": null
+    },
+    "content": "칼럼 | AI 서비스가 멈춰도 업무는 계속되는가…CIO가 준비할 ‘플랜 B’",
+    "summary_ko": "필자는 얼마 전 CIO. com에 기고한 칼럼를 계기로 동료들과 여러 이야기를 나눴다. 대화는 대부분 한 가지 질문으로 돌아왔다. 기업은 앞으로 AI를 어떻게 쓸지 얼마나 스스로 결정할 수 있을까? 그러던 중 지난주 일이 터졌다. 11월 12일 마이크로소프트에서 장애가 발생해 70개국 이상에서 아웃룩, 팀즈, 코파일럿을 사용할 수 없었다. 이튿날 미국 연방항공청(FAA)은 전국 항공편의 이륙을 4시간 넘게 중단시켰다. 워크데이에서도 장애가 발생해 여러 고객사가 거의 하루 동안 인사·급여 시스템을 쓰지 못했다.",
+    "url": "https://www.cio.com/article/4255529/ai-서비스가-멈춰도-업무는-계속되는가-cio가-준비할-플.html",
+    "image": null,
+    "date": "2026-12-02T03:31:32.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+    "platform": "OpenAI",
+    "title": "Bringing dots to more people in ChatGPT",
+    "author": {
+      "name": "OpenAI News",
+      "handle": "@OpenAI",
+      "avatar_color": "#10A37F",
+      "avatar_url": null
+    },
+    "content": "Dots are now available with Chat GPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+    "summary_ko": "이제 전 세계 Chat GPT Plus에서 Dots를 사용할 수 있습니다. 일상적인 작업을 처리하고, 여러 앱에서 작동하며, 집과 직장에서 도움을 주는 능동적인 도우미를 만나보세요.",
+    "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+    "image": null,
+    "date": "2026-12-02T00:00:00.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "https://openai.com/index/openai-aws-reinvent-2026",
+    "platform": "OpenAI",
+    "title": "OpenAI and AWS expand partnership at re:Invent",
+    "author": {
+      "name": "OpenAI News",
+      "handle": "@OpenAI",
+      "avatar_color": "#10A37F",
+      "avatar_url": null
+    },
+    "content": "Open AI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+    "summary_ko": "Open AI와 AWS는 기업이 사이버 방어를 강화하고 AI를 프로덕션에 도입할 수 있도록 파트너십을 확대하고 있습니다.",
+    "url": "https://openai.com/index/openai-aws-reinvent-2026",
+    "image": null,
+    "date": "2026-12-01T16:30:00.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
     "id": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
     "platform": "Hugging Face",
     "title": "State of Open Source on Hugging Face: Fall 2026",
@@ -2324,131 +2491,6 @@
     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xm28e6/official_statement_qwen_models_will_stick_to_open/",
     "image": "https://preview.redd.it/cjcpaqzw98zh1.jpeg?width=640&crop=smart&auto=webp&s=c477e7e4bf17132d9a49bb526dc5f5eef68501ff",
     "date": "2026-11-02T16:42:32.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.reddit.com/r/OpenAI/comments/1xlqq7b/sam_altmans_ram_allocation_argument_applied_to/",
-    "platform": "Reddit",
-    "title": "Sam Altman's RAM allocation argument, applied to food",
-    "author": {
-      "name": "/u/Jarsen_",
-      "handle": "/u//u/Jarsen_",
-      "avatar_color": "#ff4500"
-    },
-    "content": "Sam Altman's RAM allocation argument, applied to food",
-    "summary_ko": "Sam Altman의 RAM 할당 주장을 음식에 적용",
-    "url": "https://www.reddit.com/r/OpenAI/comments/1xlqq7b/sam_altmans_ram_allocation_argument_applied_to/",
-    "image": "https://preview.redd.it/z11508g2h5zh1.png?width=640&crop=smart&auto=webp&s=337e7568a5c5c2d29780002330ea42b61d2165da",
-    "date": "2026-11-02T07:19:08.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.cio.com/article/4243094/ai-%ea%b3%b5%ea%b8%89%ec%97%85%ec%b2%b4-%ec%82%ac%eb%9d%bc%ec%a7%84%eb%8b%a4%eb%a9%b4-cio-%ec%b6%9c%ea%b5%ac-%ec%a0%84%eb%9e%b5.html",
-    "platform": "CIO",
-    "title": "AI 공급업체가 갑자기 사라진다면…CIO가 준비해야 할 출구 전략",
-    "lang": "ko",
-    "author": {
-      "name": "CIO 코리아",
-      "handle": "@CIO_KR",
-      "avatar_color": "#E51937",
-      "avatar_url": null
-    },
-    "content": "AI 공급업체가 갑자기 사라진다면…CIO가 준비해야 할 출구 전략",
-    "summary_ko": "수백 개의 AI 관련 기업이 기업 고객의 예산을 놓고 치열하게 경쟁하고 있다. IT 리더는 자사가 거래하는 AI 공급업체 중 적어도 한 곳이 갑자기 문을 닫거나 인수되는 상황에 대비해야 한다. AI 시장 전반은 성장세가 둔화할 조짐이 거의 없지만, 결국에는 구조조정이 일어날 것이며 CIO에게 상당한 영향을 미칠 수 있다. 무엇이 걸려 있는지 가늠하려면 브로드컴의 가상화 대기업 VM웨어 인수 사례만 떠올려 봐도 충분하다. 물론 CIO에게 IT 공급업체의 폐업이나 인수로 발생하는 여러 문제는 낯설지 않다.",
-    "url": "https://www.cio.com/article/4243094/ai-%ea%b3%b5%ea%b8%89%ec%97%85%ec%b2%b4-%ec%82%ac%eb%9d%bc%ec%a7%84%eb%8b%a4%eb%a9%b4-cio-%ec%b6%9c%ea%b5%ac-%ec%a0%84%eb%9e%b5.html",
-    "image": null,
-    "date": "2026-11-02T02:39:01.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.cio.com/article/4243078/%eb%af%b8%ec%8a%a4%ed%8a%b8%eb%9e%84-%ec%82%ac%ec%9d%b4%eb%b2%84%ea%b3%b5%ea%b2%a9-%ec%9a%b0%eb%a0%a4%ec%97%90%eb%8f%84-%eb%9d%bc%ec%a7%804-%ea%b0%80%ec%a4%91%ec%b9%98-%ea%b3%b5%ea%b0%9c.html",
-    "platform": "CIO",
-    "title": "미스트랄, 사이버공격 지원 가능성 인정…라지 4 가중치 공개 강행",
-    "lang": "ko",
-    "author": {
-      "name": "CIO 코리아",
-      "handle": "@CIO_KR",
-      "avatar_color": "#E51937",
-      "avatar_url": null
-    },
-    "content": "미스트랄, 사이버공격 지원 가능성 인정…라지 4 가중치 공개 강행",
-    "summary_ko": "미스트랄이 1조 매개변수 규모의 AI 모델을 공개했다. 누구나 무료로 내려받아 수정하고 자체 환경에서 실행할 수 있는 모델이다. 다만 미스트랄은 이 모델이 실제 사이버공격에 악용될 가능성도 있다고 밝혔다. 미스트랄 AI는 멀티모달 모델 ‘미스트랄 라지 4’의 공개 프리뷰를 시작한 지 몇 주 만인 목요일, 모델 가중치를 공개했다. 회사가 ‘르 숑크(Le Chonk)’라는 별칭을 붙인 모델이다. 파리에 본사를 둔 미스트랄은 프리뷰 기간 실제 트래픽에서 사이버보안 관련 활용 양상을 모니터링했다고 밝혔다.",
-    "url": "https://www.cio.com/article/4243078/%eb%af%b8%ec%8a%a4%ed%8a%b8%eb%9e%84-%ec%82%ac%ec%9d%b4%eb%b2%84%ea%b3%b5%ea%b2%a9-%ec%9a%b0%eb%a0%a4%ec%97%90%eb%8f%84-%eb%9d%bc%ec%a7%804-%ea%b0%80%ec%a4%91%ec%b9%98-%ea%b3%b5%ea%b0%9c.html",
-    "image": null,
-    "date": "2026-11-02T02:36:50.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.cio.com/article/4243083/%ec%82%bc%ec%84%b1-%ec%82%ac%ec%9e%a5%eb%8b%a8%ec%97%90-%ec%bd%94%eb%8d%b1%ec%8a%a4-%ed%82%a4%eb%b3%b4%eb%93%9c-%ec%84%a0%eb%ac%bc%ed%95%9c-%ec%95%8c%ed%8a%b8%eb%a8%bc-ai.html",
-    "platform": "CIO",
-    "title": "삼성 사장단에 ‘코덱스 키보드’ 선물한 알트먼 “AI 사용만으로 경쟁 우위 어렵다”",
-    "lang": "ko",
-    "author": {
-      "name": "CIO 코리아",
-      "handle": "@CIO_KR",
-      "avatar_color": "#E51937",
-      "avatar_url": null
-    },
-    "content": "삼성 사장단에 ‘코덱스 키보드’ 선물한 알트먼 “AI 사용만으로 경쟁 우위 어렵다”",
-    "summary_ko": "오픈AI 및 삼성 보도자료에 따르면, 삼성은 지난 10월 31일 경기도 용인 삼성인력개발원에서 알트먼 CEO 초청 간담회를 열었다. ‘AI가 바꿀 다음 10년, 기업의 선택’을 주제로 진행된 간담회에는 전자·금융·바이오 등 삼성 주요 관계사 사장단 50여 명이 참석했다. 오픈AI에서는 알트먼 CEO와 함께 리차드 호 하드웨어 담당 부사장, 아르빈드 KC 최고인사책임자(CPO), 키란 마니 아시아태평양·일본 총괄 대표, 안드레아스 하틀 아시아태평양·일본 세일즈 부문 부사장 등 주요 경영진이 동행했다.",
-    "url": "https://www.cio.com/article/4243083/%ec%82%bc%ec%84%b1-%ec%82%ac%ec%9e%a5%eb%8b%a8%ec%97%90-%ec%bd%94%eb%8d%b1%ec%8a%a4-%ed%82%a4%eb%b3%b4%eb%93%9c-%ec%84%a0%eb%ac%bc%ed%95%9c-%ec%95%8c%ed%8a%b8%eb%a8%bc-ai.html",
-    "image": null,
-    "date": "2026-11-02T02:35:18.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.reddit.com/r/OpenAI/comments/1xlen1c/sam_altman_is_right/",
-    "platform": "Reddit",
-    "title": "Sam Altman is right",
-    "author": {
-      "name": "/u/EndriuDuh",
-      "handle": "/u//u/EndriuDuh",
-      "avatar_color": "#ff4500"
-    },
-    "content": "Sam Altman is right",
-    "summary_ko": "샘 알트만이 옳다",
-    "url": "https://www.reddit.com/r/OpenAI/comments/1xlen1c/sam_altman_is_right/",
-    "image": "https://preview.redd.it/2trf735gh2zh1.jpeg?width=640&crop=smart&auto=webp&s=09a3bab4e962255f729f181c9966956a7cf25273",
-    "date": "2026-11-01T21:14:04.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.reddit.com/r/singularity/comments/1xl6vk8/anthropics_growing_restrictions_are_creating_a/",
-    "platform": "Reddit",
-    "title": "Anthropic's growing restrictions are creating a new divide in the AI capabilities race: Gemini 4 Argon recreates Pixar's iconic intro, while Claude Opus 5.5 refuses over copyright and builds a toaster instead—highlighting the gap between what frontier AI can do and what companies allow it to do.",
-    "author": {
-      "name": "/u/141_1337",
-      "handle": "/u//u/141_1337",
-      "avatar_color": "#ff4500"
-    },
-    "content": "Anthropic's growing restrictions are creating a new divide in the AI capabilities race: Gemini 4 Argon recreates Pixar's iconic intro, while Claude Opus 5.5 refuses over copyright and builds a toaster instead—highlighting the gap between what frontier AI can do and what companies allow it to do.",
-    "summary_ko": "Anthropic의 증가하는 제한은 AI 기능 경쟁에 새로운 격차를 만들고 있습니다. Gemini 4 Argon은 Pixar의 상징적인 인트로를 재창조하는 반면 Claude Opus 5.5는 저작권을 거부하고 대신 토스터를 만들어 최첨단 AI가 할 수 있는 것과 기업이 허용하는 것 사이의 격차를 강조합니다.",
-    "url": "https://www.reddit.com/r/singularity/comments/1xl6vk8/anthropics_growing_restrictions_are_creating_a/",
-    "image": "https://external-preview.redd.it/MWs5Zm80cXV5MHpoMcCE2P6zdHF-Mj2NJ82ameWGO0tDUj5vj2xqYOwYMLeI.png?width=640&crop=smart&auto=webp&s=c5257bb7e4935c01a119fd9f376db31a6cde6da6",
-    "date": "2026-11-01T16:08:05.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.reddit.com/r/LocalLLaMA/comments/1xl2tcm/heretic_20_released_model_modification_for/",
-    "platform": "Reddit",
-    "title": "Heretic 2.0 released: Model modification for everyone",
-    "author": {
-      "name": "/u/-p-e-w-",
-      "handle": "/u//u/-p-e-w-",
-      "avatar_color": "#ff4500"
-    },
-    "content": "Heretic 2.0 released: Model modification for everyone",
-    "summary_ko": "Heretic 2.0 출시: 모두를 위한 모델 수정",
-    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xl2tcm/heretic_20_released_model_modification_for/",
-    "image": null,
-    "date": "2026-11-01T13:16:24.000Z",
     "likes": 0,
     "comments": 0
   }
