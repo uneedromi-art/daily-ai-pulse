@@ -1,5 +1,150 @@
 [
   {
+    "id": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+    "platform": "Google",
+    "title": "Introducing MedGemma 2: Our most capable open model for health AI developers",
+    "author": {
+      "name": "Google Research",
+      "handle": "@GoogleAI",
+      "avatar_color": "#4285F4",
+      "avatar_url": null
+    },
+    "content": "Generative AI",
+    "summary_ko": "Med Gemma 2 소개: 의료 AI 개발자를 위한 가장 유능한 개방형 모델",
+    "url": "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+    "image": null,
+    "date": "2026-12-03T17:11:00.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "https://huggingface.co/blog/allenai/molmo3",
+    "platform": "Hugging Face",
+    "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+    "author": {
+      "name": "Hugging Face Blog",
+      "handle": "@huggingface",
+      "avatar_color": "#FFD21E",
+      "avatar_url": null
+    },
+    "content": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+    "summary_ko": "Molmo 3: 개방형 비전 언어 모델에 3D 이해 및 기반 제공",
+    "url": "https://huggingface.co/blog/allenai/molmo3",
+    "image": null,
+    "date": "2026-12-03T15:55:32.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "https://openai.com/business/customer-stories/intuit",
+    "platform": "OpenAI",
+    "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+    "author": {
+      "name": "OpenAI News",
+      "handle": "@OpenAI",
+      "avatar_color": "#10A37F",
+      "avatar_url": null
+    },
+    "content": "Night Falcon combines Intuit’s business context with Open AI’s cyber capabilities to automate investigations and guide remediation.",
+    "summary_ko": "Night Falcon은 Intuit의 비즈니스 컨텍스트와 Open AI의 사이버 기능을 결합하여 조사를 자동화하고 문제 해결을 안내합니다.",
+    "url": "https://openai.com/business/customer-stories/intuit",
+    "image": null,
+    "date": "2026-12-03T14:00:00.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "https://openai.com/index/how-we-measure-alignment",
+    "platform": "OpenAI",
+    "title": "How we measure alignment",
+    "author": {
+      "name": "OpenAI News",
+      "handle": "@OpenAI",
+      "avatar_color": "#10A37F",
+      "avatar_url": null
+    },
+    "content": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+    "summary_ko": "우리는 정적 평가, 훈련 및 배포 중 모니터링, 적대적 감사를 통해 정렬을 측정합니다. 각 접근 방식이 무엇을 밝혀낼 수 있는지, 그리고 부족한 점은 무엇인지 설명합니다.",
+    "url": "https://openai.com/index/how-we-measure-alignment",
+    "image": null,
+    "date": "2026-12-03T12:00:00.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "hn-50742477",
+    "platform": "Hacker News",
+    "title": "Anatomy of an AI Kill Chain",
+    "author": {
+      "name": "tastyface",
+      "handle": "tastyface",
+      "avatar_color": "#FF6600"
+    },
+    "content": "Anatomy of an AI Kill Chain",
+    "summary_ko": "AI 킬 체인 분석",
+    "url": "https://ai-killchain.airwars.org",
+    "image": null,
+    "date": "2026-12-03T08:18:38Z",
+    "likes": 521,
+    "comments": 387
+  },
+  {
+    "id": "https://www.cio.com/article/4256091/파일럿에선-잘-됐는데-ai-에이전트를-실무에-투입할-때.html",
+    "platform": "CIO",
+    "title": "“파일럿에선 잘 됐는데”…AI 에이전트를 실무에 투입할 때 놓치기 쉬운 7가지",
+    "lang": "ko",
+    "author": {
+      "name": "CIO 코리아",
+      "handle": "@CIO_KR",
+      "avatar_color": "#E51937",
+      "avatar_url": null
+    },
+    "content": "“파일럿에선 잘 됐는데”…AI 에이전트를 실무에 투입할 때 놓치기 쉬운 7가지",
+    "summary_ko": "차량 운영과 산업 현장을 위한 커넥티드 기술을 제공하는 삼사라(Samsara)는 직원이 고객과 통화하는 동안 문제 진단에 필요한 정보를 모으고 해결 방안을 제안하는 AI 에이전트를 도입했다. 직원이 정보를 찾는 시간을 줄이고, 고객에게 더 빨리 답변하며, 더 많은 문제를 해결할 수 있다는 기대가 컸다. 다만 에이전트가 실제로 도움이 됐는지 판단하려면 사용자에게 ‘좋아요’나 ‘싫어요’를 묻는 것만으로는 부족했다. 자세히 살펴보니 문제도 드러났다.",
+    "url": "https://www.cio.com/article/4256091/파일럿에선-잘-됐는데-ai-에이전트를-실무에-투입할-때.html",
+    "image": null,
+    "date": "2026-12-03T06:19:45.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "https://www.cio.com/article/4256081/세일즈포스-오픈ai-챗gpt포스-공개-영업-마케팅-업무-처.html",
+    "platform": "CIO",
+    "title": "세일즈포스·오픈AI, ‘챗GPT포스’ 공개…챗GPT에서 영업·마케팅 업무 처리",
+    "lang": "ko",
+    "author": {
+      "name": "CIO 코리아",
+      "handle": "@CIO_KR",
+      "avatar_color": "#E51937",
+      "avatar_url": null
+    },
+    "content": "세일즈포스·오픈AI, ‘챗GPT포스’ 공개…챗GPT에서 영업·마케팅 업무 처리",
+    "summary_ko": "세일즈포스와 오픈AI는 전략적 파트너십을 확대해 ‘챗GPT포스(Chat GPTforce)’를 제공한다고 3일 발표했다. 두 회사 서비스를 모두 이용하는 기업은 챗GPT 안에서 세일즈포스의 데이터와 워크플로, 비즈니스 로직, 작업 실행 기능을 활용하고 기존 거버넌스 정책도 적용할 수 있다. 이번 협력의 일환으로 두 회사는 챗GPT용 세일즈포스 플러그인의 기능을 강화했다. 사용자는 음성으로 고객 관련 업무를 논의하고, 오픈AI의 상시 작동 에이전트 ‘닷츠(Dots)’에 작업을 맡길 수 있다. 데지레 모타메디 세일즈포스 수석부사장 겸 최고제품마케팅책임자는 수요일 CIO.",
+    "url": "https://www.cio.com/article/4256081/세일즈포스-오픈ai-챗gpt포스-공개-영업-마케팅-업무-처.html",
+    "image": null,
+    "date": "2026-12-03T05:59:01.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+    "platform": "Hugging Face",
+    "title": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+    "author": {
+      "name": "Hugging Face Blog",
+      "handle": "@huggingface",
+      "avatar_color": "#FFD21E",
+      "avatar_url": null
+    },
+    "content": "VisionPsy2: Pushing the Sub-1B Frontier for On-Device VLMs",
+    "summary_ko": "Vision Psy2: 온디바이스 VLM을 위한 Sub-1B 프론티어 추진",
+    "url": "https://huggingface.co/blog/qvac/visionpsy2-blog",
+    "image": null,
+    "date": "2026-12-03T05:01:31.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
     "id": "hn-50736464",
     "platform": "Hacker News",
     "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
@@ -13,8 +158,8 @@
     "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
     "image": null,
     "date": "2026-12-02T21:26:00Z",
-    "likes": 341,
-    "comments": 78
+    "likes": 977,
+    "comments": 220
   },
   {
     "id": "hn-50735572",
@@ -30,8 +175,8 @@
     "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
     "image": null,
     "date": "2026-12-02T20:28:54Z",
-    "likes": 454,
-    "comments": 283
+    "likes": 839,
+    "comments": 547
   },
   {
     "id": "https://openai.com/index/the-demand-for-frontier-intelligence",
@@ -101,13 +246,13 @@
     "url": "https://eugenrochko.com/robots",
     "image": null,
     "date": "2026-12-02T14:34:39Z",
-    "likes": 465,
-    "comments": 678
+    "likes": 489,
+    "comments": 714
   },
   {
     "id": "https://www.cio.com/article/4255552/지켜야-할-자산부터-파악하라김승주-교수가-짚은-ai.html",
     "platform": "CIO",
-    "title": "지켜야 할 자산부터 파악하라…김승주 교수가 짚은 AI 시대 보안기 3가지",
+    "title": "지켜야 할 자산부터 파악하라…김승주 교수가 짚은 AI 시대 보안의 기본 3가지",
     "lang": "ko",
     "author": {
       "name": "CIO 코리아",
@@ -115,7 +260,7 @@
       "avatar_color": "#E51937",
       "avatar_url": null
     },
-    "content": "지켜야 할 자산부터 파악하라…김승주 교수가 짚은 AI 시대 보안기 3가지",
+    "content": "지켜야 할 자산부터 파악하라…김승주 교수가 짚은 AI 시대 보안의 기본 3가지",
     "summary_ko": "김 교수는 2일 서울에서 열린 ‘2026 ACDC(AI Cyber Defense Contest·AI)’에서 ‘AI 해킹 시대에 기본이 중요해지는 이유’를 주제로 발표했다. 이번 행사는 과학기술정보통신부가 주최하고 한국인터넷진흥원(KISA)과 한국정보보호산업협회(KISIA)가 공동 주관했다. 고려대에서 CIO와 CISO 역할을 맡고 있는 그는 “출근하면 매일 하는 일이 업데이트다”라고 말했다. 취약점이 한꺼번에 쏟아지면 패치를 만드는 데도, 패치가 제대로 작동하는지 시험하는 데도 시간이 부족하다는 설명이다.",
     "url": "https://www.cio.com/article/4255552/지켜야-할-자산부터-파악하라김승주-교수가-짚은-ai.html",
     "image": null,
@@ -2453,97 +2598,6 @@
     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xn568h/british_fintech_revolut_slashes_ai_coding_costs/",
     "image": null,
     "date": "2026-11-03T21:05:30.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.reddit.com/r/OpenAI/comments/1xmviu5/this_guy_figured_out_how_to_leak_your_exact/",
-    "platform": "Reddit",
-    "title": "This guy figured out how to leak your exact location from any video with sound using the Doppler curves of nearby airplanes",
-    "author": {
-      "name": "/u/Malor777",
-      "handle": "/u//u/Malor777",
-      "avatar_color": "#ff4500"
-    },
-    "content": "This guy figured out how to leak your exact location from any video with sound using the Doppler curves of nearby airplanes",
-    "summary_ko": "이 사람은 근처 비행기의 도플러 곡선을 사용하여 소리가 포함된 모든 동영상에서 정확한 위치를 유출하는 방법을 알아냈습니다.",
-    "url": "https://www.reddit.com/r/OpenAI/comments/1xmviu5/this_guy_figured_out_how_to_leak_your_exact/",
-    "image": "https://preview.redd.it/oq3bmagnyezh1.png?width=640&crop=smart&auto=webp&s=eb27ed4fc7640bf03d32c915be9cbe46c486b8a8",
-    "date": "2026-11-03T15:12:04.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.cio.com/article/4243728/it-%eb%a6%ac%eb%8d%94-2027%eb%85%84-ai-%ec%a0%84%eb%9e%b5-13%ea%b0%80%ec%a7%80-%ec%a7%88%eb%ac%b8.html",
-    "platform": "CIO",
-    "title": "IT 리더가 2027년 AI 전략 수립 전에 던져야 할 13가지 질문",
-    "lang": "ko",
-    "author": {
-      "name": "CIO 코리아",
-      "handle": "@CIO_KR",
-      "avatar_color": "#E51937",
-      "avatar_url": null
-    },
-    "content": "IT 리더가 2027년 AI 전략 수립 전에 던져야 할 13가지 질문",
-    "summary_ko": "2027년이 빠르게 다가오면서 IT 리더들도 새해 목표를 확정해야 할 시점이다. 2026년의 흐름을 돌아보면, 새해 역시 수많은 불확실성으로 가득할 가능성이 크다. 올해 초에는 AI 파일럿에서 AI 투자수익률(ROI)로 초점을 전환해야 한다는 요구가 높았다. 그러나 에이전틱 AI가 기업에 더욱 깊숙이 도입되고, 세간의 이목을 끈 사고들이 AI 오작동의 위험과 보안을 우선하는 AI 에이전트 접근법의 중요성을 드러내면서 AI 거버넌스와 책임 소재가 빠르게 핵심 의제로 떠올랐다.",
-    "url": "https://www.cio.com/article/4243728/it-%eb%a6%ac%eb%8d%94-2027%eb%85%84-ai-%ec%a0%84%eb%9e%b5-13%ea%b0%80%ec%a7%80-%ec%a7%88%eb%ac%b8.html",
-    "image": null,
-    "date": "2026-11-03T08:26:51.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.cio.com/article/4243676/%ea%b9%83%ed%97%88%eb%b8%8c-%ec%bd%94%ed%8c%8c%ec%9d%bc%eb%9f%bf-%ec%a0%84%eb%a9%b4-%ea%b0%9c%ed%8e%b8.html",
-    "platform": "CIO",
-    "title": "깃허브, 코파일럿 전면 개편…여러 AI 에이전트가 개발 나눠 맡는다",
-    "lang": "ko",
-    "author": {
-      "name": "CIO 코리아",
-      "handle": "@CIO_KR",
-      "avatar_color": "#E51937",
-      "avatar_url": null
-    },
-    "content": "깃허브, 코파일럿 전면 개편…여러 AI 에이전트가 개발 나눠 맡는다",
-    "summary_ko": "깃허브(Git Hub)가 코파일럿의 역할을 코드 생성과 개발자 지원 너머로 확대한다. 새롭게 설계한 코파일럿 앱과 프로젝트 기능을 통해 개발팀이 여러 AI 에이전트를 조율하고, 도구와 저장소의 맥락 정보를 공유하며, 하나의 플랫폼에서 소프트웨어 개발 워크플로를 관리하도록 지원한다. 연례 행사인 깃허브 유니버스에서 발표된 이번 깃허브 코파일럿 업데이트는 기업이 코딩과 테스트, 애플리케이션 유지보수 속도를 높이기 위해 소프트웨어 개발 워크플로 전반에 AI 에이전트를 도입하려는 시점에 나왔다.",
-    "url": "https://www.cio.com/article/4243676/%ea%b9%83%ed%97%88%eb%b8%8c-%ec%bd%94%ed%8c%8c%ec%9d%bc%eb%9f%bf-%ec%a0%84%eb%a9%b4-%ea%b0%9c%ed%8e%b8.html",
-    "image": null,
-    "date": "2026-11-03T05:19:13.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.cio.com/article/4243681/%ec%84%b8%ec%9d%bc%ec%a6%88%ed%8f%ac%ec%8a%a4-%eb%b0%a9%ec%9c%84%ea%b8%b0%ec%88%a0-%ec%9d%b8%ec%88%98-%ea%b5%b0%ec%88%98%ec%8b%9c%ec%9e%a5-%ea%b3%b5%eb%9e%b5.html",
-    "platform": "CIO",
-    "title": "세일즈포스, 방위 기술 스타트업 인수로 최전방 군수 시장 공략",
-    "lang": "ko",
-    "author": {
-      "name": "CIO 코리아",
-      "handle": "@CIO_KR",
-      "avatar_color": "#E51937",
-      "avatar_url": null
-    },
-    "content": "세일즈포스, 방위 기술 스타트업 인수로 최전방 군수 시장 공략",
-    "summary_ko": "세일즈포스가 미국 방위 기술 스타트업 룬 테크놀로지스(Rune Technologies) 인수를 추진한다. 국가안보·국방·항공우주·정부 기관을 위한 에이전트포스 특화 버전인 ‘미션포스(Missionforce)’에 오프라인 기능을 추가하기 위해서다. CRM 소프트웨어 기업 세일즈포스는 성명을 통해 룬의 ‘Tyr OS’ 플랫폼을 활용해 미션포스의 지원 범위를 최전방 군수 업무로 확대할 계획이라고 밝혔다. 이를 통해 현장에 배치된 부대는 네트워크에 연결되지 않은 상황에서도 보급 수요를 예측하고, 자원 배분을 최적화하며, 작전 관련 의사결정을 내릴 수 있게 된다.",
-    "url": "https://www.cio.com/article/4243681/%ec%84%b8%ec%9d%bc%ec%a6%88%ed%8f%ac%ec%8a%a4-%eb%b0%a9%ec%9c%84%ea%b8%b0%ec%88%a0-%ec%9d%b8%ec%88%98-%ea%b5%b0%ec%88%98%ec%8b%9c%ec%9e%a5-%ea%b3%b5%eb%9e%b5.html",
-    "image": null,
-    "date": "2026-11-03T05:17:23.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.reddit.com/r/LocalLLaMA/comments/1xmitzx/alibabas_qwen_code_repo_just_leaked_qwen4max/",
-    "platform": "Reddit",
-    "title": "Alibaba's Qwen Code repo just leaked qwen4-max, qwen4-coder-plus, and qwen4-omni-120b",
-    "author": {
-      "name": "/u/feelspeaceman",
-      "handle": "/u//u/feelspeaceman",
-      "avatar_color": "#ff4500"
-    },
-    "content": "Alibaba's Qwen Code repo just leaked qwen4-max, qwen4-coder-plus, and qwen4-omni-120b",
-    "summary_ko": "Alibaba의 Qwen Code 저장소에서 qwen4-max, qwen4-coder-plus 및 qwen4-omni-120b가 유출되었습니다.",
-    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xmitzx/alibabas_qwen_code_repo_just_leaked_qwen4max/",
-    "image": "https://external-preview.redd.it/rZinDhLetYEVHArY_maRo38c3OtJmbJ7LBLdHOON_YE.png?width=640&crop=smart&auto=webp&s=25b2094ae8df9ad8a78e530a7616d0675f338935",
-    "date": "2026-11-03T03:55:43.000Z",
     "likes": 0,
     "comments": 0
   }
