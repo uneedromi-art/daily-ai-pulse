@@ -154,6 +154,62 @@ async function fetchReddit(config) {
     }
 }
 
+// Hacker News 공식 검색 API(Algolia). 키 불필요, GitHub Actions에서도 차단 없음.
+// 최근 N시간 안에 올라온 스토리 중 점수가 minPoints 이상이고 제목이 키워드에 맞는 글을 점수순으로 뽑는다.
+async function fetchHackerNews(config) {
+    const source = config.sources.hackernews;
+    if (!source?.enabled) return [];
+
+    console.log('Fetching Hacker News...');
+
+    try {
+        const hours = source.hours || 48;
+        const since = Math.floor(Date.now() / 1000) - hours * 3600;
+        const minPoints = source.minPoints || 50;
+        const url = 'https://hn.algolia.com/api/v1/search_by_date'
+            + `?tags=story&hitsPerPage=200&numericFilters=${encodeURIComponent(`created_at_i>${since},points>=${minPoints}`)}`;
+
+        const response = await fetch(url, {
+            headers: { 'User-Agent': 'Mozilla/5.0 (compatible; DailyAIPulse/1.0)' },
+        });
+        if (!response.ok) throw new Error(`HTTP ${response.status}`);
+        const data = await response.json();
+
+        const hits = (data.hits || [])
+            .filter((h) => h.title && shouldIncludeItem(h.title, source, config))
+            .sort((a, b) => (b.points || 0) - (a.points || 0))
+            .slice(0, source.limit || 4);
+
+        const results = [];
+        for (const hit of hits) {
+            const discussionUrl = `https://news.ycombinator.com/item?id=${hit.objectID}`;
+            const postId = `hn-${hit.objectID}`;
+            results.push({
+                id: postId,
+                platform: 'Hacker News',
+                title: hit.title,
+                author: {
+                    name: hit.author || 'HN User',
+                    handle: hit.author || 'hn',
+                    avatar_color: '#FF6600',
+                },
+                content: hit.title,
+                summary_ko: await summaryFor(postId, hit.title, { isTitle: true, maxChars: SUMMARY_INPUT_CHARS }),
+                url: hit.url || discussionUrl,
+                image: null,
+                date: hit.created_at || new Date().toISOString(),
+                likes: hit.points || 0,
+                comments: hit.num_comments || 0,
+            });
+        }
+        console.log(`Hacker News: ${results.length} items (${(data.hits || []).length} candidates with ${minPoints}+ points)`);
+        return results;
+    } catch (e) {
+        console.error('Hacker News Fetch Failed:', e.message);
+        return [];
+    }
+}
+
 async function fetchCio(config) {
     const source = config.sources.cio;
     if (!source?.enabled || !source.feedUrl) return [];
@@ -435,6 +491,7 @@ async function main() {
 
     const fetchTasks = [
         fetchWithTimeout(fetchReddit(config), 'Reddit', 180000),
+        fetchWithTimeout(fetchHackerNews(config), 'Hacker News', 60000),
         fetchWithTimeout(
             fetchRssFeed(config, 'google', {
                 platform: 'Google',
@@ -475,7 +532,7 @@ async function main() {
         console.log('Skipping Twitter/X (ENABLE_TWITTER is not true)');
     }
 
-    const fetchTaskNames = ['Reddit', 'Google', 'CIO', 'Medium', 'Hugging Face', 'OpenAI'];
+    const fetchTaskNames = ['Reddit', 'Hacker News', 'Google', 'CIO', 'Medium', 'Hugging Face', 'OpenAI'];
     if (ENABLE_TWITTER) fetchTaskNames.push('Twitter');
 
     const results = await Promise.allSettled(fetchTasks);

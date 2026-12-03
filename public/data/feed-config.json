@@ -14,7 +14,7 @@
   "keywordMode": "any",
   "sources": {
     "reddit": {
-      "enabled": true,
+      "enabled": false,
       "subreddits": [
         "MachineLearning",
         "ArtificialIntelligence",
@@ -23,7 +23,7 @@
       ],
       "limit": 4,
       "filterByKeywords": false,
-      "note": "서브레딧 자체가 AI 주제 (키워드 필터 생략) / LocalLLaMA 제외(2026-11 이후 404)"
+      "note": "비활성 (2026-11 이후 GitHub Actions에서 404/429로 차단) — 서브레딧 자체가 AI 주제 (키워드 필터 생략) / LocalLLaMA 제외(2026-11 이후 404)"
     },
     "mastodon": {
       "enabled": false,
@@ -75,6 +75,14 @@
       "limit": 2,
       "filterByKeywords": false,
       "note": "OpenAI 뉴스 (무료)"
+    },
+    "hackernews": {
+      "enabled": true,
+      "hours": 48,
+      "minPoints": 50,
+      "limit": 4,
+      "filterByKeywords": true,
+      "note": "Hacker News 공식 검색 API(Algolia) — 최근 48시간, 50점 이상, 제목 키워드 필터, 점수순 4건"
     }
   }
 }

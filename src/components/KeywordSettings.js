@@ -100,7 +100,7 @@ export default function KeywordSettings({ open, onClose }) {
                 </div>
 
                 <p className={styles.help}>
-                    Reddit·Google·Hugging Face·OpenAI는 주제 고정. CIO는 수집(fetch-news) 시 키워드 필터.
+                    Google·Hugging Face·OpenAI는 주제 고정. CIO·Hacker News는 수집(fetch-news) 시 키워드 필터.
                     화면에는 news.json에 저장된 글을 날짜별로 그대로 표시합니다.
                 </p>
 
