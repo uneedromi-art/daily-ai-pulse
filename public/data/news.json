@@ -1,5 +1,57 @@
 [
   {
+    "id": "hn-50736464",
+    "platform": "Hacker News",
+    "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+    "author": {
+      "name": "cpach",
+      "handle": "cpach",
+      "avatar_color": "#FF6600"
+    },
+    "content": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
+    "summary_ko": "Post Quantum WireGuard, WireGuard v2, 진행 중인 AI 발견 등.",
+    "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+    "image": null,
+    "date": "2026-12-02T21:26:00Z",
+    "likes": 341,
+    "comments": 78
+  },
+  {
+    "id": "hn-50735572",
+    "platform": "Hacker News",
+    "title": "Anthropic and OpenAI should release their secret internal models",
+    "author": {
+      "name": "jekude",
+      "handle": "jekude",
+      "avatar_color": "#FF6600"
+    },
+    "content": "Anthropic and OpenAI should release their secret internal models",
+    "summary_ko": "Anthropic과 OpenAI는 비밀 내부 모델을 공개해야 합니다",
+    "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+    "image": null,
+    "date": "2026-12-02T20:28:54Z",
+    "likes": 454,
+    "comments": 283
+  },
+  {
+    "id": "https://openai.com/index/the-demand-for-frontier-intelligence",
+    "platform": "OpenAI",
+    "title": "The demand for frontier intelligence",
+    "author": {
+      "name": "OpenAI News",
+      "handle": "@OpenAI",
+      "avatar_color": "#10A37F",
+      "avatar_url": null
+    },
+    "content": "Open AI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+    "summary_ko": "Open AI 경제 연구에서는 프론티어 추론 모델의 비즈니스 사용이 어떻게 증가하고 역할과 기능에 따라 사용량이 어떻게 달라지는지 조사합니다.",
+    "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+    "image": null,
+    "date": "2026-12-02T20:00:00.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
     "id": "https://huggingface.co/blog/allenai/molmoweb2",
     "platform": "Hugging Face",
     "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
@@ -34,6 +86,23 @@
     "date": "2026-12-02T15:06:47.000Z",
     "likes": 0,
     "comments": 0
+  },
+  {
+    "id": "hn-50729515",
+    "platform": "Hacker News",
+    "title": "Objections to \"AI\"",
+    "author": {
+      "name": "speckx",
+      "handle": "speckx",
+      "avatar_color": "#FF6600"
+    },
+    "content": "Objections to \"AI\"",
+    "summary_ko": "\"AI\"에 대한 반대",
+    "url": "https://eugenrochko.com/robots",
+    "image": null,
+    "date": "2026-12-02T14:34:39Z",
+    "likes": 465,
+    "comments": 678
   },
   {
     "id": "https://www.cio.com/article/4255552/지켜야-할-자산부터-파악하라김승주-교수가-짚은-ai.html",
@@ -127,6 +196,41 @@
     "url": "https://www.cio.com/article/4255529/ai-서비스가-멈춰도-업무는-계속되는가-cio가-준비할-플.html",
     "image": null,
     "date": "2026-12-02T03:31:32.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "hn-50724017",
+    "platform": "Hacker News",
+    "title": "Code-driven AI illustrations are more useful than images from image models",
+    "author": {
+      "name": "gmays",
+      "handle": "gmays",
+      "avatar_color": "#FF6600"
+    },
+    "content": "Code-driven AI illustrations are more useful than images from image models",
+    "summary_ko": "코드 기반 AI 일러스트레이션은 이미지 모델의 이미지보다 더 유용합니다.",
+    "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+    "image": null,
+    "date": "2026-12-02T01:56:11Z",
+    "likes": 443,
+    "comments": 196
+  },
+  {
+    "id": "https://openai.com/index/expanding-our-salesforce-partnership",
+    "platform": "OpenAI",
+    "title": "OpenAI and Salesforce expand partnership to bring Salesforce workflows to ChatGPT and dots",
+    "author": {
+      "name": "OpenAI News",
+      "handle": "@OpenAI",
+      "avatar_color": "#10A37F",
+      "avatar_url": null
+    },
+    "content": "Open AI and Salesforce expand their partnership to bring sales, marketing, and revenue operations workflows to Chat GPT and dots through the updated plugin.",
+    "summary_ko": "Open AI와 Salesforce는 파트너십을 확장하여 업데이트된 플러그인을 통해 영업, 마케팅, 수익 운영 워크플로를 Chat GPT 및 도트에 제공합니다.",
+    "url": "https://openai.com/index/expanding-our-salesforce-partnership",
+    "image": null,
+    "date": "2026-12-02T01:05:00.000Z",
     "likes": 0,
     "comments": 0
   },
@@ -2440,57 +2544,6 @@
     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xmitzx/alibabas_qwen_code_repo_just_leaked_qwen4max/",
     "image": "https://external-preview.redd.it/rZinDhLetYEVHArY_maRo38c3OtJmbJ7LBLdHOON_YE.png?width=640&crop=smart&auto=webp&s=25b2094ae8df9ad8a78e530a7616d0675f338935",
     "date": "2026-11-03T03:55:43.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.reddit.com/r/singularity/comments/1xm89o3/mit_researchers_say_gpt6_astra_improved_a_small/",
-    "platform": "Reddit",
-    "title": "MIT researchers say GPT-6 Astra improved a small Qwen model’s math score from 7.9% to 48.1% by directly editing just 0.016% of its weights, without gradient-based training.",
-    "author": {
-      "name": "/u/troll_khan",
-      "handle": "/u//u/troll_khan",
-      "avatar_color": "#ff4500"
-    },
-    "content": "MIT researchers say GPT-6 Astra improved a small Qwen model’s math score from 7.9% to 48.1% by directly editing just 0.016% of its weights, without gradient-based training.",
-    "summary_ko": "MIT 연구원들은 GPT-6 Astra가 경사 기반 교육 없이 가중치의 0.016%만 직접 편집하여 작은 Qwen 모델의 수학 점수를 7.9%에서 48.1%로 향상시켰다고 말합니다.",
-    "url": "https://www.reddit.com/r/singularity/comments/1xm89o3/mit_researchers_say_gpt6_astra_improved_a_small/",
-    "image": null,
-    "date": "2026-11-02T20:18:42.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.reddit.com/r/singularity/comments/1xm44jm/sam_altman_at_the_start_of_this_year_ai_was/",
-    "platform": "Reddit",
-    "title": "Sam Altman: \"At the start of this year, AI was mostly not as smart as our smartest scientists, and now it's mostly smarter than them.\" He also says AI can now perform large parts of white-collar jobs that were beyond its capabilities earlier this year.",
-    "author": {
-      "name": "/u/141_1337",
-      "handle": "/u//u/141_1337",
-      "avatar_color": "#ff4500"
-    },
-    "content": "Sam Altman: \"At the start of this year, AI was mostly not as smart as our smartest scientists, and now it's mostly smarter than them.\" He also says AI can now perform large parts of white-collar jobs that were beyond its capabilities earlier this year.",
-    "summary_ko": "Sam Altman: \"올해 초 AI는 대부분 우리의 가장 똑똑한 과학자만큼 똑똑하지 않았지만 이제는 대부분 그들보다 더 똑똑합니다.\" 그는 또한 올해 초에는 AI가 감당할 수 없었던 사무직 업무의 상당 부분을 이제 AI가 수행할 수 있다고 말했습니다.",
-    "url": "https://www.reddit.com/r/singularity/comments/1xm44jm/sam_altman_at_the_start_of_this_year_ai_was/",
-    "image": "https://external-preview.redd.it/cTQ1bnFzcjFtOHpoMX_0vg88jgImEk6X_e_cOFBEwq3R73p_4oiZVe_JEpfR.png?width=640&crop=smart&auto=webp&s=4a69c9f88c2aee356d01a756688af04c02eff6de",
-    "date": "2026-11-02T17:50:33.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.reddit.com/r/LocalLLaMA/comments/1xm28e6/official_statement_qwen_models_will_stick_to_open/",
-    "platform": "Reddit",
-    "title": "Official Statement: Qwen Models Will Stick to Open Source to the End!",
-    "author": {
-      "name": "/u/ResearchCrafty1804",
-      "handle": "/u//u/ResearchCrafty1804",
-      "avatar_color": "#ff4500"
-    },
-    "content": "Official Statement: Qwen Models Will Stick to Open Source to the End!",
-    "summary_ko": "공식 성명: Qwen 모델은 끝까지 오픈 소스를 고수할 것입니다!",
-    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xm28e6/official_statement_qwen_models_will_stick_to_open/",
-    "image": "https://preview.redd.it/cjcpaqzw98zh1.jpeg?width=640&crop=smart&auto=webp&s=c477e7e4bf17132d9a49bb526dc5f5eef68501ff",
-    "date": "2026-11-02T16:42:32.000Z",
     "likes": 0,
     "comments": 0
   }
