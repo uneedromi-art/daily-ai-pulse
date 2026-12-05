@@ -1,5 +1,93 @@
 [
   {
+    "id": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+    "platform": "Google",
+    "title": "Commitment tuning: Training reasoning models without annotated rationales",
+    "author": {
+      "name": "Google Research",
+      "handle": "@GoogleAI",
+      "avatar_color": "#4285F4",
+      "avatar_url": null
+    },
+    "content": "General Science",
+    "summary_ko": "커밋 튜닝: 주석이 달린 근거 없이 추론 모델 교육",
+    "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
+    "image": null,
+    "date": "2026-12-04T16:05:12.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "hn-50762585",
+    "platform": "Hacker News",
+    "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+    "author": {
+      "name": "cbeuw",
+      "handle": "cbeuw",
+      "avatar_color": "#FF6600"
+    },
+    "content": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+    "summary_ko": "NSA가 2015년부터 알고 있던 암호화 공격을 AI가 재발견했을까요?",
+    "url": "https://an.dywa.ng/ecc.html",
+    "image": null,
+    "date": "2026-12-04T16:00:11Z",
+    "likes": 784,
+    "comments": 548
+  },
+  {
+    "id": "https://openai.com/index/expanding-ai-access-california-government",
+    "platform": "OpenAI",
+    "title": "Expanding AI access for California’s public servants",
+    "author": {
+      "name": "OpenAI News",
+      "handle": "@OpenAI",
+      "avatar_color": "#10A37F",
+      "avatar_url": null
+    },
+    "content": "Eligible California state and local agencies can get Chat GPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+    "summary_ko": "자격을 갖춘 캘리포니아 주 및 지방 기관은 사용자당 월별 플랫폼 요금 없이 Chat GPT Enterprise를 이용할 수 있으며 사용량은 50% 할인됩니다. 견적 요청 방법을 알아보세요.",
+    "url": "https://openai.com/index/expanding-ai-access-california-government",
+    "image": null,
+    "date": "2026-12-04T16:00:00.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+    "platform": "Hugging Face",
+    "title": "Ash: a leading Physical AI model built for the edge",
+    "author": {
+      "name": "Hugging Face Blog",
+      "handle": "@huggingface",
+      "avatar_color": "#FFD21E",
+      "avatar_url": null
+    },
+    "content": "Ash: a leading Physical AI model built for the edge",
+    "summary_ko": "Ash: 엣지용으로 구축된 선도적인 물리적 AI 모델",
+    "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+    "image": null,
+    "date": "2026-12-04T15:30:06.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "hn-50760520",
+    "platform": "Hacker News",
+    "title": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+    "author": {
+      "name": "sheep1165",
+      "handle": "sheep1165",
+      "avatar_color": "#FF6600"
+    },
+    "content": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)",
+    "summary_ko": "Google에서 나를 컬렉션으로 보냈습니다. GCP의 20분 AI 알림이 10시간 늦게 실행되었습니다(청구서 $76,000).",
+    "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+    "image": null,
+    "date": "2026-12-04T13:35:38Z",
+    "likes": 571,
+    "comments": 321
+  },
+  {
     "id": "https://www.cio.com/article/4256660/결함은-금요일에-발생한다-권한은-월요일에-부여된.html",
     "platform": "CIO",
     "title": "칼럼 | 금요일에 발견한 취약점, 월요일에 돌아오는 결정권자",
@@ -70,8 +158,8 @@
     "url": "https://drawsolve.com/blog/building-with-ai",
     "image": null,
     "date": "2026-12-04T00:55:48Z",
-    "likes": 605,
-    "comments": 294
+    "likes": 837,
+    "comments": 464
   },
   {
     "id": "https://huggingface.co/blog/qwen4",
@@ -86,6 +174,24 @@
     "content": "Welcome Qwen 4: Cutting-edge intelligence on-device",
     "summary_ko": "Qwen 4에 오신 것을 환영합니다: 최첨단 인텔리전스 온디바이스",
     "url": "https://huggingface.co/blog/qwen4",
+    "image": null,
+    "date": "2026-12-04T00:00:00.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+    "platform": "OpenAI",
+    "title": "Sierra completes 3 months of work in 2 days with Codex",
+    "author": {
+      "name": "OpenAI News",
+      "handle": "@OpenAI",
+      "avatar_color": "#10A37F",
+      "avatar_url": null
+    },
+    "content": "Sierra uses Codex to build and scale an internal AI platform that helps employees find answers, prepare for meetings, ship code, and more.",
+    "summary_ko": "Sierra는 Codex를 사용하여 직원이 답변을 찾고, 회의를 준비하고, 코드를 배송하는 데 도움이 되는 내부 AI 플랫폼을 구축하고 확장합니다.",
+    "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
     "image": null,
     "date": "2026-12-04T00:00:00.000Z",
     "likes": 0,
@@ -177,8 +283,8 @@
     "url": "https://ai-killchain.airwars.org",
     "image": null,
     "date": "2026-12-03T08:18:38Z",
-    "likes": 541,
-    "comments": 430
+    "likes": 546,
+    "comments": 455
   },
   {
     "id": "https://www.cio.com/article/4256091/파일럿에선-잘-됐는데-ai-에이전트를-실무에-투입할-때.html",
@@ -2475,149 +2581,6 @@
     "url": "https://research.google/blog/detecting-signs-of-hypertension-using-wearable-sensors/",
     "image": null,
     "date": "2026-11-05T16:01:08.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.cio.com/article/4244430/ai-%ec%98%88%ec%82%b0-%eb%82%ad%eb%b9%84-cio%ea%b0%80-%ed%94%bc%ed%95%b4%ec%95%bc-%ed%95%a0-%ec%8b%a4%ec%88%98-7%ea%b0%80%ec%a7%80.html",
-    "platform": "CIO",
-    "title": "AI 예산은 어디로 새나…CIO가 피해야 할 실수 7가지",
-    "lang": "ko",
-    "author": {
-      "name": "CIO 코리아",
-      "handle": "@CIO_KR",
-      "avatar_color": "#E51937",
-      "avatar_url": null
-    },
-    "content": "AI 예산은 어디로 새나…CIO가 피해야 할 실수 7가지",
-    "summary_ko": "CIO는 늘 신기술을 신속하게 도입해야 한다는 압박을 받아왔다. 그러나 기술 도입에는 초기 투자비를 산정하고 측정하는 일부터 여러 과제가 따른다. 도입을 지나치게 서두르면 열기가 식은 뒤 IT 부서에 유지 비용이 많이 드는 아키텍처와 보안 공백, 운영 문제만 남을 수 있다. AI에서도 같은 흐름이 나타나고 있다. 많은 CIO가 전사 AI 모델 라이선스를 구매하고 직원들이 언어 모델을 실험하거나 AI 에이전트를 개발하도록 지원했다. 데브옵스 팀에 AI 코드 생성과 바이브 코딩을 서두르라고 주문한 곳도 있다.",
-    "url": "https://www.cio.com/article/4244430/ai-%ec%98%88%ec%82%b0-%eb%82%ad%eb%b9%84-cio%ea%b0%80-%ed%94%bc%ed%95%b4%ec%95%bc-%ed%95%a0-%ec%8b%a4%ec%88%98-7%ea%b0%80%ec%a7%80.html",
-    "image": null,
-    "date": "2026-11-04T22:58:00.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.cio.com/article/4244423/ai-%ec%97%85%eb%ac%b4-%ec%86%8d%eb%8f%84-%ea%b7%bc%eb%ac%b4%ec%8b%9c%ea%b0%84-%ec%83%9d%ec%82%b0%ec%84%b1-%ec%97%ad%ec%84%a4.html",
-    "platform": "CIO",
-    "title": "AI로 일은 빨라졌는데 근무 시간은 늘었다…생산성의 역설",
-    "lang": "ko",
-    "author": {
-      "name": "CIO 코리아",
-      "handle": "@CIO_KR",
-      "avatar_color": "#E51937",
-      "avatar_url": null
-    },
-    "content": "AI로 일은 빨라졌는데 근무 시간은 늘었다…생산성의 역설",
-    "summary_ko": "코로나19 팬데믹 당시 IT·기술 인력 채용 붐을 겪은 기업들은 이후 AI 프로젝트를 추진할 여력을 확보하는 과정에서 인력 감축을 확대했다. 그러나 최근 데이터에 따르면 일부 IT 채용 흐름에 변화가 나타나고 있다. 다이스의 기술 인력 인식 보고서에 따르면, AI의 영향을 가장 많이 받는 직종의 임금은 2021년 이후 약 46% 올랐다. 반면 AI의 영향을 가장 적게 받는 직종의 임금 상승률은 25%에 그쳤다. 이 격차는 2024년부터 벌어지기 시작했으며, 수년간 침체했던 채용 공고가 다시 늘어나면서 계속 확대되고 있다.",
-    "url": "https://www.cio.com/article/4244423/ai-%ec%97%85%eb%ac%b4-%ec%86%8d%eb%8f%84-%ea%b7%bc%eb%ac%b4%ec%8b%9c%ea%b0%84-%ec%83%9d%ec%82%b0%ec%84%b1-%ec%97%ad%ec%84%a4.html",
-    "image": null,
-    "date": "2026-11-04T22:55:00.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.cio.com/article/4244415/ai%ea%b0%80-%eb%b0%94%ea%be%b8%eb%8a%94-it-%ec%b1%84%ec%9a%a9-%ec%8b%9c%ec%9e%a5.html",
-    "platform": "CIO",
-    "title": "AI가 바꾸는 IT 채용 시장…연봉 오르지만 번아웃·성별 격차도 커진다",
-    "lang": "ko",
-    "author": {
-      "name": "CIO 코리아",
-      "handle": "@CIO_KR",
-      "avatar_color": "#E51937",
-      "avatar_url": null
-    },
-    "content": "AI가 바꾸는 IT 채용 시장…연봉 오르지만 번아웃·성별 격차도 커진다",
-    "summary_ko": "코로나19 팬데믹 당시 IT·기술 인력 채용 붐을 겪은 기업들은 이후 AI 프로젝트를 추진할 여력을 확보하는 과정에서 인력 감축을 확대했다. 그러나 최근 데이터에 따르면 일부 IT 채용 흐름에 변화가 나타나고 있다. 다이스의 기술 인력 인식 보고서에 따르면, AI의 영향을 가장 많이 받는 직종의 임금은 2021년 이후 약 46% 올랐다. 반면 AI의 영향을 가장 적게 받는 직종의 임금 상승률은 25%에 그쳤다. 이 격차는 2024년부터 벌어지기 시작했으며, 수년간 침체했던 채용 공고가 다시 늘어나면서 계속 확대되고 있다.",
-    "url": "https://www.cio.com/article/4244415/ai%ea%b0%80-%eb%b0%94%ea%be%b8%eb%8a%94-it-%ec%b1%84%ec%9a%a9-%ec%8b%9c%ec%9e%a5.html",
-    "image": null,
-    "date": "2026-11-04T22:50:00.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://research.google/blog/agile-deliberation-how-ai-helps-humans-define-the-gray-areas/",
-    "platform": "Google",
-    "title": "Agile Deliberation: How AI helps humans define the gray areas",
-    "author": {
-      "name": "Google Research",
-      "handle": "@GoogleAI",
-      "avatar_color": "#4285F4",
-      "avatar_url": null
-    },
-    "content": "Data Mining & Modeling",
-    "summary_ko": "민첩한 심의: AI가 인간이 회색 영역을 정의하는 데 어떻게 도움이 됩니까?",
-    "url": "https://research.google/blog/agile-deliberation-how-ai-helps-humans-define-the-gray-areas/",
-    "image": null,
-    "date": "2026-11-04T18:07:05.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.reddit.com/r/LocalLLaMA/comments/1xnrhvb/kimik31pro_is_now_openweights/",
-    "platform": "Reddit",
-    "title": "Kimi-K3.1-Pro is now open-weights",
-    "author": {
-      "name": "/u/ApprehensiveAd3629",
-      "handle": "/u//u/ApprehensiveAd3629",
-      "avatar_color": "#ff4500"
-    },
-    "content": "Kimi-K3.1-Pro is now open-weights",
-    "summary_ko": "Kimi-K3.1-Pro는 이제 오픈 웨이트입니다.",
-    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xnrhvb/kimik31pro_is_now_openweights/",
-    "image": "https://external-preview.redd.it/8pxJ_mZEono8vgcxu6JFglJpS83CRqtH6-eQevQ6o4k.png?width=640&crop=smart&auto=webp&s=221a09cec236af578dea1f721de7ed180b72e006",
-    "date": "2026-11-04T15:44:08.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.reddit.com/r/LocalLLaMA/comments/1xnr6zd/my_gift_to_the_mods/",
-    "platform": "Reddit",
-    "title": "My gift to the mods:",
-    "author": {
-      "name": "/u/Porespellar",
-      "handle": "/u//u/Porespellar",
-      "avatar_color": "#ff4500"
-    },
-    "content": "My gift to the mods:",
-    "summary_ko": "모드에 대한 나의 선물:",
-    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xnr6zd/my_gift_to_the_mods/",
-    "image": "https://preview.redd.it/wakheug77mzh1.jpeg?width=640&crop=smart&auto=webp&s=2e2be64ce8150772558c0a6b35ef5d9639e30758",
-    "date": "2026-11-04T15:32:17.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.reddit.com/r/singularity/comments/1xnplmi/claude_writes_a_neural_networks_weights_by_hand/",
-    "platform": "Reddit",
-    "title": "Claude writes a neural network's weights by hand, without training, to detect fake legal citations—achieving 97.8% test accuracy and outperforming a conventionally trained model that scored 94.6%.",
-    "author": {
-      "name": "/u/141_1337",
-      "handle": "/u//u/141_1337",
-      "avatar_color": "#ff4500"
-    },
-    "content": "Claude writes a neural network's weights by hand, without training, to detect fake legal citations—achieving 97.8% test accuracy and outperforming a conventionally trained model that scored 94.6%.",
-    "summary_ko": "Claude는 훈련 없이 직접 신경망의 가중치를 작성하여 가짜 법적 인용을 탐지합니다. 이는 97.8%의 테스트 정확도를 달성하고 94.6%를 획득한 기존 훈련 모델보다 뛰어난 성능을 발휘합니다.",
-    "url": "https://www.reddit.com/r/singularity/comments/1xnplmi/claude_writes_a_neural_networks_weights_by_hand/",
-    "image": "https://preview.redd.it/da9osrqrvlzh1.jpeg?width=640&crop=smart&auto=webp&s=c91ca8945078f89bc2f58626c581e6eab6a71d71",
-    "date": "2026-11-04T14:28:11.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.reddit.com/r/OpenAI/comments/1xnl35l/my_precious_ram/",
-    "platform": "Reddit",
-    "title": "My precious RAM",
-    "author": {
-      "name": "/u/Cyborgized",
-      "handle": "/u//u/Cyborgized",
-      "avatar_color": "#ff4500"
-    },
-    "content": "My precious RAM",
-    "summary_ko": "나의 소중한 RAM",
-    "url": "https://www.reddit.com/r/OpenAI/comments/1xnl35l/my_precious_ram/",
-    "image": "https://preview.redd.it/78kj87workzh1.png?width=640&crop=smart&auto=webp&s=3c2ec23da18ae3858c7e42b0d8d256b612051505",
-    "date": "2026-11-04T10:43:34.000Z",
     "likes": 0,
     "comments": 0
   }
