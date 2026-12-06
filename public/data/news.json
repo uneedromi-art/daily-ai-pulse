@@ -1,5 +1,57 @@
 [
   {
+    "id": "hn-50775641",
+    "platform": "Hacker News",
+    "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+    "author": {
+      "name": "aghuang",
+      "handle": "aghuang",
+      "avatar_color": "#FF6600"
+    },
+    "content": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+    "summary_ko": "암호화의 최근 발전에 관한 Anthropic과 OpenAI의 공동 성명",
+    "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+    "image": null,
+    "date": "2026-12-05T17:22:31Z",
+    "likes": 912,
+    "comments": 661
+  },
+  {
+    "id": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "platform": "OpenAI",
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "author": {
+      "name": "OpenAI News",
+      "handle": "@OpenAI",
+      "avatar_color": "#10A37F",
+      "avatar_url": null
+    },
+    "content": "Open AI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+    "summary_ko": "Open AI 및 Anthropic은 온라인에서 사용되는 일부 암호화의 약점을 보고하고 영향을 받지 않는 NIST의 포스트 양자 표준을 더 빠르게 채택하도록 지원합니다.",
+    "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+    "image": null,
+    "date": "2026-12-05T09:00:00.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "hn-50768834",
+    "platform": "Hacker News",
+    "title": "My OpenAI Dot made a discovery without me asking",
+    "author": {
+      "name": "maplet",
+      "handle": "maplet",
+      "avatar_color": "#FF6600"
+    },
+    "content": "My OpenAI Dot made a discovery without me asking",
+    "summary_ko": "내 OpenAI Dot이 내가 묻지도 않은 채 발견했습니다.",
+    "url": "https://echo.ls/dots-cwc/",
+    "image": null,
+    "date": "2026-12-05T00:32:42Z",
+    "likes": 797,
+    "comments": 411
+  },
+  {
     "id": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
     "platform": "Google",
     "title": "Commitment tuning: Training reasoning models without annotated rationales",
@@ -31,8 +83,8 @@
     "url": "https://an.dywa.ng/ecc.html",
     "image": null,
     "date": "2026-12-04T16:00:11Z",
-    "likes": 784,
-    "comments": 548
+    "likes": 982,
+    "comments": 670
   },
   {
     "id": "https://openai.com/index/expanding-ai-access-california-government",
@@ -143,6 +195,23 @@
     "date": "2026-12-04T07:56:35.000Z",
     "likes": 0,
     "comments": 0
+  },
+  {
+    "id": "hn-50757517",
+    "platform": "Hacker News",
+    "title": "Intellectual Debt After Generative AI",
+    "author": {
+      "name": "theanonymousone",
+      "handle": "theanonymousone",
+      "avatar_color": "#FF6600"
+    },
+    "content": "Intellectual Debt After Generative AI",
+    "summary_ko": "생성 AI 이후의 지적 부채",
+    "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+    "image": null,
+    "date": "2026-12-04T07:24:44Z",
+    "likes": 689,
+    "comments": 468
   },
   {
     "id": "hn-50754860",
@@ -2563,24 +2632,6 @@
     "url": "https://www.reddit.com/r/singularity/comments/1xpu6bv/figureai_more_humanoid_robots_than_humans/",
     "image": "https://external-preview.redd.it/dW1qbGFiZTFoMzBpMWKP4ePmT6tohbq1dYlrwm-NyjrNrXEMiw12qsrj6HaA.png?width=320&crop=smart&auto=webp&s=6f5e52350b10d9c945e0ba31503ca7ace63668ec",
     "date": "2026-11-07T01:37:53.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://research.google/blog/detecting-signs-of-hypertension-using-wearable-sensors/",
-    "platform": "Google",
-    "title": "Detecting signs of hypertension using wearable sensors",
-    "author": {
-      "name": "Google Research",
-      "handle": "@GoogleAI",
-      "avatar_color": "#4285F4",
-      "avatar_url": null
-    },
-    "content": "Health & Bioscience",
-    "summary_ko": "웨어러블 센서를 활용해 고혈압 징후 감지",
-    "url": "https://research.google/blog/detecting-signs-of-hypertension-using-wearable-sensors/",
-    "image": null,
-    "date": "2026-11-05T16:01:08.000Z",
     "likes": 0,
     "comments": 0
   }
