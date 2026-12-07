@@ -1,5 +1,77 @@
 [
   {
+    "id": "https://www.cio.com/article/4257069/it-인력-감축-말하면서-해외-채용은-확대-ai-인재-부족이.html",
+    "platform": "CIO",
+    "title": "IT 인력 감축 말하면서 해외 채용은 확대…AI 인재 부족이 만든 ‘엇박자’",
+    "lang": "ko",
+    "author": {
+      "name": "CIO 코리아",
+      "handle": "@CIO_KR",
+      "avatar_color": "#E51937",
+      "avatar_url": null
+    },
+    "content": "IT 인력 감축 말하면서 해외 채용은 확대…AI 인재 부족이 만든 ‘엇박자’",
+    "summary_ko": "기업 경영진과 IT 리더 상당수는 AI가 결국 인력 규모를 줄일 것으로 예상하면서도, 당장 부족한 기술 역량을 보완하기 위해 해외 인재 확보를 검토하고 있다. 글로벌 IT 인력 공급업체 랜드스타드 디지털(Randstad Digital)의 설문조사에 따르면, 미국 기업의 경영·기술 부문 고위 의사결정권자 중 63%가 향후 1년간 해외 기술 인력 활용을 늘릴 계획이라고 답했다. 글로벌 응답자 가운데 유연한 인력 확보 방안을 검토 중이라는 비율도 63%였다.",
+    "url": "https://www.cio.com/article/4257069/it-인력-감축-말하면서-해외-채용은-확대-ai-인재-부족이.html",
+    "image": null,
+    "date": "2026-12-07T01:04:53.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "https://www.cio.com/article/4257073/칼럼-토큰-맥싱의-시대는-끝났다-이제는-조직을-바꿀.html",
+    "platform": "CIO",
+    "title": "칼럼 | ‘토큰 맥싱’의 시대는 끝났다…이제는 조직을 바꿀 차례",
+    "lang": "ko",
+    "author": {
+      "name": "CIO 코리아",
+      "handle": "@CIO_KR",
+      "avatar_color": "#E51937",
+      "avatar_url": null
+    },
+    "content": "칼럼 | ‘토큰 맥싱’의 시대는 끝났다…이제는 조직을 바꿀 차례",
+    "summary_ko": "1990년 경제학자들은 의아해했다. 미국 기업들이 10년간 컴퓨터에 투자했는데도 생산성은 거의 제자리였기 때문이다. 경제사학자 폴 A. 데이비드는 한 세기 전 전기가 보급될 때도 같은 일이 벌어졌다고 설명했다. 공장들은 기존 벨트와 구동축에 전기 모터를 달고 스위치를 켠 뒤 예전 방식대로 일했다. 얻은 이익은 크지 않았다. 수십 년이 지나 전기에 맞춰 공장 구조를 다시 설계하고서야 더 적은 에너지로 더 많이 생산할 수 있었다. 공장주가 전기요금을 많이 쓴 관리자에게 보상을 준다고 생각해 보자. 기업의 초기 AI 도입도 이와 비슷했다.",
+    "url": "https://www.cio.com/article/4257073/칼럼-토큰-맥싱의-시대는-끝났다-이제는-조직을-바꿀.html",
+    "image": null,
+    "date": "2026-12-06T13:53:35.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "hn-50783703",
+    "platform": "Hacker News",
+    "title": "LLM UI smells and how to avoid them",
+    "author": {
+      "name": "supermatt",
+      "handle": "supermatt",
+      "avatar_color": "#FF6600"
+    },
+    "content": "LLM UI smells and how to avoid them",
+    "summary_ko": "LLM UI 냄새와 이를 방지하는 방법",
+    "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
+    "image": null,
+    "date": "2026-12-06T13:36:11Z",
+    "likes": 747,
+    "comments": 283
+  },
+  {
+    "id": "hn-50779419",
+    "platform": "Hacker News",
+    "title": "The bitter lesson for agent memory",
+    "author": {
+      "name": "tosh",
+      "handle": "tosh",
+      "avatar_color": "#FF6600"
+    },
+    "content": "The bitter lesson for agent memory",
+    "summary_ko": "에이전트 기억에 대한 쓰라린 교훈",
+    "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+    "image": null,
+    "date": "2026-12-06T00:06:28Z",
+    "likes": 571,
+    "comments": 178
+  },
+  {
     "id": "hn-50775641",
     "platform": "Hacker News",
     "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
@@ -13,8 +85,25 @@
     "url": "https://www.anthropic.com/news/joint-statement-cryptography",
     "image": null,
     "date": "2026-12-05T17:22:31Z",
-    "likes": 912,
-    "comments": 661
+    "likes": 1221,
+    "comments": 816
+  },
+  {
+    "id": "hn-50774578",
+    "platform": "Hacker News",
+    "title": "Mistral Vibe: The coding agent for chonky codebases",
+    "author": {
+      "name": "doener",
+      "handle": "doener",
+      "avatar_color": "#FF6600"
+    },
+    "content": "Mistral Vibe: The coding agent for chonky codebases",
+    "summary_ko": "Mistral Vibe: 조잡한 코드베이스를 위한 코딩 에이전트",
+    "url": "https://mistral.ai/products/vibe/",
+    "image": null,
+    "date": "2026-12-05T15:38:36Z",
+    "likes": 482,
+    "comments": 161
   },
   {
     "id": "https://openai.com/index/joint-statement-recent-advances-cryptography",
@@ -2615,23 +2704,6 @@
     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xpx0on/good_luck_getting_a_cheap_gpu_amd_is_a_data/",
     "image": "https://external-preview.redd.it/8n-nDFxANjy5BaLX9eEAHycVZLMkWRAu4m1--DkhA-A.jpeg?width=640&crop=smart&auto=webp&s=13eb5f40a4f64d36cbe536f63e65b779ee6f56c3",
     "date": "2026-11-07T04:05:32.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.reddit.com/r/singularity/comments/1xpu6bv/figureai_more_humanoid_robots_than_humans/",
-    "platform": "Reddit",
-    "title": "Figure.AI more humanoid robots than humans",
-    "author": {
-      "name": "/u/Distinct-Question-16",
-      "handle": "/u//u/Distinct-Question-16",
-      "avatar_color": "#ff4500"
-    },
-    "content": "Figure.AI more humanoid robots than humans",
-    "summary_ko": "Figure.AI는 인간보다 더 인간형 로봇입니다.",
-    "url": "https://www.reddit.com/r/singularity/comments/1xpu6bv/figureai_more_humanoid_robots_than_humans/",
-    "image": "https://external-preview.redd.it/dW1qbGFiZTFoMzBpMWKP4ePmT6tohbq1dYlrwm-NyjrNrXEMiw12qsrj6HaA.png?width=320&crop=smart&auto=webp&s=6f5e52350b10d9c945e0ba31503ca7ace63668ec",
-    "date": "2026-11-07T01:37:53.000Z",
     "likes": 0,
     "comments": 0
   }
