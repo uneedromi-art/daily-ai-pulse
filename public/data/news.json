@@ -1,5 +1,22 @@
 [
   {
+    "id": "hn-50796504",
+    "platform": "Hacker News",
+    "title": "Ask HN: Is AI \"Skill\" Irrelevant?",
+    "author": {
+      "name": "nonethewiser",
+      "handle": "nonethewiser",
+      "avatar_color": "#FF6600"
+    },
+    "content": "Ask HN: Is AI \"Skill\" Irrelevant?",
+    "summary_ko": "HN에게 물어보세요: AI \"기술\"은 관련이 없나요?",
+    "url": "https://news.ycombinator.com/item?id=50796504",
+    "image": null,
+    "date": "2026-12-07T15:39:06Z",
+    "likes": 281,
+    "comments": 261
+  },
+  {
     "id": "https://www.cio.com/article/4257069/it-인력-감축-말하면서-해외-채용은-확대-ai-인재-부족이.html",
     "platform": "CIO",
     "title": "IT 인력 감축 말하면서 해외 채용은 확대…AI 인재 부족이 만든 ‘엇박자’",
@@ -17,6 +34,58 @@
     "date": "2026-12-07T01:04:53.000Z",
     "likes": 0,
     "comments": 0
+  },
+  {
+    "id": "https://huggingface.co/blog/harness-adapters-for-all",
+    "platform": "Hugging Face",
+    "title": "Harness Adapters for All, Now!",
+    "author": {
+      "name": "Hugging Face Blog",
+      "handle": "@huggingface",
+      "avatar_color": "#FFD21E",
+      "avatar_url": null
+    },
+    "content": "Harness Adapters for All, Now!",
+    "summary_ko": "이제 모두를 위한 하네스 어댑터를 만나보세요!",
+    "url": "https://huggingface.co/blog/harness-adapters-for-all",
+    "image": null,
+    "date": "2026-12-07T00:00:00.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "hn-50787397",
+    "platform": "Hacker News",
+    "title": "NSA weighing restrictions on AI-powered cryptography work",
+    "author": {
+      "name": "m-hodges",
+      "handle": "m-hodges",
+      "avatar_color": "#FF6600"
+    },
+    "content": "NSA weighing restrictions on AI-powered cryptography work",
+    "summary_ko": "AI 기반 암호화 작업에 대한 NSA 가중치 제한",
+    "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+    "image": null,
+    "date": "2026-12-06T20:29:13Z",
+    "likes": 475,
+    "comments": 497
+  },
+  {
+    "id": "hn-50784182",
+    "platform": "Hacker News",
+    "title": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
+    "author": {
+      "name": "Noaidi",
+      "handle": "Noaidi",
+      "avatar_color": "#FF6600"
+    },
+    "content": "OpenAI's CFO reveals \"$3B ad run rate\" was annualized off one day",
+    "summary_ko": "OpenAI의 CFO는 \"30억 달러의 광고 실행률\"이 어느 날 연간 감소했다고 밝혔습니다.",
+    "url": "https://twitter.com/ns123abc/status/2128911006709457268",
+    "image": null,
+    "date": "2026-12-06T14:46:23Z",
+    "likes": 359,
+    "comments": 199
   },
   {
     "id": "https://www.cio.com/article/4257073/칼럼-토큰-맥싱의-시대는-끝났다-이제는-조직을-바꿀.html",
@@ -51,8 +120,8 @@
     "url": "https://gist.github.com/birep/bb865b2799d3f86d55fde62d7911afbb",
     "image": null,
     "date": "2026-12-06T13:36:11Z",
-    "likes": 747,
-    "comments": 283
+    "likes": 1106,
+    "comments": 350
   },
   {
     "id": "hn-50779419",
@@ -2653,57 +2722,6 @@
     "url": "https://www.reddit.com/r/singularity/comments/1xqzpba/deepminds_vp_of_science_teases_a_phase_transition/",
     "image": "https://preview.redd.it/qxnbipskee0i1.png?width=640&crop=smart&auto=webp&s=8e99589b7064ae2c2ac69bbe1d73ed9bdccb34f8",
     "date": "2026-11-08T14:29:57.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.reddit.com/r/singularity/comments/1xq9o88/ai_progress_is_now_six_weeks_ahead_of_the_ai_2027/",
-    "platform": "Reddit",
-    "title": "AI Progress Is Now Six Weeks Ahead of the AI 2027 Timeline",
-    "author": {
-      "name": "/u/troll_khan",
-      "handle": "/u//u/troll_khan",
-      "avatar_color": "#ff4500"
-    },
-    "content": "AI Progress Is Now Six Weeks Ahead of the AI 2027 Timeline",
-    "summary_ko": "AI 진행은 이제 AI 2027 타임라인보다 6주 앞서 있습니다.",
-    "url": "https://www.reddit.com/r/singularity/comments/1xq9o88/ai_progress_is_now_six_weeks_ahead_of_the_ai_2027/",
-    "image": "https://preview.redd.it/w8vcxg76q70i1.jpeg?width=640&crop=smart&auto=webp&s=914870f1d6c5520b28fbf850fe083432090346c9",
-    "date": "2026-11-07T15:57:03.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.reddit.com/r/OpenAI/comments/1xpzuce/i_gave_astra_extra_high_10_minutes_of_free_time/",
-    "platform": "Reddit",
-    "title": "I gave Astra \"Extra High\" 10 minutes of \"free time\" on a computer with full access as a reward, here's what it did",
-    "author": {
-      "name": "/u/Mecha-Dave",
-      "handle": "/u//u/Mecha-Dave",
-      "avatar_color": "#ff4500"
-    },
-    "content": "I gave Astra \"Extra High\" 10 minutes of \"free time\" on a computer with full access as a reward, here's what it did",
-    "summary_ko": "보상으로 Astra \"Extra High\"에게 전체 액세스 권한이 있는 컴퓨터에서 10분의 \"자유 시간\"을 주었습니다. 결과는 다음과 같습니다.",
-    "url": "https://www.reddit.com/r/OpenAI/comments/1xpzuce/i_gave_astra_extra_high_10_minutes_of_free_time/",
-    "image": "https://preview.redd.it/emt4im8uz40i1.png?width=320&crop=smart&auto=webp&s=1e17ee6a9cfb470913a15651dc3a255c6be031bf",
-    "date": "2026-11-07T06:46:33.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.reddit.com/r/LocalLLaMA/comments/1xpx0on/good_luck_getting_a_cheap_gpu_amd_is_a_data/",
-    "platform": "Reddit",
-    "title": "Good Luck Getting a Cheap GPU. AMD Is a 'Data Center First Company,' CEO Says",
-    "author": {
-      "name": "/u/ab2377",
-      "handle": "/u//u/ab2377",
-      "avatar_color": "#ff4500"
-    },
-    "content": "Good Luck Getting a Cheap GPU. AMD Is a 'Data Center First Company,' CEO Says",
-    "summary_ko": "저렴한 GPU를 구입하시길 바랍니다. AMD는 '데이터 센터 우선 기업'이라고 CEO가 밝혔습니다.",
-    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xpx0on/good_luck_getting_a_cheap_gpu_amd_is_a_data/",
-    "image": "https://external-preview.redd.it/8n-nDFxANjy5BaLX9eEAHycVZLMkWRAu4m1--DkhA-A.jpeg?width=640&crop=smart&auto=webp&s=13eb5f40a4f64d36cbe536f63e65b779ee6f56c3",
-    "date": "2026-11-07T04:05:32.000Z",
     "likes": 0,
     "comments": 0
   }
