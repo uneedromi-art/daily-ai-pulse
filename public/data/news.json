@@ -1,5 +1,189 @@
 [
   {
+    "id": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+    "platform": "Hugging Face",
+    "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+    "author": {
+      "name": "Hugging Face Blog",
+      "handle": "@huggingface",
+      "avatar_color": "#FFD21E",
+      "avatar_url": null
+    },
+    "content": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+    "summary_ko": "Lenovo Think Station PGX(NVIDIA GB10)에서 소규모 언어 모델로 24시간 안에 구축할 수 있는 것.",
+    "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
+    "image": null,
+    "date": "2026-12-09T19:14:53.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "https://openai.com/index/violence-interventions-in-chatgpt",
+    "platform": "OpenAI",
+    "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+    "author": {
+      "name": "OpenAI News",
+      "handle": "@OpenAI",
+      "avatar_color": "#10A37F",
+      "avatar_url": null
+    },
+    "content": "Learn how Open AI and Moonshot are strengthening Chat GPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+    "summary_ko": "Open AI와 Moonshot이 폭력 관련 피해를 방지하기 위해 채팅 내 경고 및 임시 계정 일시 중지를 통해 Chat GPT 보호 장치를 강화하는 방법을 알아보세요.",
+    "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+    "image": null,
+    "date": "2026-12-09T18:00:00.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+    "platform": "Hugging Face",
+    "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+    "author": {
+      "name": "Hugging Face Blog",
+      "handle": "@huggingface",
+      "avatar_color": "#FFD21E",
+      "avatar_url": null
+    },
+    "content": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+    "summary_ko": "깨어나는 에이전트: CUGA가 듣고, 행동하고, 보고하는 방법",
+    "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+    "image": null,
+    "date": "2026-12-09T17:04:49.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "https://openai.com/index/mazda-openai-automotive-design-astra",
+    "platform": "OpenAI",
+    "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+    "author": {
+      "name": "OpenAI News",
+      "handle": "@OpenAI",
+      "avatar_color": "#10A37F",
+      "avatar_url": null
+    },
+    "content": "Mazda and Open AI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+    "summary_ko": "Mazda와 Open AI는 시뮬레이션을 사용하여 충돌 구성 요소를 테스트하고 공기 역학을 개선하며 향후 연구에 정보를 제공함으로써 자동차 설계용 AI 에이전트를 탐색합니다.",
+    "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+    "image": null,
+    "date": "2026-12-09T16:00:00.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "hn-50822944",
+    "platform": "Hacker News",
+    "title": "Why are we taking AI executives seriously?",
+    "author": {
+      "name": "blackcatsec",
+      "handle": "blackcatsec",
+      "avatar_color": "#FF6600"
+    },
+    "content": "Why are we taking AI executives seriously?",
+    "summary_ko": "우리가 AI 경영진을 진지하게 받아들이는 이유는 무엇입니까?",
+    "url": "https://news.ycombinator.com/item?id=50822944",
+    "image": null,
+    "date": "2026-12-09T14:23:33Z",
+    "likes": 793,
+    "comments": 733
+  },
+  {
+    "id": "https://www.cio.com/article/4258350/ai-리더십-인사이드-안-된다에서-이렇게-하면-된다로.html",
+    "platform": "CIO",
+    "title": "AI 리더십 인사이드 | ‘안 된다’에서 ‘이렇게 하면 된다’로…토스 CISO가 AI 시대를 준비하는 4가지 방법",
+    "lang": "ko",
+    "author": {
+      "name": "CIO 코리아",
+      "handle": "@CIO_KR",
+      "avatar_color": "#E51937",
+      "avatar_url": null
+    },
+    "content": "AI 리더십 인사이드 | ‘안 된다’에서 ‘이렇게 하면 된다’로…토스 CISO가 AI 시대를 준비하는 4가지 방법",
+    "summary_ko": "하지만 지금의 토스는 이 고민에 나름의 답을 갖고 있다. 아니, 정확히 말하면 먼저 부딪혀 보고 있다. AI 보안을 이끄는 조직부터 이를 실행하는 4가지 과제, 그리고 이를 뒷받침할 인재 투자까지. 토스가 내놓은 답을 정리했다. “누가 하나” 고민하던 AI 보안, 협의체로 풀다 ‘AI 보안은 누구 몫인가’라는 질문에 토스가 내놓은 답은 의외였다. 한곳에 맡기는 대신, 관련 부서를 모두 한자리에 모은 것이다. AI 거버넌스, AI 플랫폼, 보안, 개인정보보호, IT 내부통제, 데이터 플랫폼 등 각 조직의 장이 매주 ‘AI 협의체’라는 이름으로 모여 의논한다.",
+    "url": "https://www.cio.com/article/4258350/ai-리더십-인사이드-안-된다에서-이렇게-하면-된다로.html",
+    "image": "https://b2b-contenthub.com/wp-content/uploads/2026/12/toss_ciso_2.jpg?quality=50&amp;strip=all&amp;w=1024",
+    "date": "2026-12-09T06:57:38.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "https://www.cio.com/article/4258343/2030-더-좋은-기술로는-부족하다한국-기술-스타트.html",
+    "platform": "CIO",
+    "title": "“20~30% 더 좋은 기술로는 부족하다”…한국 기술 스타트업의 미국 진출 성공 조건",
+    "lang": "ko",
+    "author": {
+      "name": "CIO 코리아",
+      "handle": "@CIO_KR",
+      "avatar_color": "#E51937",
+      "avatar_url": null
+    },
+    "content": "“20~30% 더 좋은 기술로는 부족하다”…한국 기술 스타트업의 미국 진출 성공 조건",
+    "summary_ko": "한국 기술 스타트업이 미국 시장에 진출하려면 무엇부터 해야 할까. 현지 법인을 설립해야 할까. 투자자를 찾아야 할까. 아니면 첫 미국 고객을 확보해야 할까. 9일 서울 코엑스에서 열린 글로벌 스타트업 행사 ‘컴업(COMEUP) 2026’에서는 한국 기술 스타트업의 미국 진출을 주제로 패널 토론이 열렸다. 창업자와 투자자, 법률 전문가가 참여해 현지 법인 설립부터 고객 확보, 기술 경쟁력을 사업 성과로 연결하는 방안까지 각자의 경험을 바탕으로 답을 내놨다.",
+    "url": "https://www.cio.com/article/4258343/2030-더-좋은-기술로는-부족하다한국-기술-스타트.html",
+    "image": null,
+    "date": "2026-12-09T06:43:07.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "https://www.cio.com/article/4258338/오픈ai-신임-한국-대표에-정기현-전-lg전자-부사장-선임.html",
+    "platform": "CIO",
+    "title": "오픈AI, 신임 한국 대표에 정기현 전 LG전자 부사장 선임",
+    "lang": "ko",
+    "author": {
+      "name": "CIO 코리아",
+      "handle": "@CIO_KR",
+      "avatar_color": "#E51937",
+      "avatar_url": null
+    },
+    "content": "오픈AI, 신임 한국 대표에 정기현 전 LG전자 부사장 선임",
+    "summary_ko": "정기현 대표는 국내외 IT 기업에서 25년 이상 제품 개발과 사업 운영을 이끌어 온 인물이다. 최근까지 LG전자 부사장으로 AI 홈 사업을 담당하며 애플 등 글로벌 기업과의 파트너십을 이끌고, AI와 AI 에이전트를 제품과 생활 공간에 적용하는 사업을 추진했다. 2019년부터 2022년까지는 메타 한국 대표를 지냈다.",
+    "url": "https://www.cio.com/article/4258338/오픈ai-신임-한국-대표에-정기현-전-lg전자-부사장-선임.html",
+    "image": null,
+    "date": "2026-12-09T06:17:53.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "https://www.cio.com/article/4258335/잘-쓰는-직원-넘어-의심하는-직원을-키워라-ai-위험-줄이.html",
+    "platform": "CIO",
+    "title": "‘잘 쓰는 직원’ 넘어 ‘의심하는 직원’을 키워라…AI 위험 줄이는 교육의 조건",
+    "lang": "ko",
+    "author": {
+      "name": "CIO 코리아",
+      "handle": "@CIO_KR",
+      "avatar_color": "#E51937",
+      "avatar_url": null
+    },
+    "content": "‘잘 쓰는 직원’ 넘어 ‘의심하는 직원’을 키워라…AI 위험 줄이는 교육의 조건",
+    "summary_ko": "그동안 기업의 AI 투자 논의는 생산성을 높이고 사업 목표를 효율적으로 달성하는 데 집중됐다. 하지만 AI가 업무 곳곳에 자리 잡으면서 IT 리더에게 새로운 과제가 생겼다. 직원이 AI에 어디까지 일을 맡길 수 있는지, 특히 AI 도구를 사용하다 실수가 생기면 누가 책임지는지 명확한 기준을 제시하는 일이다. 글로벌 로펌 허버트 스미스 프리힐스 크레이머(Herbert Smith Freehills Kramer)의 라훌 차브라 응용 AI 담당 이사는 “AI가 조직의 책임 구조를 근본적으로 바꾸지는 않는다.",
+    "url": "https://www.cio.com/article/4258335/잘-쓰는-직원-넘어-의심하는-직원을-키워라-ai-위험-줄이.html",
+    "image": null,
+    "date": "2026-12-09T06:07:56.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "https://www.cio.com/article/4258329/ai-전문가-채용-말고-사내-학습-모임부터-글로벌-보안-리.html",
+    "platform": "CIO",
+    "title": "AI 전문가 채용 말고, 사내 학습 모임부터…글로벌 보안 리더들의 역량 격차 해법",
+    "lang": "ko",
+    "author": {
+      "name": "CIO 코리아",
+      "handle": "@CIO_KR",
+      "avatar_color": "#E51937",
+      "avatar_url": null
+    },
+    "content": "AI 전문가 채용 말고, 사내 학습 모임부터…글로벌 보안 리더들의 역량 격차 해법",
+    "summary_ko": "AI로 인해 사이버보안팀에 필요한 역량이 달라지고 있다. 기업이 사람을 뽑거나 교육하는 속도로는 이 변화를 따라가기 어렵다. 보안 리더들이 조직 안에서 인재를 키울 새로운 방법을 찾는 이유다. CIO. com의 모회사 파운드리의 보안 우선순위 조사에 따르면, 보안 리더들이 내년 투자 1순위로 꼽은 분야는 AI였다. 최고정보보호책임자(CISO) 3명 중 2명은 현재 사용하는 외부 업체의 보안 도구를 대체할 AI 솔루션을 자체 개발할 계획이다. 보안 예산이 늘고 CISO들이 AI와 자동화로 보안 역량을 강화하려는 가운데 또 다른 과제가 떠올랐다.",
+    "url": "https://www.cio.com/article/4258329/ai-전문가-채용-말고-사내-학습-모임부터-글로벌-보안-리.html",
+    "image": null,
+    "date": "2026-12-09T05:57:13.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
     "id": "https://www.cio.com/article/4258286/ai-에이전트도-자유롭게-갈아탄다-오픈ai-ms-엔비디아-표.html",
     "platform": "CIO",
     "title": "“AI 에이전트도 자유롭게 갈아탄다”…오픈AI·MS·엔비디아, 표준화 추진",
@@ -68,8 +252,25 @@
     "url": "https://web.eecs.umich.edu/~paulgrub/essay.html",
     "image": null,
     "date": "2026-12-08T19:57:30Z",
-    "likes": 271,
-    "comments": 100
+    "likes": 499,
+    "comments": 207
+  },
+  {
+    "id": "hn-50812260",
+    "platform": "Hacker News",
+    "title": "I am curious about the anti-AI motivations",
+    "author": {
+      "name": "tosh",
+      "handle": "tosh",
+      "avatar_color": "#FF6600"
+    },
+    "content": "I am curious about the anti-AI motivations",
+    "summary_ko": "AI 반대 동기가 궁금하다",
+    "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+    "image": null,
+    "date": "2026-12-08T18:25:27Z",
+    "likes": 502,
+    "comments": 1289
   },
   {
     "id": "https://openai.com/index/vulnerability-response-with-ai",
@@ -103,8 +304,8 @@
     "url": "https://openrouter.ai/state-of-ai/2026",
     "image": null,
     "date": "2026-12-08T17:00:16Z",
-    "likes": 380,
-    "comments": 133
+    "likes": 618,
+    "comments": 198
   },
   {
     "id": "hn-50806994",
@@ -383,7 +584,7 @@
     "summary_ko": "커밋 튜닝: 주석이 달린 근거 없이 추론 모델 교육",
     "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/",
     "image": null,
-    "date": "2026-12-04T16:05:12.000Z",
+    "date": "2026-12-04T16:05:00.000Z",
     "likes": 0,
     "comments": 0
   },
@@ -2542,202 +2743,6 @@
     "url": "https://www.reddit.com/r/singularity/comments/1xsivix/the_adeptus_mechanicus_welcomes_its_first/",
     "image": "https://preview.redd.it/vl76wl1ibr0i1.jpeg?width=640&crop=smart&auto=webp&s=a864c74a5f2198ebd9f68a147884851216dfb055",
     "date": "2026-11-10T09:49:24.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.cio.com/article/4246649/cio-%ec%a7%81%eb%ac%b4-%ec%84%a4%eb%aa%85%ec%84%9c%ea%b0%80-%ec%8b%a4%ec%8b%9c%ea%b0%84%ec%9c%bc%eb%a1%9c-%ea%b0%9c%ec%a0%95%eb%90%98%ea%b3%a0-%ec%9e%88%eb%8b%a4.html",
-    "platform": "CIO",
-    "title": "AI 가치 실현 막는 ‘레거시 67%·변화 관리 55%’···CIO는 두 과제를 함께 풀어야",
-    "lang": "ko",
-    "author": {
-      "name": "CIO 코리아",
-      "handle": "@CIO_KR",
-      "avatar_color": "#E51937",
-      "avatar_url": null
-    },
-    "content": "AI 가치 실현 막는 ‘레거시 67%·변화 관리 55%’···CIO는 두 과제를 함께 풀어야",
-    "summary_ko": "TIAA의 전국 고객상담센터 직원들은 한때 여러 화면을 오가며 업무를 처리했다. 화면을 모두 출력해 일렬로 늘어놓으면 길이가 81인치, 약 206cm에 달했다. “농구 선수 키만큼 길었다. ” 퇴직연금·투자 서비스 기업 TIAA에서 수년간 기술 조직을 이끌다 현재 최고운영책임자(COO)를 맡고 있는 사스트리 두르바술라의 설명이다. 계좌에 관한 질문 하나에 답하려면 11개 시스템에 흩어진 화면을 모두 살펴봐야 할 때도 있었다. 두르바술라에 따르면 과거 CIO라면 더 나은 인터페이스를 만드는 데 먼저 눈을 돌렸을 것이다. 핵심 결정은 직접 개발할지, 구매할지였다.",
-    "url": "https://www.cio.com/article/4246649/cio-%ec%a7%81%eb%ac%b4-%ec%84%a4%eb%aa%85%ec%84%9c%ea%b0%80-%ec%8b%a4%ec%8b%9c%ea%b0%84%ec%9c%bc%eb%a1%9c-%ea%b0%9c%ec%a0%95%eb%90%98%ea%b3%a0-%ec%9e%88%eb%8b%a4.html",
-    "image": null,
-    "date": "2026-11-10T06:34:09.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.cio.com/article/4246636/%ec%96%91%ec%9e%90%ec%bb%b4%ed%93%a8%ed%8c%85%ec%9d%98-%ea%b8%b0%eb%8c%80%ec%99%80-%ed%98%84%ec%8b%a4-%ec%82%ac%ec%9d%b4.html",
-    "platform": "CIO",
-    "title": "칼럼 | 양자컴퓨팅의 기대와 현실 사이···CIO는 무엇부터 준비해야 하나",
-    "lang": "ko",
-    "author": {
-      "name": "CIO 코리아",
-      "handle": "@CIO_KR",
-      "avatar_color": "#E51937",
-      "avatar_url": null
-    },
-    "content": "칼럼 | 양자컴퓨팅의 기대와 현실 사이···CIO는 무엇부터 준비해야 하나",
-    "summary_ko": "오늘날 CIO가 양자컴퓨팅과 관련해 저지를 수 있는 가장 값비싼 실수는 너무 일찍 투자하는 것이 아닐 수 있다. 아키텍처와 경제성에 미칠 영향을 이해하지 못한 채 잘못된 이유로 엉뚱한 역량에 투자하는 것이 더 큰 실수일 수 있다. 필자는 규제가 엄격하고 복잡한 환경에서 수십 년간 기업의 기술, 아키텍처, 현대화, 혁신을 이끌며 같은 패턴을 반복해서 목격했다. 기술에 대한 열기가 조직의 준비 속도를 앞지른다. 자본이 투입되고, 플랫폼이 고착화되며, 의존 관계가 늘어난다. 그러나 비즈니스 가치를 입증하기는 여전히 어렵다. 양자컴퓨팅도 이런 패턴을 되풀이할 위험이 있다.",
-    "url": "https://www.cio.com/article/4246636/%ec%96%91%ec%9e%90%ec%bb%b4%ed%93%a8%ed%8c%85%ec%9d%98-%ea%b8%b0%eb%8c%80%ec%99%80-%ed%98%84%ec%8b%a4-%ec%82%ac%ec%9d%b4.html",
-    "image": null,
-    "date": "2026-11-10T06:25:23.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.cio.com/article/4246627/%eb%8d%b0%ec%9d%b4%ed%84%b0%ec%84%bc%ed%84%b0-%ec%95%84%eb%8b%99%eb%8b%88%eb%8b%a4-%ec%bb%b4%ed%93%a8%ed%8a%b8-%ec%ba%a0%ed%8d%bc%ec%8a%a4%ec%9e%85%eb%8b%88%eb%8b%a4.html",
-    "platform": "CIO",
-    "title": "“데이터센터 아닙니다, 컴퓨트 캠퍼스입니다”…오픈AI, 반대 여론에 개명에 전력 감축 약속까지",
-    "lang": "ko",
-    "author": {
-      "name": "CIO 코리아",
-      "handle": "@CIO_KR",
-      "avatar_color": "#E51937",
-      "avatar_url": null
-    },
-    "content": "“데이터센터 아닙니다, 컴퓨트 캠퍼스입니다”…오픈AI, 반대 여론에 개명에 전력 감축 약속까지",
-    "summary_ko": "오픈AI가 지역사회와 기술 기업 간 대립으로 번진 데이터센터 논쟁에 대응해, 전력망에 부담이 커지는 시간대에 전력 수요를 줄이겠다는 방안을 내놨다. 오픈AI는 데이터센터를 둘러싼 부정적인 여론도 의식하고 있다. 부정적인 인식을 누그러뜨리려는 듯 데이터센터에 ‘컴퓨트 캠퍼스’(compute campuses)라는 새 이름을 붙였다. 멕시코만(Gulf of Mexico)을 미국만(Gulf of America)으로 바꾸거나, 인공지능(artificial intelligence)을 초지능(super intelligence)으로 재포장하는 최근 흐름과도 맞닿아 있다.",
-    "url": "https://www.cio.com/article/4246627/%eb%8d%b0%ec%9d%b4%ed%84%b0%ec%84%bc%ed%84%b0-%ec%95%84%eb%8b%99%eb%8b%88%eb%8b%a4-%ec%bb%b4%ed%93%a8%ed%8a%b8-%ec%ba%a0%ed%8d%bc%ec%8a%a4%ec%9e%85%eb%8b%88%eb%8b%a4.html",
-    "image": null,
-    "date": "2026-11-10T06:15:52.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.cio.com/article/4246622/%ec%97%94%eb%b9%84%eb%94%94%ec%95%84-%ed%94%bc%ec%a7%80%ec%bb%ac-ai%eb%b6%80%ed%84%b0-%ec%97%90%ec%9d%b4%ec%a0%84%ed%8a%b8%ea%b9%8c%ec%a7%80-%ed%98%84%ec%9e%a5-%ed%86%b5%ed%95%a9-%ea%b0%95.html",
-    "platform": "CIO",
-    "title": "엔비디아, 피지컬 AI부터 에이전트까지 ‘현장 통합’ 강조···SKT·리벨리온과 소버린 인프라 협력",
-    "lang": "ko",
-    "author": {
-      "name": "CIO 코리아",
-      "handle": "@CIO_KR",
-      "avatar_color": "#E51937",
-      "avatar_url": null
-    },
-    "content": "엔비디아, 피지컬 AI부터 에이전트까지 ‘현장 통합’ 강조···SKT·리벨리온과 소버린 인프라 협력",
-    "summary_ko": "“로보틱스 기술, 향후 10년 황금기 진입” 디푸 탈라(Deepu Talla) 엔비디아 로보틱스·엣지 AI 부문 부사장은 기조연설에서 로보틱스가 향후 10년간 황금기에 들어섰다고 진단했다. 그는 “제조업의 90%는 중소기업이 차지하지만, 최근까지만 해도 기술이 이런 현장에 배치될 만큼 충분하지 않았다”라며 “피지컬 AI는 대부분 사람이 개입하지 않는 환경에서 작동하기 때문에 디지털 AI보다 정확성, 신뢰성, 안전성 요구 수준이 훨씬 높다”라고 설명했다. 탈라 부사장은 지난해 두 가지 기술이 성숙하면서 이런 한계가 풀리기 시작했다고 말했다.",
-    "url": "https://www.cio.com/article/4246622/%ec%97%94%eb%b9%84%eb%94%94%ec%95%84-%ed%94%bc%ec%a7%80%ec%bb%ac-ai%eb%b6%80%ed%84%b0-%ec%97%90%ec%9d%b4%ec%a0%84%ed%8a%b8%ea%b9%8c%ec%a7%80-%ed%98%84%ec%9e%a5-%ed%86%b5%ed%95%a9-%ea%b0%95.html",
-    "image": null,
-    "date": "2026-11-10T05:55:42.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.reddit.com/r/singularity/comments/1xsde10/the_chinese_threat/",
-    "platform": "Reddit",
-    "title": "The Chinese threat",
-    "author": {
-      "name": "/u/PhilosophyforOne",
-      "handle": "/u//u/PhilosophyforOne",
-      "avatar_color": "#ff4500"
-    },
-    "content": "The Chinese threat",
-    "summary_ko": "중국의 위협",
-    "url": "https://www.reddit.com/r/singularity/comments/1xsde10/the_chinese_threat/",
-    "image": "https://preview.redd.it/res339nznp0i1.png?width=640&crop=smart&auto=webp&s=b613e3359d6678bb196b73925f7b17d2601ebf9a",
-    "date": "2026-11-10T04:16:19.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.reddit.com/r/singularity/comments/1xs9fqh/this_completely_reshapes_the_economy/",
-    "platform": "Reddit",
-    "title": "This completely reshapes the economy",
-    "author": {
-      "name": "/u/Charuru",
-      "handle": "/u//u/Charuru",
-      "avatar_color": "#ff4500"
-    },
-    "content": "This completely reshapes the economy",
-    "summary_ko": "이는 경제를 완전히 재구성합니다.",
-    "url": "https://www.reddit.com/r/singularity/comments/1xs9fqh/this_completely_reshapes_the_economy/",
-    "image": "https://preview.redd.it/c1kh7dy8po0i1.png?width=640&crop=smart&auto=webp&s=ae8eec7c5f597c5ffc6ff14677e16fe399149fcf",
-    "date": "2026-11-10T01:01:21.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://research.google/blog/exploring-the-worlds-languages-with-language-explorer/",
-    "platform": "Google",
-    "title": "Exploring the world's languages with Language Explorer",
-    "author": {
-      "name": "Google Research",
-      "handle": "@GoogleAI",
-      "avatar_color": "#4285F4",
-      "avatar_url": null
-    },
-    "content": "Natural Language Processing",
-    "summary_ko": "언어 탐색기로 세계의 언어를 탐험해보세요",
-    "url": "https://research.google/blog/exploring-the-worlds-languages-with-language-explorer/",
-    "image": null,
-    "date": "2026-11-09T20:29:39.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.reddit.com/r/singularity/comments/1xs1y29/claude_fable_52_built_a_playable_gears_of_war/",
-    "platform": "Reddit",
-    "title": "Claude Fable 5.2 built a playable Gears of War clone in Unreal Engine from a 3-line prompt, complete with enemy AI, cover mechanics and active reloading. After testing it with over 100 billion tokens, Matthew Berman calls it “by far the best model” he’s ever used.",
-    "author": {
-      "name": "/u/141_1337",
-      "handle": "/u//u/141_1337",
-      "avatar_color": "#ff4500"
-    },
-    "content": "Claude Fable 5.2 built a playable Gears of War clone in Unreal Engine from a 3-line prompt, complete with enemy AI, cover mechanics and active reloading. After testing it with over 100 billion tokens, Matthew Berman calls it “by far the best model” he’s ever used.",
-    "summary_ko": "Claude Fable 5.2는 적 AI, 엄폐 메커니즘, 활성 재로딩 기능을 갖춘 3줄 프롬프트를 통해 Unreal Engine에서 플레이 가능한 Gears of War 클론을 구축했습니다. 1000억 개 이상의 토큰으로 테스트한 후 Matthew Berman은 이를 자신이 사용해본 \"단연 최고의 모델\"이라고 부릅니다.",
-    "url": "https://www.reddit.com/r/singularity/comments/1xs1y29/claude_fable_52_built_a_playable_gears_of_war/",
-    "image": "https://external-preview.redd.it/bXNvcWt0aHo2bjBpMfoJs0bdCmGgzU2i2w2n85G33dCJHd36udbcCqcEOL82.png?width=640&crop=smart&auto=webp&s=eff2050a664b84fbfb15e9452317d434776f2ea3",
-    "date": "2026-11-09T19:57:29.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.reddit.com/r/singularity/comments/1xrvqoo/skyrim_modder_uses_ai_to_help_reverseengineer_the/",
-    "platform": "Reddit",
-    "title": "Skyrim modder uses AI to help reverse-engineer the game's 15-year-old engine, adding real-time terrain editing, modular construction, and NPC navigation to player-built structures.",
-    "author": {
-      "name": "/u/141_1337",
-      "handle": "/u//u/141_1337",
-      "avatar_color": "#ff4500"
-    },
-    "content": "Skyrim modder uses AI to help reverse-engineer the game's 15-year-old engine, adding real-time terrain editing, modular construction, and NPC navigation to player-built structures.",
-    "summary_ko": "Skyrim 모더는 AI를 사용하여 게임의 15년 된 엔진을 리버스 엔지니어링하고 실시간 지형 편집, 모듈식 구성 및 플레이어가 만든 구조물에 NPC 탐색을 추가합니다.",
-    "url": "https://www.reddit.com/r/singularity/comments/1xrvqoo/skyrim_modder_uses_ai_to_help_reverseengineer_the/",
-    "image": "https://external-preview.redd.it/dWFlYjd1cGsybTBpMRMbYhan0gDfXxf633hhB1t5SkRq3W-Oh_TQUza65J-b.png?width=320&crop=smart&auto=webp&s=bb3387a0e08e37c2c06ecebc24c3b760ab3134b6",
-    "date": "2026-11-09T16:10:46.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.reddit.com/r/OpenAI/comments/1xrsmch/i_am_sorry_everyone/",
-    "platform": "Reddit",
-    "title": "I am sorry everyone.",
-    "author": {
-      "name": "/u/TechnicalCloud2047",
-      "handle": "/u//u/TechnicalCloud2047",
-      "avatar_color": "#ff4500"
-    },
-    "content": "I am sorry everyone.",
-    "summary_ko": "죄송합니다 여러분.",
-    "url": "https://www.reddit.com/r/OpenAI/comments/1xrsmch/i_am_sorry_everyone/",
-    "image": "https://preview.redd.it/kzg5cwc4hl0i1.jpeg?width=320&crop=smart&auto=webp&s=17068e6fe8416ec0b281cc536da770ad20b57408",
-    "date": "2026-11-09T14:10:13.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.reddit.com/r/singularity/comments/1xrr40n/jensen_does_not_run_his_personal_life_in_single/",
-    "platform": "Reddit",
-    "title": "Jensen does not run his personal life in single thread",
-    "author": {
-      "name": "/u/aprx4",
-      "handle": "/u//u/aprx4",
-      "avatar_color": "#ff4500"
-    },
-    "content": "Jensen does not run his personal life in single thread",
-    "summary_ko": "Jensen은 개인 생활을 단일 스레드로 운영하지 않습니다.",
-    "url": "https://www.reddit.com/r/singularity/comments/1xrr40n/jensen_does_not_run_his_personal_life_in_single/",
-    "image": "https://preview.redd.it/ittkz4165l0i1.jpeg?width=640&crop=smart&auto=webp&s=af9817adb1128dcc3dce2e46863cf3959a7c355d",
-    "date": "2026-11-09T13:03:13.000Z",
     "likes": 0,
     "comments": 0
   }
