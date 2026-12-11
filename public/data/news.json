@@ -1,5 +1,185 @@
 [
   {
+    "id": "https://www.cio.com/article/4259576/연봉-협상-때-내세울-ai-역량-15선-ai-엔지니어링-24로-1위.html",
+    "platform": "CIO",
+    "title": "연봉 협상 때 내세울 AI 역량 15선…’AI 엔지니어링’ 24%로 1위",
+    "lang": "ko",
+    "author": {
+      "name": "CIO 코리아",
+      "handle": "@CIO_KR",
+      "avatar_color": "#E51937",
+      "avatar_url": null
+    },
+    "content": "연봉 협상 때 내세울 AI 역량 15선…’AI 엔지니어링’ 24%로 1위",
+    "summary_ko": "AI가 산업 전반에 변화를 일으키면서 기업이 인재를 채용할 때 더 높은 보상을 지급할 의향이 있는 기술도 달라지고 있다. 시장조사업체 푸트 파트너스는 올해 7월부터 10월까지 미국과 캐나다의 5,000여 개 기업이 제공한 데이터를 분석해 IT 및 기술 전문가가 높은 연봉을 받을 수 있는 AI 기술을 파악했다. 보고서에 따르면 조사 대상인 자격증을 요구하지 않는 IT 기술 755개를 기준으로 평균 추가 현금 보상률은 9%였다. 그러나 순위 상위권에 오른 기술을 보유한 인재에게 기업은 최대 24% 높은 기본급을 제시하고 있다.",
+    "url": "https://www.cio.com/article/4259576/연봉-협상-때-내세울-ai-역량-15선-ai-엔지니어링-24로-1위.html",
+    "image": null,
+    "date": "2026-12-11T08:02:43.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "https://www.cio.com/article/4259570/같은-업무인데-비용은-4배-ms의-새-ai-과금-체계가-기업에.html",
+    "platform": "CIO",
+    "title": "같은 업무인데 비용은 4배…MS의 새 AI 과금 체계가 기업에 던지는 과제",
+    "lang": "ko",
+    "author": {
+      "name": "CIO 코리아",
+      "handle": "@CIO_KR",
+      "avatar_color": "#E51937",
+      "avatar_url": null
+    },
+    "content": "같은 업무인데 비용은 4배…MS의 새 AI 과금 체계가 기업에 던지는 과제",
+    "summary_ko": "예측 가능한 사용자당 소프트웨어 라이선스 과금 방식이 AI 에이전트가 실제로 수행한 작업량에 따라 비용을 지불하는 보다 복잡한 방식으로 바뀌고 있다. 마이크로소프트(MS)도 이런 흐름에 맞춰 다이내믹스 365의 코파일럿 크레딧(Copilot Credits) 소비량을 작업 복잡도와 연계하기로 했다. 현재 과금 체계에서는 단순한 단일 단계 작업이든 복잡한 다단계 워크플로우든 개별 작업에 동일한 양의 크레딧이 소모된다. 그러나 2027년 1월부터는 다이내믹스 365 에이전트가 수행하는 작업에 따라 크레딧 소비량이 달라지며, 그 차이도 상당할 수 있다.",
+    "url": "https://www.cio.com/article/4259570/같은-업무인데-비용은-4배-ms의-새-ai-과금-체계가-기업에.html",
+    "image": null,
+    "date": "2026-12-11T07:43:53.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "hn-50848787",
+    "platform": "Hacker News",
+    "title": "Is your son an open source AI hacker?",
+    "author": {
+      "name": "lxe",
+      "handle": "lxe",
+      "avatar_color": "#FF6600"
+    },
+    "content": "Is your son an open source AI hacker?",
+    "summary_ko": "당신의 아들은 오픈소스 AI 해커인가요?",
+    "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+    "image": null,
+    "date": "2026-12-11T05:00:21Z",
+    "likes": 479,
+    "comments": 98
+  },
+  {
+    "id": "hn-50847856",
+    "platform": "Hacker News",
+    "title": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+    "author": {
+      "name": "toss1",
+      "handle": "toss1",
+      "avatar_color": "#FF6600"
+    },
+    "content": "US govt and frontier AI labs plotting to kill off open-weight AI models?",
+    "summary_ko": "미국 정부와 개척 AI 연구소가 개방형 AI 모델을 죽이려고 계획하고 있습니까?",
+    "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
+    "image": null,
+    "date": "2026-12-11T02:39:54Z",
+    "likes": 614,
+    "comments": 309
+  },
+  {
+    "id": "https://www.cio.com/article/4259480/신기술-쏟아진-aws-리인벤트-2026한국-it-리더가-주목할-3가.html",
+    "platform": "CIO",
+    "title": "신기술 쏟아진 AWS 리인벤트 2026…한국 IT 리더가 주목할 3가지는?",
+    "lang": "ko",
+    "author": {
+      "name": "CIO 코리아",
+      "handle": "@CIO_KR",
+      "avatar_color": "#E51937",
+      "avatar_url": null
+    },
+    "content": "신기술 쏟아진 AWS 리인벤트 2026…한국 IT 리더가 주목할 3가지는?",
+    "summary_ko": "AWS코리아는 10일 기자간담회를 열고 이번 리인벤트의 주요 발표 내용과 기술 전략을 소개했다. 발표를 맡은 윤석찬 AWS코리아 수석 테크 에반젤리스트는 AI 에이전트를 클라우드의 새로운 ‘슈퍼 유저(Super User)’로 정의하고, 이에 맞춰 클라우드 기술 전반이 변화하고 있다고 설명했다.",
+    "url": "https://www.cio.com/article/4259480/신기술-쏟아진-aws-리인벤트-2026한국-it-리더가-주목할-3가.html",
+    "image": null,
+    "date": "2026-12-11T01:27:54.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+    "platform": "Hugging Face",
+    "title": "The Open Data Behind Nemotron Models",
+    "author": {
+      "name": "Hugging Face Blog",
+      "handle": "@huggingface",
+      "avatar_color": "#FFD21E",
+      "avatar_url": null
+    },
+    "content": "The Open Data Behind Nemotron Models",
+    "summary_ko": "Nemotron 모델 이면의 공개 데이터",
+    "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+    "image": null,
+    "date": "2026-12-10T19:15:09.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+    "platform": "Hugging Face",
+    "title": "Training the next Olmo with Google Cloud TPUs",
+    "author": {
+      "name": "Hugging Face Blog",
+      "handle": "@huggingface",
+      "avatar_color": "#FFD21E",
+      "avatar_url": null
+    },
+    "content": "Training the next Olmo with Google Cloud TPUs",
+    "summary_ko": "Google Cloud TPU로 차세대 Olmo 교육",
+    "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+    "image": null,
+    "date": "2026-12-10T15:05:52.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "https://openai.com/index/investing-in-san-francisco-housing",
+    "platform": "OpenAI",
+    "title": "Investing in San Francisco",
+    "author": {
+      "name": "OpenAI News",
+      "handle": "@OpenAI",
+      "avatar_color": "#10A37F",
+      "avatar_url": null
+    },
+    "content": "Open AI is committing up to $100 million in loans to the Housing Accelerator Fund. The goal is to help stalled housing projects in San Francisco break ground.",
+    "summary_ko": "Open AI는 Housing Accelerator Fund에 최대 1억 달러의 대출을 약속하고 있습니다. 목표는 샌프란시스코에서 정체된 주택 프로젝트가 착공되도록 돕는 것입니다.",
+    "url": "https://openai.com/index/investing-in-san-francisco-housing",
+    "image": null,
+    "date": "2026-12-10T15:00:00.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "https://openai.com/index/honoring-human-rights-defenders",
+    "platform": "OpenAI",
+    "title": "Honoring human rights defenders",
+    "author": {
+      "name": "OpenAI News",
+      "handle": "@OpenAI",
+      "avatar_color": "#10A37F",
+      "avatar_url": null
+    },
+    "content": "On Human Rights Day, Open AI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
+    "summary_ko": "인권의 날을 맞아 Open AI는 AI를 활용하는 인권 운동가들을 위한 리소스를 공유합니다. 계정을 보호하고, 데이터를 관리하고, 우려사항을 보고하는 방법을 알아보세요.",
+    "url": "https://openai.com/index/honoring-human-rights-defenders",
+    "image": null,
+    "date": "2026-12-10T14:00:00.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "hn-50833479",
+    "platform": "Hacker News",
+    "title": "A bill to provide for federal oversight of frontier AI [pdf]",
+    "author": {
+      "name": "freakynit",
+      "handle": "freakynit",
+      "avatar_color": "#FF6600"
+    },
+    "content": "A bill to provide for federal oversight of frontier AI [pdf]",
+    "summary_ko": "프론티어 AI에 대한 연방 감독을 제공하는 법안 [pdf]",
+    "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+    "image": null,
+    "date": "2026-12-10T04:24:35Z",
+    "likes": 438,
+    "comments": 342
+  },
+  {
     "id": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
     "platform": "Hugging Face",
     "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
@@ -85,8 +265,8 @@
     "url": "https://news.ycombinator.com/item?id=50822944",
     "image": null,
     "date": "2026-12-09T14:23:33Z",
-    "likes": 793,
-    "comments": 733
+    "likes": 843,
+    "comments": 784
   },
   {
     "id": "https://www.cio.com/article/4258350/ai-리더십-인사이드-안-된다에서-이렇게-하면-된다로.html",
@@ -2618,131 +2798,6 @@
     "url": "https://www.reddit.com/r/singularity/comments/1xtjj5g/ts_is_too_funny/",
     "image": "https://preview.redd.it/y7eqt08f0w0i1.jpeg?width=640&crop=smart&auto=webp&s=4e0871cf1a8068ee08a842ce6b1695def1d0fd0c",
     "date": "2026-11-11T14:44:23.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.reddit.com/r/LocalLLaMA/comments/1xtdwps/nvidia_reportedly_cancels_geforce_rtx_5080_24gb/",
-    "platform": "Reddit",
-    "title": "NVIDIA reportedly cancels GeForce RTX 5080 24GB launch, brings back 16GB model over GDDR7 costs",
-    "author": {
-      "name": "/u/Norwood_Reaper_",
-      "handle": "/u//u/Norwood_Reaper_",
-      "avatar_color": "#ff4500"
-    },
-    "content": "NVIDIA reportedly cancels GeForce RTX 5080 24GB launch, brings back 16GB model over GDDR7 costs",
-    "summary_ko": "NVIDIA는 GeForce RTX 5080 24GB 출시를 취소하고 GDDR7 비용보다 16GB 모델을 다시 출시한다고 합니다.",
-    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xtdwps/nvidia_reportedly_cancels_geforce_rtx_5080_24gb/",
-    "image": "https://external-preview.redd.it/LFt9xWx0UdyhRJkFkn-HQ8OLQiyvZRf8ITvO0Rx4lvQ.jpeg?width=640&crop=smart&auto=webp&s=337ee88328f8ada41f2c5590674de74ba5c930d5",
-    "date": "2026-11-11T09:58:50.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.cio.com/article/4247153/%eb%8d%b0%ec%9d%b4%ed%84%b0%eb%a7%8c-%ed%98%84%ec%a7%80%ec%97%90-%eb%91%90%eb%a9%b4-%ec%a3%bc%ea%b6%8c-%ed%99%95%eb%b3%b4-%ed%82%a4-%ea%b4%80%eb%a6%ac-%ea%b8%b0%eb%b0%80-%ec%bb%b4%ed%93%a8%ed%8c%85.html",
-    "platform": "CIO",
-    "title": "데이터만 현지에 두면 주권 확보? …키 관리·기밀 컴퓨팅 빠지면 ‘반쪽 주권’",
-    "lang": "ko",
-    "author": {
-      "name": "CIO 코리아",
-      "handle": "@CIO_KR",
-      "avatar_color": "#E51937",
-      "avatar_url": null
-    },
-    "content": "데이터만 현지에 두면 주권 확보? …키 관리·기밀 컴퓨팅 빠지면 ‘반쪽 주권’",
-    "summary_ko": "데이터 저장 위치를 바꾸는 것만으로 데이터 주권을 확보할 수는 없다. 실질적인 통제권을 보장하는 기술도 구현해야 한다. 각국의 현지 업체는 자사의 서비스를 대안으로 적극 제시하고 있다. 미국 업체 역시 자사가 제공하는 폭넓은 서비스를 계속 활용하면서도 고객이 더 많은 선택권을 가질 수 있도록 노력하고 있다. 그러나 소버린 클라우드 리전의 약속을 현실로 만들려면 암호화 키, 접근 절차, 기밀 컴퓨팅 문제를 해결해야 한다. 그만큼 비용과 의존성, 운영 책임도 늘어난다. 미국 클라우드 서비스를 이용할 때 가장 먼저 우려되는 것은 클라우드법(CLOUD Act)이다.",
-    "url": "https://www.cio.com/article/4247153/%eb%8d%b0%ec%9d%b4%ed%84%b0%eb%a7%8c-%ed%98%84%ec%a7%80%ec%97%90-%eb%91%90%eb%a9%b4-%ec%a3%bc%ea%b6%8c-%ed%99%95%eb%b3%b4-%ed%82%a4-%ea%b4%80%eb%a6%ac-%ea%b8%b0%eb%b0%80-%ec%bb%b4%ed%93%a8%ed%8c%85.html",
-    "image": null,
-    "date": "2026-11-11T07:52:23.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.cio.com/article/4247143/sap-vm%ec%9b%a8%ec%96%b4-%ec%9e%90%eb%b0%94-%ea%b5%90%ec%b2%b4-%ea%b2%80%ed%86%a0-1%ec%88%9c%ec%9c%84-%ec%8b%a4%ec%a0%9c-%ec%a0%84%ed%99%98%ec%97%94-%ec%b5%9c%eb%8c%80-4%eb%85%84-%ea%b1%b8%eb%a0%a4.html",
-    "platform": "CIO",
-    "title": "SAP·VM웨어·자바, 교체 검토 1순위…실제 전환엔 최대 4년 걸려",
-    "lang": "ko",
-    "author": {
-      "name": "CIO 코리아",
-      "handle": "@CIO_KR",
-      "avatar_color": "#E51937",
-      "avatar_url": null
-    },
-    "content": "SAP·VM웨어·자바, 교체 검토 1순위…실제 전환엔 최대 4년 걸려",
-    "summary_ko": "CIO들이 기업용 소프트웨어 포트폴리오 재편에 나서고 있다. 규모가 크거나 조직 깊숙이 자리 잡았다는 이유만으로 교체 검토 대상에서 제외되는 소프트웨어는 없다. 라이선스 비용 인상, 업체의 지원 종료, AI로 개발한 대안에 대한 기대 속에 IT 리더들은 VM웨어, SAP ERP 제품군, 오라클 자바 등 주요 기업용 소프트웨어를 교체 검토 목록에 올리고 있다. 세 업체는 논평 요청에 응답하지 않았다. 이런 흐름을 이끄는 요인 중 하나는 나날이 개선되는 AI 코딩 도구의 기능이다.",
-    "url": "https://www.cio.com/article/4247143/sap-vm%ec%9b%a8%ec%96%b4-%ec%9e%90%eb%b0%94-%ea%b5%90%ec%b2%b4-%ea%b2%80%ed%86%a0-1%ec%88%9c%ec%9c%84-%ec%8b%a4%ec%a0%9c-%ec%a0%84%ed%99%98%ec%97%94-%ec%b5%9c%eb%8c%80-4%eb%85%84-%ea%b1%b8%eb%a0%a4.html",
-    "image": null,
-    "date": "2026-11-11T04:19:51.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.cio.com/article/4247135/ai-%ec%86%8c%ec%9c%a0-%ea%b8%b0%ec%97%85%ea%b3%bc-ai-%ec%9e%84%ec%b0%a8-%ea%b8%b0%ec%97%85-%ec%83%88%eb%a1%9c%ec%9a%b4-%eb%94%94%ec%a7%80%ed%84%b8-%ea%b2%a9%ec%b0%a8%ea%b0%80-%ec%98%a8%eb%8b%a4.html",
-    "platform": "CIO",
-    "title": "칼럼 | ‘AI 소유 기업’과 ‘AI 임차 기업’···새로운 디지털 격차가 온다",
-    "lang": "ko",
-    "author": {
-      "name": "CIO 코리아",
-      "handle": "@CIO_KR",
-      "avatar_color": "#E51937",
-      "avatar_url": null
-    },
-    "content": "칼럼 | ‘AI 소유 기업’과 ‘AI 임차 기업’···새로운 디지털 격차가 온다",
-    "summary_ko": "지난 2년간 인공지능을 둘러싼 논의는 주로 도입에 집중됐다. 어떤 조직이 AI 도구를 사용하는가? 어떤 기업이 업무 흐름에 생성형 AI를 통합하고 있는가? 어떤 팀이 자동화와 생산성 향상을 실험하고 있는가? 그러나 이런 도입 열풍의 이면에서는 더 중요한 구조적 변화가 일어나고 있다. 향후 10년간 기업 기술의 방향을 좌우할 수도 있는 변화다. AI 시대의 진정한 격차는 AI를 사용하는 기업과 사용하지 않는 기업 사이에서 벌어지지 않을 수 있다. 대신 AI 역량을 직접 보유한 기업과 주로 외부 플랫폼에서 빌려 쓰는 기업 사이에서 격차가 나타날 가능성이 있다.",
-    "url": "https://www.cio.com/article/4247135/ai-%ec%86%8c%ec%9c%a0-%ea%b8%b0%ec%97%85%ea%b3%bc-ai-%ec%9e%84%ec%b0%a8-%ea%b8%b0%ec%97%85-%ec%83%88%eb%a1%9c%ec%9a%b4-%eb%94%94%ec%a7%80%ed%84%b8-%ea%b2%a9%ec%b0%a8%ea%b0%80-%ec%98%a8%eb%8b%a4.html",
-    "image": null,
-    "date": "2026-11-11T04:12:16.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.reddit.com/r/singularity/comments/1xt77bh/this_is_so_much_more_impressive_than_any_dancing/",
-    "platform": "Reddit",
-    "title": "This is *so* much more impressive than any dancing or acrobatic feat, because the skateboard can have countless variable states to account for *outside* the system (and it doesn’t appear to have any trackers, gyro/accelerometer/imu on it either) … I genuinely thought this was 3-5 years away…",
-    "author": {
-      "name": "/u/jBby_omg",
-      "handle": "/u//u/jBby_omg",
-      "avatar_color": "#ff4500"
-    },
-    "content": "This is *so* much more impressive than any dancing or acrobatic feat, because the skateboard can have countless variable states to account for *outside* the system (and it doesn’t appear to have any trackers, gyro/accelerometer/imu on it either) … I genuinely thought this was 3-5 years away…",
-    "summary_ko": "이것은 어떤 춤이나 곡예 묘기보다 *너무* 훨씬 인상적입니다. 왜냐하면 스케이트보드는 시스템 *외부*를 설명하기 위해 셀 수 없이 많은 가변 상태를 가질 수 있기 때문입니다(그리고 거기에는 어떤 추적기, 자이로/가속도계/이무도 없는 것 같습니다)… 저는 진심으로 이것이 3~5년 정도 걸릴 것이라고 생각했습니다….",
-    "url": "https://www.reddit.com/r/singularity/comments/1xt77bh/this_is_so_much_more_impressive_than_any_dancing/",
-    "image": null,
-    "date": "2026-11-11T03:25:16.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.reddit.com/r/singularity/comments/1xsucqc/reuters_the_ceos_relationship_with_alice_huang/",
-    "platform": "Reddit",
-    "title": "Reuters: \"The CEO's relationship with Alice Huang helped facilitate shipments of at least $7.5 billion worth of Nvidia chips to Chinese firms\"",
-    "author": {
-      "name": "/u/SnoozeDoggyDog",
-      "handle": "/u//u/SnoozeDoggyDog",
-      "avatar_color": "#ff4500"
-    },
-    "content": "Reuters: \"The CEO's relationship with Alice Huang helped facilitate shipments of at least $7.5 billion worth of Nvidia chips to Chinese firms\"",
-    "summary_ko": "Reuters: \"CEO와 Alice Huang의 관계는 최소 75억 달러 상당의 Nvidia 칩을 중국 기업에 선적하는 데 도움이 되었습니다.\".",
-    "url": "https://www.reddit.com/r/singularity/comments/1xsucqc/reuters_the_ceos_relationship_with_alice_huang/",
-    "image": null,
-    "date": "2026-11-10T18:19:20.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.reddit.com/r/singularity/comments/1xsivix/the_adeptus_mechanicus_welcomes_its_first/",
-    "platform": "Reddit",
-    "title": "The Adeptus Mechanicus welcomes its first mathematics department.",
-    "author": {
-      "name": "/u/141_1337",
-      "handle": "/u//u/141_1337",
-      "avatar_color": "#ff4500"
-    },
-    "content": "The Adeptus Mechanicus welcomes its first mathematics department.",
-    "summary_ko": "Adeptus Mechanicus는 최초의 수학 부서를 환영합니다.",
-    "url": "https://www.reddit.com/r/singularity/comments/1xsivix/the_adeptus_mechanicus_welcomes_its_first/",
-    "image": "https://preview.redd.it/vl76wl1ibr0i1.jpeg?width=640&crop=smart&auto=webp&s=a864c74a5f2198ebd9f68a147884851216dfb055",
-    "date": "2026-11-10T09:49:24.000Z",
     "likes": 0,
     "comments": 0
   }
