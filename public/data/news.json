@@ -1,5 +1,75 @@
 [
   {
+    "id": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "platform": "OpenAI",
+    "title": "Introducing GPT‑6.3 Astra",
+    "author": {
+      "name": "OpenAI News",
+      "handle": "@OpenAI",
+      "avatar_color": "#10A37F",
+      "avatar_url": null
+    },
+    "content": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+    "summary_ko": "GPT‑6.3 Astra 소개",
+    "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+    "image": null,
+    "date": "2026-12-11T19:00:00.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+    "platform": "Google",
+    "title": "10 years: From a landmark paper to one million AI eye screenings",
+    "author": {
+      "name": "Google Research",
+      "handle": "@GoogleAI",
+      "avatar_color": "#4285F4",
+      "avatar_url": null
+    },
+    "content": "Health & Bioscience",
+    "summary_ko": "10년: 획기적인 논문에서 100만 건의 AI 시력 검사까지",
+    "url": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
+    "image": null,
+    "date": "2026-12-11T17:00:02.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "hn-50852005",
+    "platform": "Hacker News",
+    "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+    "author": {
+      "name": "theorchid",
+      "handle": "theorchid",
+      "avatar_color": "#FF6600"
+    },
+    "content": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
+    "summary_ko": "Dario Amodei는 TRACE 법을 통해 공개 LLM을 파괴하고 싶어합니까?",
+    "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+    "image": null,
+    "date": "2026-12-11T12:28:05Z",
+    "likes": 1992,
+    "comments": 961
+  },
+  {
+    "id": "hn-50850418",
+    "platform": "Hacker News",
+    "title": "OpenFace – A permanent archive for open-source AI models",
+    "author": {
+      "name": "RachelF",
+      "handle": "RachelF",
+      "avatar_color": "#FF6600"
+    },
+    "content": "OpenFace – A permanent archive for open-source AI models",
+    "summary_ko": "OpenFace – 오픈 소스 AI 모델을 위한 영구 아카이브",
+    "url": "https://openface.co/",
+    "image": null,
+    "date": "2026-12-11T08:57:01Z",
+    "likes": 956,
+    "comments": 184
+  },
+  {
     "id": "https://www.cio.com/article/4259576/연봉-협상-때-내세울-ai-역량-15선-ai-엔지니어링-24로-1위.html",
     "platform": "CIO",
     "title": "연봉 협상 때 내세울 AI 역량 15선…’AI 엔지니어링’ 24%로 1위",
@@ -51,8 +121,8 @@
     "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
     "image": null,
     "date": "2026-12-11T05:00:21Z",
-    "likes": 479,
-    "comments": 98
+    "likes": 1121,
+    "comments": 196
   },
   {
     "id": "hn-50847856",
@@ -68,8 +138,8 @@
     "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
     "image": null,
     "date": "2026-12-11T02:39:54Z",
-    "likes": 614,
-    "comments": 309
+    "likes": 950,
+    "comments": 484
   },
   {
     "id": "https://www.cio.com/article/4259480/신기술-쏟아진-aws-리인벤트-2026한국-it-리더가-주목할-3가.html",
@@ -87,6 +157,60 @@
     "url": "https://www.cio.com/article/4259480/신기술-쏟아진-aws-리인벤트-2026한국-it-리더가-주목할-3가.html",
     "image": null,
     "date": "2026-12-11T01:27:54.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "https://huggingface.co/blog/training-swarms-part-2",
+    "platform": "Hugging Face",
+    "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+    "author": {
+      "name": "Hugging Face Blog",
+      "handle": "@huggingface",
+      "avatar_color": "#FFD21E",
+      "avatar_url": null
+    },
+    "content": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+    "summary_ko": "Swarms, Solos, Messageboards 및 Artifactory: 떼가 대화하도록 하는 것이 언제 도움이 됩니까?",
+    "url": "https://huggingface.co/blog/training-swarms-part-2",
+    "image": null,
+    "date": "2026-12-11T00:00:00.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "https://huggingface.co/blog/hf-s3ream",
+    "platform": "Hugging Face",
+    "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+    "author": {
+      "name": "Hugging Face Blog",
+      "handle": "@huggingface",
+      "avatar_color": "#FFD21E",
+      "avatar_url": null
+    },
+    "content": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+    "summary_ko": "Amazon S3에서 Hugging Face Buckets으로의 페타바이트 규모 스트리밍 복사본.",
+    "url": "https://huggingface.co/blog/hf-s3ream",
+    "image": null,
+    "date": "2026-12-11T00:00:00.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "platform": "OpenAI",
+    "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+    "author": {
+      "name": "OpenAI News",
+      "handle": "@OpenAI",
+      "avatar_color": "#10A37F",
+      "avatar_url": null
+    },
+    "content": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+    "summary_ko": "Mozilla는 GPT-6 Cyber를 사용한 테스트에서 약 3주 동안 146개의 Firefox 버그를 발견했다고 보고했습니다. 브라우저 엔지니어는 사용자에게 도달하기 전에 결과를 평가하고 수정 사항을 검토합니다.",
+    "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+    "image": null,
+    "date": "2026-12-11T00:00:00.000Z",
     "likes": 0,
     "comments": 0
   },
@@ -2689,115 +2813,6 @@
     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xudeev/nvidias_jensen_huang_resigns_as_ceo_colette_kress/",
     "image": "https://external-preview.redd.it/R32wVYwtPRPs1Q6Cu95skh2ArgKashFTqmvj5dcYPkQ.jpeg?width=640&crop=smart&auto=webp&s=022b7fe6b8a7831d288aa64e2b06f44f9e5803d2",
     "date": "2026-11-12T13:56:51.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.cio.com/article/4247604/%ea%b0%80%ec%b9%98-%ec%97%86%ec%9c%bc%eb%a9%b4-%ea%ba%bc%ec%95%bc-%ed%95%9c%eb%8b%a4-ai-%ec%97%90%ec%9d%b4%ec%a0%84%ed%8a%b8-%ea%b4%80%eb%a6%ac%ec%9d%98-%ea%b8%b0%ec%a4%80%ec%9d%b4-%eb%b0%94%eb%80%90.html",
-    "platform": "CIO",
-    "title": "“가치 없으면 꺼야 한다”···AI 에이전트 관리의 기준이 바뀐다",
-    "lang": "ko",
-    "author": {
-      "name": "CIO 코리아",
-      "handle": "@CIO_KR",
-      "avatar_color": "#E51937",
-      "avatar_url": null
-    },
-    "content": "“가치 없으면 꺼야 한다”···AI 에이전트 관리의 기준이 바뀐다",
-    "summary_ko": "후지필름 바이오테크놀로지스에서는 법무 부서의 계약서 검토를 돕는 AI 에이전트가 12월 초 샌드박스를 벗어나 정식 운영에 들어갈 준비를 하고 있다. 제약·바이오 기업과 협력해 백신과 치료제를 개발하는 위탁개발생산기업(CDMO)인 이 회사에서 계약은 업무의 큰 비중을 차지한다. 법무팀은 계약서를 검토하고 계약 조건이 기준에 부합하는지 확인한 뒤, 법무팀이 살펴볼 수정안을 제안하는 에이전트를 구상했다. 후지필름 바이오테크놀로지스의 최고디지털정보책임자(CDIO) 마이크 토마스코는 “여러 에이전트를 활용하기에 아주 적합한 사례”라고 말했다.",
-    "url": "https://www.cio.com/article/4247604/%ea%b0%80%ec%b9%98-%ec%97%86%ec%9c%bc%eb%a9%b4-%ea%ba%bc%ec%95%bc-%ed%95%9c%eb%8b%a4-ai-%ec%97%90%ec%9d%b4%ec%a0%84%ed%8a%b8-%ea%b4%80%eb%a6%ac%ec%9d%98-%ea%b8%b0%ec%a4%80%ec%9d%b4-%eb%b0%94%eb%80%90.html",
-    "image": null,
-    "date": "2026-11-12T03:08:15.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.cio.com/article/4247594/%ed%81%b4%eb%a1%9c%eb%93%9c-%ec%bd%94%eb%93%9c-%eb%8b%a4%ec%8b%9c-%eb%ac%bb%ec%a7%80-%ec%95%8a%ea%b8%b0-%ea%b8%b0%eb%8a%a5-%ec%9d%b8%ec%a6%9d%ec%a0%95%eb%b3%b4-%ec%9c%a0%ec%b6%9c-%ed%86%b5%eb%a1%9c.html",
-    "platform": "CIO",
-    "title": "클로드 코드 ‘다시 묻지 않기’ 기능, 인증정보 유출 통로로",
-    "lang": "ko",
-    "author": {
-      "name": "CIO 코리아",
-      "handle": "@CIO_KR",
-      "avatar_color": "#E51937",
-      "avatar_url": null
-    },
-    "content": "클로드 코드 ‘다시 묻지 않기’ 기능, 인증정보 유출 통로로",
-    "summary_ko": "앤트로픽의 클로드 코드에서 로컬 명령어 실행 권한을 저장하는 설정 파일이 API 키와 데이터베이스 인증정보 등 수천 개의 비밀정보를 노출하고 있다는 깃가디언(Git Guardian)의 조사 결과가 나왔다. 코드 보안 업체 깃가디언은 공개 깃허브 저장소 2만 3,276곳에 있는 클로드 코드의 ‘. claude/settings. local. json’ 파일에서 서로 다른 비밀정보 3만 1,088개를 확인했다. 이 중 5,343개는 발견 당시에도 유효했다.",
-    "url": "https://www.cio.com/article/4247594/%ed%81%b4%eb%a1%9c%eb%93%9c-%ec%bd%94%eb%93%9c-%eb%8b%a4%ec%8b%9c-%eb%ac%bb%ec%a7%80-%ec%95%8a%ea%b8%b0-%ea%b8%b0%eb%8a%a5-%ec%9d%b8%ec%a6%9d%ec%a0%95%eb%b3%b4-%ec%9c%a0%ec%b6%9c-%ed%86%b5%eb%a1%9c.html",
-    "image": null,
-    "date": "2026-11-12T02:57:50.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.cio.com/article/4247586/%eb%af%b8-%ec%a0%95%eb%b6%80-%ec%95%95%eb%b0%95%ec%97%90-%ec%98%a4%eb%9d%bc%ed%81%b4-%ed%85%90%ec%84%bc%ed%8a%b8-ai-%ea%b3%84%ec%95%bd-%eb%ac%b4%ec%82%b0-70%ec%96%b5-%eb%8b%ac%eb%9f%ac-%ea%b7%9c.html",
-    "platform": "CIO",
-    "title": "미 정부 압박에 오라클·텐센트 AI 계약 무산…70억 달러 규모",
-    "lang": "ko",
-    "author": {
-      "name": "CIO 코리아",
-      "handle": "@CIO_KR",
-      "avatar_color": "#E51937",
-      "avatar_url": null
-    },
-    "content": "미 정부 압박에 오라클·텐센트 AI 계약 무산…70억 달러 규모",
-    "summary_ko": "오라클이 중국 기술 대기업 텐센트에 첨단 AI 컴퓨팅 용량을 임대하기로 한 5년 계약을 취소한 것으로 알려졌다. 트럼프 행정부가 이 계약이 미국의 기술 수출 제한에 미칠 영향을 우려한 데 따른 조치다. 계약 규모는 약 70억 달러, 우리돈 9조 원로 추산됐다. 계약이 성사됐다면 텐센트는 동남아시아 데이터센터에 설치된 엔비디아의 첨단 AI 칩 약 10만 개를 이용할 수 있었을 것이다. 파이낸셜타임스와 다른 매체는 사안에 정통한 관계자를 인용해 계약 취소 소식을 보도했다.",
-    "url": "https://www.cio.com/article/4247586/%eb%af%b8-%ec%a0%95%eb%b6%80-%ec%95%95%eb%b0%95%ec%97%90-%ec%98%a4%eb%9d%bc%ed%81%b4-%ed%85%90%ec%84%bc%ed%8a%b8-ai-%ea%b3%84%ec%95%bd-%eb%ac%b4%ec%82%b0-70%ec%96%b5-%eb%8b%ac%eb%9f%ac-%ea%b7%9c.html",
-    "image": null,
-    "date": "2026-11-12T02:46:00.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.reddit.com/r/LocalLLaMA/comments/1xtvsi7/nvidia_is_preparing_to_oust_nvidia_ceo_jensen/",
-    "platform": "Reddit",
-    "title": "Nvidia is Preparing to Oust Nvidia CEO Jensen Huang",
-    "author": {
-      "name": "/u/fallingdowndizzyvr",
-      "handle": "/u//u/fallingdowndizzyvr",
-      "avatar_color": "#ff4500"
-    },
-    "content": "Nvidia is Preparing to Oust Nvidia CEO Jensen Huang",
-    "summary_ko": "엔비디아는 엔비디아 CEO 젠슨 황을 축출할 준비를 하고 있다.",
-    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xtvsi7/nvidia_is_preparing_to_oust_nvidia_ceo_jensen/",
-    "image": null,
-    "date": "2026-11-11T22:31:56.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://research.google/blog/using-wearables-to-enable-cardiovascular-kidney-metabolic-ckm-risk-profiling-for-personalized-coaching/",
-    "platform": "Google",
-    "title": "Using wearables to enable cardiovascular-kidney-metabolic (CKM) risk profiling for personalized coaching",
-    "author": {
-      "name": "Google Research",
-      "handle": "@GoogleAI",
-      "avatar_color": "#4285F4",
-      "avatar_url": null
-    },
-    "content": "Health & Bioscience",
-    "summary_ko": "웨어러블을 사용하여 맞춤형 코칭을 위한 심혈관-신장-대사(CKM) 위험 프로파일링 지원",
-    "url": "https://research.google/blog/using-wearables-to-enable-cardiovascular-kidney-metabolic-ckm-risk-profiling-for-personalized-coaching/",
-    "image": null,
-    "date": "2026-11-11T19:54:00.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.reddit.com/r/singularity/comments/1xtjj5g/ts_is_too_funny/",
-    "platform": "Reddit",
-    "title": "Ts is too funny",
-    "author": {
-      "name": "/u/Formal-Narwhal-1610",
-      "handle": "/u//u/Formal-Narwhal-1610",
-      "avatar_color": "#ff4500"
-    },
-    "content": "Ts is too funny",
-    "summary_ko": "Ts 너무 웃겨",
-    "url": "https://www.reddit.com/r/singularity/comments/1xtjj5g/ts_is_too_funny/",
-    "image": "https://preview.redd.it/y7eqt08f0w0i1.jpeg?width=640&crop=smart&auto=webp&s=4e0871cf1a8068ee08a842ce6b1695def1d0fd0c",
-    "date": "2026-11-11T14:44:23.000Z",
     "likes": 0,
     "comments": 0
   }
