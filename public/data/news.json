@@ -1,5 +1,22 @@
 [
   {
+    "id": "hn-50863065",
+    "platform": "Hacker News",
+    "title": "Search smuggling: AI rigs its research to prove its point",
+    "author": {
+      "name": "LatentFox",
+      "handle": "LatentFox",
+      "avatar_color": "#FF6600"
+    },
+    "content": "Search smuggling: AI rigs its research to prove its point",
+    "summary_ko": "검색 밀수: AI는 자신의 주장을 입증하기 위해 연구를 조작합니다.",
+    "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+    "image": null,
+    "date": "2026-12-12T06:09:21Z",
+    "likes": 729,
+    "comments": 203
+  },
+  {
     "id": "https://openai.com/index/introducing-gpt-6-3-astra",
     "platform": "OpenAI",
     "title": "Introducing GPT‑6.3 Astra",
@@ -16,6 +33,23 @@
     "date": "2026-12-11T19:00:00.000Z",
     "likes": 0,
     "comments": 0
+  },
+  {
+    "id": "hn-50855968",
+    "platform": "Hacker News",
+    "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+    "author": {
+      "name": "mrkn1",
+      "handle": "mrkn1",
+      "avatar_color": "#FF6600"
+    },
+    "content": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
+    "summary_ko": "규모에 따른 진화 전략: 강화 학습을 뛰어넘는 LLM 미세 조정",
+    "url": "https://arxiv.org/abs/2509.24372",
+    "image": null,
+    "date": "2026-12-11T17:12:56Z",
+    "likes": 223,
+    "comments": 42
   },
   {
     "id": "https://research.google/blog/10-years-from-a-landmark-paper-to-one-million-ai-eye-screenings/",
@@ -36,6 +70,23 @@
     "comments": 0
   },
   {
+    "id": "hn-50854831",
+    "platform": "Hacker News",
+    "title": "Ask HN: Technical books for learning AI?",
+    "author": {
+      "name": "Hack3r1729",
+      "handle": "Hack3r1729",
+      "avatar_color": "#FF6600"
+    },
+    "content": "Ask HN: Technical books for learning AI?",
+    "summary_ko": "HN에게 물어보세요: AI 학습을 위한 기술 서적이요?",
+    "url": "https://news.ycombinator.com/item?id=50854831",
+    "image": null,
+    "date": "2026-12-11T15:57:15Z",
+    "likes": 359,
+    "comments": 147
+  },
+  {
     "id": "hn-50852005",
     "platform": "Hacker News",
     "title": "Dario Amodei wants to destroy open LLMs through the TRACE Act?",
@@ -49,8 +100,8 @@
     "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
     "image": null,
     "date": "2026-12-11T12:28:05Z",
-    "likes": 1992,
-    "comments": 961
+    "likes": 2083,
+    "comments": 1006
   },
   {
     "id": "hn-50850418",
@@ -2616,203 +2667,6 @@
     "url": "https://www.reddit.com/r/OpenAI/comments/1xv9pff/investigators_have_discovered_that_the_top_4/",
     "image": "https://preview.redd.it/29j2726n6e1i1.png?width=140&height=140&crop=1:1,smart&auto=webp&s=5e7f41e98e5a091706eb20634bbcda2db83c6884",
     "date": "2026-11-13T14:44:27.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.cio.com/article/4248274/%ec%b9%bc%eb%9f%bc-%ea%b0%9c%eb%b0%9c%ec%9e%90-%eb%85%b8%ed%8a%b8%eb%b6%81%ec%9d%b4-%ed%94%84%eb%a1%9c%eb%8d%95%ec%85%98-%ed%99%98%ea%b2%bd%ec%9c%bc%eb%a1%9c-ai-%ec%97%90%ec%9d%b4%ec%a0%84%ed%8a%b8.html",
-    "platform": "CIO",
-    "title": "칼럼 | 개발자 노트북이 프로덕션 환경으로···AI 에이전트 시대, 보안 경계를 다시 세워야",
-    "lang": "ko",
-    "author": {
-      "name": "CIO 코리아",
-      "handle": "@CIO_KR",
-      "avatar_color": "#E51937",
-      "avatar_url": null
-    },
-    "content": "칼럼 | 개발자 노트북이 프로덕션 환경으로···AI 에이전트 시대, 보안 경계를 다시 세워야",
-    "summary_ko": "수십 년간 기업의 소프트웨어 개발은 개발자가 비교적 안전하게 실험할 수 있다는 전제에 의존해 왔다. 개발자의 작업 환경과 프로덕션 환경 사이에 안전장치가 있었기 때문이다. 개발·스테이징·프로덕션 환경에는 서로 다른 규칙이 적용됐고, 사람이 중간에서 다음 단계로 넘길 준비가 됐는지 판단했다. 테스트 역시 소프트웨어를 다시 실행해도 예측 가능한 방식으로 동작한다는 전제를 바탕으로 했다. 코딩 에이전트는 이 두 가지 전제를 뒤흔들고 있다.",
-    "url": "https://www.cio.com/article/4248274/%ec%b9%bc%eb%9f%bc-%ea%b0%9c%eb%b0%9c%ec%9e%90-%eb%85%b8%ed%8a%b8%eb%b6%81%ec%9d%b4-%ed%94%84%eb%a1%9c%eb%8d%95%ec%85%98-%ed%99%98%ea%b2%bd%ec%9c%bc%eb%a1%9c-ai-%ec%97%90%ec%9d%b4%ec%a0%84%ed%8a%b8.html",
-    "image": null,
-    "date": "2026-11-13T08:40:59.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.cio.com/article/4248267/%ec%97%94%eb%b9%84%eb%94%94%ec%95%84-%ed%9b%84%ec%9e%84-ceo-%eb%ac%bc%ec%83%89-%ec%95%a0%ed%94%8c%ec%97%90%eb%8f%84-%ec%97%ac%ed%8c%8c%c2%b7%c2%b7%c2%b7%ec%95%a0%ed%94%8c-%ec%8b%a4%eb%a6%ac%ec%bd%98.html",
-    "platform": "CIO",
-    "title": "엔비디아 후임 CEO 물색, 애플에도 여파···애플 실리콘 이끈 스루지 물망",
-    "lang": "ko",
-    "author": {
-      "name": "CIO 코리아",
-      "handle": "@CIO_KR",
-      "avatar_color": "#E51937",
-      "avatar_url": null
-    },
-    "content": "엔비디아 후임 CEO 물색, 애플에도 여파···애플 실리콘 이끈 스루지 물망",
-    "summary_ko": "엔비디아가 중국 스파이로 의심되는 인물과의 불륜 스캔들로 물러난 젠슨 황을 대신할 새 CEO를 찾고 있다. AI 열풍에 힘입어 세계에서 가장 중요한 칩 제조업체로 꼽히는 엔비디아로서는 최대한 빨리 정식 CEO를 선임해야 하는 상황이다. 후보군에는 엔비디아 내부 임원뿐 아니라 여러 외부 인사도 포함돼 있다. 애플 사용자와 업계도 이 소식에 주목할 만하다. 블룸버그 보도에서 애플 최고하드웨어책임자(CHO)인 조니 스루지가 엔비디아 차기 CEO의 유력 후보로 거론됐기 때문이다.",
-    "url": "https://www.cio.com/article/4248267/%ec%97%94%eb%b9%84%eb%94%94%ec%95%84-%ed%9b%84%ec%9e%84-ceo-%eb%ac%bc%ec%83%89-%ec%95%a0%ed%94%8c%ec%97%90%eb%8f%84-%ec%97%ac%ed%8c%8c%c2%b7%c2%b7%c2%b7%ec%95%a0%ed%94%8c-%ec%8b%a4%eb%a6%ac%ec%bd%98.html",
-    "image": null,
-    "date": "2026-11-13T08:20:19.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.cio.com/article/4248227/%eb%af%b8-%ec%a0%84%ec%97%ad-%ec%a3%bc%eb%af%bc%ed%88%ac%ed%91%9c%ec%84%9c-%eb%8d%b0%ec%9d%b4%ed%84%b0%ec%84%bc%ed%84%b0-%ea%b7%9c%ec%a0%9c%ec%95%88-%ec%95%95%ec%8a%b9.html",
-    "platform": "CIO",
-    "title": "미 전역 주민투표서 데이터센터 규제안 압승···AI 인프라 확장에 제동",
-    "lang": "ko",
-    "author": {
-      "name": "CIO 코리아",
-      "handle": "@CIO_KR",
-      "avatar_color": "#E51937",
-      "avatar_url": null
-    },
-    "content": "미 전역 주민투표서 데이터센터 규제안 압승···AI 인프라 확장에 제동",
-    "summary_ko": "중간선거에서 타격을 입은 것은 공화당만이 아니었다. 데이터센터와 이를 지지하는 세력도 미국 곳곳에서 치러진 투표에서 참패했다. 이런 우려는 여론에도 드러났다. 데이터센터 개발 반대 진영은 큰 표 차로 승리했다. 정책 전문 언론사 스테이트라인이 인용한 매사추세츠대학교 애머스트 캠퍼스의 여론조사에 따르면, 거주 지역에 AI 데이터센터를 짓는 데 찬성하는 미국인은 11%에 불과했다. 투표 결과의 윤곽이 드러나기까지는 하루가 걸렸다. 데이터센터 관련 투표 결과가 명확해지자 월가도 고개를 숙였고, 기술주가 타격을 받았다.",
-    "url": "https://www.cio.com/article/4248227/%eb%af%b8-%ec%a0%84%ec%97%ad-%ec%a3%bc%eb%af%bc%ed%88%ac%ed%91%9c%ec%84%9c-%eb%8d%b0%ec%9d%b4%ed%84%b0%ec%84%bc%ed%84%b0-%ea%b7%9c%ec%a0%9c%ec%95%88-%ec%95%95%ec%8a%b9.html",
-    "image": null,
-    "date": "2026-11-13T08:08:22.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.reddit.com/r/LocalLLaMA/comments/1xuxxmb/bring_back_the_boss_nvidia_employees_petition_for/",
-    "platform": "Reddit",
-    "title": "‘Bring Back THE Boss’: Nvidia Employees Petition for Jensen Huang’s Return",
-    "author": {
-      "name": "/u/f1yingbanana",
-      "handle": "/u//u/f1yingbanana",
-      "avatar_color": "#ff4500"
-    },
-    "content": "‘Bring Back THE Boss’: Nvidia Employees Petition for Jensen Huang’s Return",
-    "summary_ko": "'Bring Back THE Boss': Jensen Huang의 복귀를 위한 Nvidia 직원 청원.",
-    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xuxxmb/bring_back_the_boss_nvidia_employees_petition_for/",
-    "image": "https://external-preview.redd.it/u8kf9Egko9oeV-MaKaMlkhAC2MymtRUrEZsgIgcAJJM.jpeg?width=640&crop=smart&auto=webp&s=4c4a782f00d376c600d968396c5bc70ecfc263f3",
-    "date": "2026-11-13T04:03:28.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.cio.com/article/4248223/%ec%86%8c%ec%88%98-%ec%9d%b8%ec%9b%90%ec%9d%b4-2%ec%a3%bc-%eb%a7%8c%ec%97%90-19%ea%b0%9c-%ec%a1%b0%ec%a7%81-%ea%b3%b5%ea%b2%a9.html",
-    "platform": "CIO",
-    "title": "소수 인원이 2주 만에 19개 조직 공격···보안업계 우려가 현실로",
-    "lang": "ko",
-    "author": {
-      "name": "CIO 코리아",
-      "handle": "@CIO_KR",
-      "avatar_color": "#E51937",
-      "avatar_url": null
-    },
-    "content": "소수 인원이 2주 만에 19개 조직 공격···보안업계 우려가 현실로",
-    "summary_ko": "팔로알토 네트웍스 유닛42가 오픈소스 AI 침투 테스트 프레임워크 케언(Cairn)을 활용해 최소 19개 조직을 대상으로 25건의 공격 작전을 자율적으로 수행한 중국발 대규모 공격을 추적했다고 12일 밝혔다. 유닛42에 따르면 공격자는 케언에 중국 AI 모델인 즈푸 GLM과 딥시크를 결합해 공격 도구로 활용했다. 유닛42는 팔로알토 네트웍스의 사이버 위협 연구·사고 대응 조직이다. 유닛42는 보고서에서 2026년 8월과 9월에 걸쳐 공격을 관찰했으며, 중국어를 사용하는 공격자가 표적 기업 중 10곳에 무단으로 접근하고 유효한 인증정보 수십 건을 확보했다고 밝혔다.",
-    "url": "https://www.cio.com/article/4248223/%ec%86%8c%ec%88%98-%ec%9d%b8%ec%9b%90%ec%9d%b4-2%ec%a3%bc-%eb%a7%8c%ec%97%90-19%ea%b0%9c-%ec%a1%b0%ec%a7%81-%ea%b3%b5%ea%b2%a9.html",
-    "image": null,
-    "date": "2026-11-13T02:40:54.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.cio.com/article/4248218/%ec%8b%9c%ec%8a%a4%ec%bd%94-%ed%81%b4%eb%a1%9c%eb%93%9c-%eb%af%b8%ed%86%a0%ec%8a%a4%eb%a1%9c-ai-%ec%97%90%ec%9d%b4%ec%a0%84%ed%8a%b8-%eb%b3%b4%ec%95%88-%ea%b0%95%ed%99%94.html",
-    "platform": "CIO",
-    "title": "시스코, ‘클로드 미토스’로 AI 에이전트 보안 강화···배포 전 취약점 찾는다",
-    "lang": "ko",
-    "author": {
-      "name": "CIO 코리아",
-      "handle": "@CIO_KR",
-      "avatar_color": "#E51937",
-      "avatar_url": null
-    },
-    "content": "시스코, ‘클로드 미토스’로 AI 에이전트 보안 강화···배포 전 취약점 찾는다",
-    "summary_ko": "시스코가 AI 디펜스(AI Defense)에 앤트로픽의 클로드 미토스(Claude Mythos) 지원을 추가했다. 기업 고객이 잠재적 공격자보다 먼저 AI 에이전트의 취약점을 신속하게 찾아내도록 지원하기 위해서다. 시스코의 에이미 창 AI 위협 인텔리전스·보안 연구 총괄과 비크람 바라칸탐 AI 소프트웨어·플랫폼 제품 관리 선임 디렉터는 공식 블로그를 통해 AI 에이전트의 책임이 늘고 기업 데이터베이스, 애플리케이션, 인증정보, 업무 워크플로우 등의 자원에 접근할 수 있게 되면서 기업 전반에 보안 문제가 발생할 수 있다고 지적했다.",
-    "url": "https://www.cio.com/article/4248218/%ec%8b%9c%ec%8a%a4%ec%bd%94-%ed%81%b4%eb%a1%9c%eb%93%9c-%eb%af%b8%ed%86%a0%ec%8a%a4%eb%a1%9c-ai-%ec%97%90%ec%9d%b4%ec%a0%84%ed%8a%b8-%eb%b3%b4%ec%95%88-%ea%b0%95%ed%99%94.html",
-    "image": null,
-    "date": "2026-11-13T02:33:42.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.reddit.com/r/LocalLLaMA/comments/1xuvexw/stories_coming_out_about_jensen/",
-    "platform": "Reddit",
-    "title": "Stories coming out about Jensen",
-    "author": {
-      "name": "/u/Charuru",
-      "handle": "/u//u/Charuru",
-      "avatar_color": "#ff4500"
-    },
-    "content": "Stories coming out about Jensen",
-    "summary_ko": "Jensen에 관해 나오는 이야기",
-    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xuvexw/stories_coming_out_about_jensen/",
-    "image": "https://preview.redd.it/65on3u19ea1i1.png?width=640&crop=smart&auto=webp&s=101f91dbd35373886c8b813c9411091bbe590e41",
-    "date": "2026-11-13T01:58:53.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.reddit.com/r/singularity/comments/1xuqlkb/judging_by_the_current_exponential_rate_jensen/",
-    "platform": "Reddit",
-    "title": "Judging by the current exponential rate, Jensen Huang's affairs should exceed all human population by December. We are not ready for what's coming",
-    "author": {
-      "name": "/u/GutiV",
-      "handle": "/u//u/GutiV",
-      "avatar_color": "#ff4500"
-    },
-    "content": "Judging by the current exponential rate, Jensen Huang's affairs should exceed all human population by December. We are not ready for what's coming",
-    "summary_ko": "현재의 기하급수적인 비율로 판단하면 Jensen Huang의 업무는 12월까지 모든 인구를 초과해야 합니다. 우리는 앞으로 일어날 일에 준비가 되어 있지 않습니다.",
-    "url": "https://www.reddit.com/r/singularity/comments/1xuqlkb/judging_by_the_current_exponential_rate_jensen/",
-    "image": "https://preview.redd.it/n5h6nr60b91i1.png?width=640&crop=smart&auto=webp&s=557efa7ba089e231af1435c6d946c353d0ff5aae",
-    "date": "2026-11-12T22:21:15.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.reddit.com/r/singularity/comments/1xuhhvn/china_offers_jensen_new_opportunities/",
-    "platform": "Reddit",
-    "title": "China offers Jensen new opportunities",
-    "author": {
-      "name": "/u/canadianjohnson",
-      "handle": "/u//u/canadianjohnson",
-      "avatar_color": "#ff4500"
-    },
-    "content": "China offers Jensen new opportunities",
-    "summary_ko": "중국은 Jensen에게 새로운 기회를 제공합니다",
-    "url": "https://www.reddit.com/r/singularity/comments/1xuhhvn/china_offers_jensen_new_opportunities/",
-    "image": "https://preview.redd.it/g2jvndlnl71i1.png?width=640&crop=smart&auto=webp&s=d6e514af5002f6970eecb7562b3e8b330c4bbf37",
-    "date": "2026-11-12T16:36:27.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.reddit.com/r/singularity/comments/1xudfv3/jensen_huang_resigns/",
-    "platform": "Reddit",
-    "title": "Jensen Huang Resigns",
-    "author": {
-      "name": "/u/TorturedPoet30",
-      "handle": "/u//u/TorturedPoet30",
-      "avatar_color": "#ff4500"
-    },
-    "content": "Jensen Huang Resigns",
-    "summary_ko": "젠슨 황 사임",
-    "url": "https://www.reddit.com/r/singularity/comments/1xudfv3/jensen_huang_resigns/",
-    "image": "https://preview.redd.it/m240ptrqt61i1.png?width=640&crop=smart&auto=webp&s=1c27feace847282253132b1b32275fed38da0845",
-    "date": "2026-11-12T13:58:25.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.reddit.com/r/LocalLLaMA/comments/1xudeev/nvidias_jensen_huang_resigns_as_ceo_colette_kress/",
-    "platform": "Reddit",
-    "title": "Nvidia's Jensen Huang Resigns as CEO, Colette Kress Named Interim",
-    "author": {
-      "name": "/u/ShreckAndDonkey123",
-      "handle": "/u//u/ShreckAndDonkey123",
-      "avatar_color": "#ff4500"
-    },
-    "content": "Nvidia's Jensen Huang Resigns as CEO, Colette Kress Named Interim",
-    "summary_ko": "Nvidia의 Jensen Huang이 CEO로 사임하고 Colette Kress가 임시로 임명되었습니다.",
-    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xudeev/nvidias_jensen_huang_resigns_as_ceo_colette_kress/",
-    "image": "https://external-preview.redd.it/R32wVYwtPRPs1Q6Cu95skh2ArgKashFTqmvj5dcYPkQ.jpeg?width=640&crop=smart&auto=webp&s=022b7fe6b8a7831d288aa64e2b06f44f9e5803d2",
-    "date": "2026-11-12T13:56:51.000Z",
     "likes": 0,
     "comments": 0
   }
