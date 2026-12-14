@@ -1,5 +1,168 @@
 [
   {
+    "id": "https://www.cio.com/article/4260185/에이전트가-권한-밖-데이터를-건드리기-전에-컨텍스.html",
+    "platform": "CIO",
+    "title": "에이전트가 권한 밖 데이터를 건드리기 전에…‘컨텍스트 레이어’가 필요한 이유",
+    "lang": "ko",
+    "author": {
+      "name": "CIO 코리아",
+      "handle": "@CIO_KR",
+      "avatar_color": "#E51937",
+      "avatar_url": null
+    },
+    "content": "에이전트가 권한 밖 데이터를 건드리기 전에…‘컨텍스트 레이어’가 필요한 이유",
+    "summary_ko": "IT 리더들은 AI를 도입하면서 업무 맥락이 성패를 좌우한다는 점을 체감하고 있다. CIO는 AI 도구에 컨텍스트 레이어를 추가해 구체적인 비즈니스 요구에 맞게 AI를 활용할 수 있다. 컨텍스트 레이어는 AI가 조직 고유의 데이터와 업무 절차, 운영 방식을 파악할 수 있게 한다. 조직을 대신해 조치를 취하는 AI 에이전트를 수십~수백 개 배포할수록 이 계층의 중요성은 커진다. 그러나 많은 IT 리더가 AI 도입을 서두르면서 컨텍스트 레이어 설계를 건너뛰고 파일럿부터 시작했다. 그 여파는 에이전틱 AI가 실제 업무에 투입되면 본격적으로 드러날 수 있다.",
+    "url": "https://www.cio.com/article/4260185/에이전트가-권한-밖-데이터를-건드리기-전에-컨텍스.html",
+    "image": null,
+    "date": "2026-12-14T02:19:07.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "hn-50883914",
+    "platform": "Hacker News",
+    "title": "Young viewers are losing interest in AI-made content",
+    "author": {
+      "name": "randycupertino",
+      "handle": "randycupertino",
+      "avatar_color": "#FF6600"
+    },
+    "content": "Young viewers are losing interest in AI-made content",
+    "summary_ko": "젊은 시청자들은 AI가 만든 콘텐츠에 흥미를 잃고 있습니다.",
+    "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+    "image": null,
+    "date": "2026-12-14T01:37:28Z",
+    "likes": 491,
+    "comments": 585
+  },
+  {
+    "id": "https://www.cio.com/article/4260154/칼럼-맞춤-연동으로-붙잡던-시대-끝-mcp가-데이터-업체.html",
+    "platform": "CIO",
+    "title": "칼럼 | 맞춤 연동으로 붙잡던 시대 끝…MCP가 데이터 업체 ‘락인’을 흔든다",
+    "lang": "ko",
+    "author": {
+      "name": "CIO 코리아",
+      "handle": "@CIO_KR",
+      "avatar_color": "#E51937",
+      "avatar_url": null
+    },
+    "content": "칼럼 | 맞춤 연동으로 붙잡던 시대 끝…MCP가 데이터 업체 ‘락인’을 흔든다",
+    "summary_ko": "대부분의 시장 진출(GTM) 조직이 쓰는 시장 정보는 특정 시점에 내려받은 파일에 담겨 있다. 오늘날 GTM 조직에서 시장 정보는 브라우저 탭 하나에 갇혀 있고, 이를 다른 도구로 옮기는 일은 사람 몫이다. 운영 담당자가 월요일에 CSV를 내려받고 화요일에 이메일 발송 자동화 도구에 올리면, 목요일에야 월요일 시점의 데이터를 바탕으로 캠페인이 시작된다. 목요일 오후면 접촉하려던 임원이 회사를 옮기거나, 대상 기업이 인수되거나, 사업 우선순위가 바뀌기도 한다. CSV에는 이런 변화가 반영되지 않는다.",
+    "url": "https://www.cio.com/article/4260154/칼럼-맞춤-연동으로-붙잡던-시대-끝-mcp가-데이터-업체.html",
+    "image": null,
+    "date": "2026-12-14T01:32:36.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "https://www.cio.com/article/4260144/야간-전화-면접부터-급여-데이터-검증까지-dhl의-인사-ai.html",
+    "platform": "CIO",
+    "title": "야간 전화 면접부터 급여 데이터 검증까지…DHL의 인사 AI 실험",
+    "lang": "ko",
+    "author": {
+      "name": "CIO 코리아",
+      "handle": "@CIO_KR",
+      "avatar_color": "#E51937",
+      "avatar_url": null
+    },
+    "content": "야간 전화 면접부터 급여 데이터 검증까지…DHL의 인사 AI 실험",
+    "summary_ko": "토비아스 셸하스(Tobias Schellhaas)는 DHL에서 직원 경험과 기술, 인사 데이터를 담당하는 수석부사장이다. 글로벌 인재 채용과 인사 업무 자동화, 직원 데이터, 전사 데이터 분석도 총괄한다. 최근 열린 ‘오라클 AI 월드 2026’에서 그는 AI를 대규모로 도입하기에 앞서, 도입 효과를 높이기 위해 인사 부서가 데이터를 어떻게 통합했는지 설명했다. 가령 DHL이 현장 인력 50명을 뽑는 공고에 2,000명이 지원한다고 하자. 채용팀이 1,200명의 지원서를 검토한 뒤 필요한 인력을 확보하면 나머지 800명은 평가받을 기회가 없다.",
+    "url": "https://www.cio.com/article/4260144/야간-전화-면접부터-급여-데이터-검증까지-dhl의-인사-ai.html",
+    "image": null,
+    "date": "2026-12-14T01:21:32.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "https://www.cio.com/article/4260133/삼성전자-모덱서스-인수로-북미-데이터센터-냉각-시.html",
+    "platform": "CIO",
+    "title": "삼성전자, 모덱서스 인수로 북미 데이터센터 냉각 시장 확대",
+    "lang": "ko",
+    "author": {
+      "name": "CIO 코리아",
+      "handle": "@CIO_KR",
+      "avatar_color": "#E51937",
+      "avatar_url": null
+    },
+    "content": "삼성전자, 모덱서스 인수로 북미 데이터센터 냉각 시장 확대",
+    "summary_ko": "삼성전자가 열관리 및 상업용 냉난방공조(HVAC) 장비 제조업체 모덱서스 솔루션스(Modexus Solutions)를 약 145억 달러(약 19조 원)에 인수하기로 합의했다고 9일 밝혔다. 삼성전자 역대 최대 규모의 인수다. 모덱서스의 발표에 따르면 삼성전자는 모덱서스 주식 1주당 267. 35달러를 현금으로 지급한다. 미국 위스콘신주에 본사를 둔 모덱서스는 첨단 열관리 기술과 상업용 냉난방 시스템, 데이터센터 냉각 솔루션을 전문으로 한다. 양사 이사회는 이번 거래를 만장일치로 승인했다.",
+    "url": "https://www.cio.com/article/4260133/삼성전자-모덱서스-인수로-북미-데이터센터-냉각-시.html",
+    "image": null,
+    "date": "2026-12-14T01:13:25.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "https://www.cio.com/article/4260163/mbc-구글-클라우드-제미나이-도입현업이-ai-에이전트.html",
+    "platform": "CIO",
+    "title": "MBC, 구글 클라우드 제미나이 도입…현업이 AI 에이전트 직접 만든다",
+    "lang": "ko",
+    "author": {
+      "name": "CIO 코리아",
+      "handle": "@CIO_KR",
+      "avatar_color": "#E51937",
+      "avatar_url": null
+    },
+    "content": "MBC, 구글 클라우드 제미나이 도입…현업이 AI 에이전트 직접 만든다",
+    "summary_ko": "구글 클라우드는 14일 문화방송(MBC)이 자사의 기업용 AI 플랫폼 제미나이 엔터프라이즈를 도입했다고 밝혔다. MBC는 자료 조사와 문서 작성 등 반복 업무를 줄이고, 임직원이 콘텐츠 기획과 제작, 취재에 더 많은 시간을 쓸 수 있도록 맞춤형 AI 에이전트 적용을 확대할 계획이다. 구글 보도자료에 따르면, 이번 도입 배경에는 ‘섀도 AI’ 문제가 있다. 임직원이 개인 계정으로 AI 도구를 쓰면 회사는 어떤 데이터가 입력됐는지 파악하기 어렵고, 대외비나 내부 자료가 외부로 유출될 위험도 커진다.",
+    "url": "https://www.cio.com/article/4260163/mbc-구글-클라우드-제미나이-도입현업이-ai-에이전트.html",
+    "image": null,
+    "date": "2026-12-14T01:02:00.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "hn-50879862",
+    "platform": "Hacker News",
+    "title": "AI is writing the equivalent of the public internet every 15 days",
+    "author": {
+      "name": "theanonymousone",
+      "handle": "theanonymousone",
+      "avatar_color": "#FF6600"
+    },
+    "content": "AI is writing the equivalent of the public internet every 15 days",
+    "summary_ko": "AI는 15일마다 공용 인터넷에 해당하는 내용을 작성하고 있습니다.",
+    "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+    "image": null,
+    "date": "2026-12-13T19:06:06Z",
+    "likes": 408,
+    "comments": 259
+  },
+  {
+    "id": "hn-50869724",
+    "platform": "Hacker News",
+    "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+    "author": {
+      "name": "xnx",
+      "handle": "xnx",
+      "avatar_color": "#FF6600"
+    },
+    "content": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+    "summary_ko": "AI 에이전트, 303개 모니터의 키로 HDMI의 HDCP 2.x 암호화 해독",
+    "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+    "image": null,
+    "date": "2026-12-12T21:18:38Z",
+    "likes": 591,
+    "comments": 188
+  },
+  {
+    "id": "hn-50869544",
+    "platform": "Hacker News",
+    "title": "OpenAI reportedly sees major revenue slowdown",
+    "author": {
+      "name": "serdemozkan",
+      "handle": "serdemozkan",
+      "avatar_color": "#FF6600"
+    },
+    "content": "OpenAI reportedly sees major revenue slowdown",
+    "summary_ko": "OpenAI는 매출이 크게 둔화되는 것으로 알려졌습니다.",
+    "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+    "image": null,
+    "date": "2026-12-12T21:00:02Z",
+    "likes": 210,
+    "comments": 172
+  },
+  {
     "id": "hn-50863065",
     "platform": "Hacker News",
     "title": "Search smuggling: AI rigs its research to prove its point",
@@ -2564,109 +2727,6 @@
     "url": "https://www.reddit.com/r/singularity/comments/1xw0rl8/ai_video_has_come_pretty_far/",
     "image": "https://external-preview.redd.it/NXQ5dDJlc3JpazFpMQT18-fAMeKlBvImrg3gxG1zgMJX1veDC4XCWEC54BqT.jpeg?width=640&crop=smart&auto=webp&s=b114155296885f2020a0ce334baae78afbf0639f",
     "date": "2026-11-14T12:01:52.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.reddit.com/r/singularity/comments/1xvvfp7/jensen_huang_in_the_secret_council_meetings_last/",
-    "platform": "Reddit",
-    "title": "Jensen Huang in the secret council meetings last week:",
-    "author": {
-      "name": "/u/theimposingshadow",
-      "handle": "/u//u/theimposingshadow",
-      "avatar_color": "#ff4500"
-    },
-    "content": "Jensen Huang in the secret council meetings last week:",
-    "summary_ko": "지난 주 비밀 의회 회의에서 Jensen Huang은 다음과 같이 말했습니다.",
-    "url": "https://www.reddit.com/r/singularity/comments/1xvvfp7/jensen_huang_in_the_secret_council_meetings_last/",
-    "image": "https://preview.redd.it/yflpdcdmqi1i1.jpeg?width=640&crop=smart&auto=webp&s=5df1b567261b25c29eaa82ec8c76b5597aa9ec8a",
-    "date": "2026-11-14T06:33:13.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.reddit.com/r/LocalLLaMA/comments/1xvsb5f/instead_of_lowering_gpu_prices_former_nvidia_ceo/",
-    "platform": "Reddit",
-    "title": "Instead Of Lowering GPU Prices, Former NVIDIA CEO Jensen Huang Reportedly Financed AI Startups To Absorb Excess Silicon, Shattering The Shortage Perception",
-    "author": {
-      "name": "/u/billy_booboo",
-      "handle": "/u//u/billy_booboo",
-      "avatar_color": "#ff4500"
-    },
-    "content": "Instead Of Lowering GPU Prices, Former NVIDIA CEO Jensen Huang Reportedly Financed AI Startups To Absorb Excess Silicon, Shattering The Shortage Perception",
-    "summary_ko": "GPU 가격을 낮추는 대신, 전 NVIDIA CEO Jensen Huang은 과잉 실리콘을 흡수하기 위해 AI 스타트업에 자금을 지원하여 부족 인식을 깨뜨린 것으로 알려졌습니다.",
-    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xvsb5f/instead_of_lowering_gpu_prices_former_nvidia_ceo/",
-    "image": "https://external-preview.redd.it/T4ZM5Dz4Hzelces8-kLhpTG6pSus2Z2Ly8DOfdAVtEk.jpeg?width=640&crop=smart&auto=webp&s=6be11a5fda295f28016201ff6f429e0e2699c0ea",
-    "date": "2026-11-14T03:40:06.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.reddit.com/r/singularity/comments/1xvqb28/fable_52_in_threejs_without_any_assets_just_code/",
-    "platform": "Reddit",
-    "title": "Fable 5.2 in threejs without any assets, just code.",
-    "author": {
-      "name": "/u/vinis_artstreaks",
-      "handle": "/u//u/vinis_artstreaks",
-      "avatar_color": "#ff4500"
-    },
-    "content": "Fable 5.2 in threejs without any assets, just code.",
-    "summary_ko": "자산 없이 코드만 있는 threejs의 Fable 5.2입니다.",
-    "url": "https://www.reddit.com/r/singularity/comments/1xvqb28/fable_52_in_threejs_without_any_assets_just_code/",
-    "image": "https://external-preview.redd.it/ZDR0cWl1MzBqaDFpMc9R9WgAQKvm0g5JV7GPpt3PcEHNeV49-UzcP5ws_999.jpeg?width=640&crop=smart&auto=webp&s=ba006717f6e9591a92b9b85209f96f92d1d11861",
-    "date": "2026-11-14T01:57:57.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://research.google/blog/advancing-science-engineering-with-antigravitys-teamwork-feature/",
-    "platform": "Google",
-    "title": "Advancing science & engineering with Antigravity’s /teamwork",
-    "author": {
-      "name": "Google Research",
-      "handle": "@GoogleAI",
-      "avatar_color": "#4285F4",
-      "avatar_url": null
-    },
-    "content": "Education Innovation",
-    "summary_ko": "Antigravity의 /팀워크를 통한 과학 및 엔지니어링 발전",
-    "url": "https://research.google/blog/advancing-science-engineering-with-antigravitys-teamwork-feature/",
-    "image": null,
-    "date": "2026-11-13T20:47:18.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.reddit.com/r/singularity/comments/1xva8yj/huang_the_game/",
-    "platform": "Reddit",
-    "title": "Huang: The Game",
-    "author": {
-      "name": "/u/icompletetasks",
-      "handle": "/u//u/icompletetasks",
-      "avatar_color": "#ff4500"
-    },
-    "content": "Huang: The Game",
-    "summary_ko": "황: 더 게임",
-    "url": "https://www.reddit.com/r/singularity/comments/1xva8yj/huang_the_game/",
-    "image": "https://external-preview.redd.it/ZGN6eXlmeXBhZTFpMR09D8Ij8CZHpQiDcDt27ZnlzfceXhxw-W41hrzUxk8e.png?width=640&crop=smart&auto=webp&s=a1b5fa8a5745c68e47cd90528e17192fea1743cf",
-    "date": "2026-11-13T15:06:04.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.reddit.com/r/OpenAI/comments/1xv9pff/investigators_have_discovered_that_the_top_4/",
-    "platform": "Reddit",
-    "title": "Investigators have discovered that the top 4 Chinese AI labs all built their newest models on NVIDIA’s most advanced Blackwell chips, which are barred from export to China.",
-    "author": {
-      "name": "/u/Puzzleheaded-King584",
-      "handle": "/u//u/Puzzleheaded-King584",
-      "avatar_color": "#ff4500"
-    },
-    "content": "Investigators have discovered that the top 4 Chinese AI labs all built their newest models on NVIDIA’s most advanced Blackwell chips, which are barred from export to China.",
-    "summary_ko": "조사관들은 중국의 상위 4개 AI 연구소가 모두 중국으로의 수출이 금지된 NVIDIA의 가장 발전된 Blackwell 칩을 기반으로 최신 모델을 제작했다는 사실을 발견했습니다.",
-    "url": "https://www.reddit.com/r/OpenAI/comments/1xv9pff/investigators_have_discovered_that_the_top_4/",
-    "image": "https://preview.redd.it/29j2726n6e1i1.png?width=140&height=140&crop=1:1,smart&auto=webp&s=5e7f41e98e5a091706eb20634bbcda2db83c6884",
-    "date": "2026-11-13T14:44:27.000Z",
     "likes": 0,
     "comments": 0
   }
