@@ -1,5 +1,131 @@
 [
   {
+    "id": "https://huggingface.co/blog/ibm-research/rad-tfm",
+    "platform": "Hugging Face",
+    "title": "Building Robust and Domain-Adapted Tabular Foundation Models",
+    "author": {
+      "name": "Hugging Face Blog",
+      "handle": "@huggingface",
+      "avatar_color": "#FFD21E",
+      "avatar_url": null
+    },
+    "content": "Building Robust and Domain-Adapted Tabular Foundation Models",
+    "summary_ko": "강력한 도메인 적응형 테이블 형식 기반 모델 구축",
+    "url": "https://huggingface.co/blog/ibm-research/rad-tfm",
+    "image": null,
+    "date": "2026-12-15T15:13:08.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "https://www.cio.com/article/4260798/코딩만-잘해서는-안-된다-fde에게-필요한-3가지-역량은.html",
+    "platform": "CIO",
+    "title": "코딩만 잘해서는 안 된다…FDE에게 필요한 3가지 역량은?",
+    "lang": "ko",
+    "author": {
+      "name": "CIO 코리아",
+      "handle": "@CIO_KR",
+      "avatar_color": "#E51937",
+      "avatar_url": null
+    },
+    "content": "코딩만 잘해서는 안 된다…FDE에게 필요한 3가지 역량은?",
+    "summary_ko": "현장 배치 엔지니어는 어떤 일을 하나 현장 배치 엔지니어(Forward Deployed Engineer, FDE)는 고객사에 직접 배치돼 기술팀과 고객 사이의 간극을 좁히는 직무다. 일반적으로 2~3년간 고객사에서 컨설턴트처럼 일하며, 고객사 구성원과 함께 AI 제품과 서비스를 설계·개발하고 기존 시스템과 업무에 통합한다. 이 직무를 처음 널리 알린 기업은 팔란티어 테크놀로지스다. 팔란티어는 2009년부터 이 직무명을 사용했다.",
+    "url": "https://www.cio.com/article/4260798/코딩만-잘해서는-안-된다-fde에게-필요한-3가지-역량은.html",
+    "image": null,
+    "date": "2026-12-15T07:59:59.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "https://www.cio.com/article/4260792/기존-보안-도구에-ai-더했더니-ing뱅크-실제-유출-탐지-25-늘.html",
+    "platform": "CIO",
+    "title": "기존 보안 도구에 AI 더했더니…ING뱅크, 실제 유출 탐지 25% 늘어",
+    "lang": "ko",
+    "author": {
+      "name": "CIO 코리아",
+      "handle": "@CIO_KR",
+      "avatar_color": "#E51937",
+      "avatar_url": null
+    },
+    "content": "기존 보안 도구에 AI 더했더니…ING뱅크, 실제 유출 탐지 25% 늘어",
+    "summary_ko": "ING뱅크는 이메일과 웹 업로드를 통한 데이터 유출을 막고 소스코드에 포함된 인증 정보를 탐지하는 데 AI 기반 보안 분석을 활용한다. 보안관제센터(SOC)에서는 보안 데이터와 행동 패턴, 분석가의 피드백을 바탕으로 조사 우선순위를 정하고 위협 탐지를 개선하고 있다. ING뱅크 보안 분석 책임자 에두아르두 바르바로(Eduardo Barbaro)는 금융기관이 처리하는 보안 데이터의 양이 방대해 의심 사례를 조사하기가 특히 어렵다고 설명했다.",
+    "url": "https://www.cio.com/article/4260792/기존-보안-도구에-ai-더했더니-ing뱅크-실제-유출-탐지-25-늘.html",
+    "image": null,
+    "date": "2026-12-15T07:45:25.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "https://openai.com/index/enterprise-ai-in-2027",
+    "platform": "OpenAI",
+    "title": "AI use is accelerating. So is the gap between companies.",
+    "author": {
+      "name": "OpenAI News",
+      "handle": "@OpenAI",
+      "avatar_color": "#10A37F",
+      "avatar_url": null
+    },
+    "content": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
+    "summary_ko": "2026년에는 엔터프라이즈 AI 사용이 두 배 이상 증가했으며 에이전트는 산업 전반에 걸쳐 확산되었습니다. 프론티어 기업이 AI와 어떻게 협력하고 2027년 에이전트 기업을 준비하는 방법을 알아보세요.",
+    "url": "https://openai.com/index/enterprise-ai-in-2027",
+    "image": null,
+    "date": "2026-12-15T06:00:00.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "https://openai.com/index/norad-tracks-santa-2026",
+    "platform": "OpenAI",
+    "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+    "author": {
+      "name": "OpenAI News",
+      "handle": "@OpenAI",
+      "avatar_color": "#10A37F",
+      "avatar_url": null
+    },
+    "content": "Explore three holiday activities from Open AI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+    "summary_ko": "Holiday Workshop에서 Open AI와 NORAD의 세 가지 휴가 활동을 살펴보세요. 엘프에게 옷을 입히고, 자신만의 장난감을 디자인하고, 고전적인 휴일 이야기를 자신만의 방식으로 바꿔보세요.",
+    "url": "https://openai.com/index/norad-tracks-santa-2026",
+    "image": null,
+    "date": "2026-12-14T20:00:00.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "hn-50893169",
+    "platform": "Hacker News",
+    "title": "Gemini Agent",
+    "author": {
+      "name": "asdfologist",
+      "handle": "asdfologist",
+      "avatar_color": "#FF6600"
+    },
+    "content": "Gemini Agent",
+    "summary_ko": "제미니 에이전트",
+    "url": "https://gemini.google/overview/agent/",
+    "image": null,
+    "date": "2026-12-14T17:12:31Z",
+    "likes": 591,
+    "comments": 293
+  },
+  {
+    "id": "hn-50890747",
+    "platform": "Hacker News",
+    "title": "Ask HN: How do you deal with AI anxiety?",
+    "author": {
+      "name": "JacquesLRB",
+      "handle": "JacquesLRB",
+      "avatar_color": "#FF6600"
+    },
+    "content": "Ask HN: How do you deal with AI anxiety?",
+    "summary_ko": "HN에게 물어보세요: AI 불안을 어떻게 처리합니까?",
+    "url": "https://news.ycombinator.com/item?id=50890747",
+    "image": null,
+    "date": "2026-12-14T14:50:12Z",
+    "likes": 649,
+    "comments": 725
+  },
+  {
     "id": "https://www.cio.com/article/4260185/에이전트가-권한-밖-데이터를-건드리기-전에-컨텍스.html",
     "platform": "CIO",
     "title": "에이전트가 권한 밖 데이터를 건드리기 전에…‘컨텍스트 레이어’가 필요한 이유",
@@ -32,8 +158,8 @@
     "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
     "image": null,
     "date": "2026-12-14T01:37:28Z",
-    "likes": 491,
-    "comments": 585
+    "likes": 579,
+    "comments": 807
   },
   {
     "id": "https://www.cio.com/article/4260154/칼럼-맞춤-연동으로-붙잡던-시대-끝-mcp가-데이터-업체.html",
@@ -125,8 +251,8 @@
     "url": "https://www.sid.ai/research/llm-output-vs-human-text",
     "image": null,
     "date": "2026-12-13T19:06:06Z",
-    "likes": 408,
-    "comments": 259
+    "likes": 449,
+    "comments": 294
   },
   {
     "id": "hn-50869724",
@@ -2659,74 +2785,6 @@
     "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xwxzgj/i_finally_succeed_the_cmp_170hx_voltage_glitch/",
     "image": "https://preview.redd.it/qop0ivudms1i1.jpeg?width=140&height=105&auto=webp&s=6313b380dd9d11280dc6ed01a3f7b406bed4b549",
     "date": "2026-11-15T15:16:24.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.reddit.com/r/singularity/comments/1xwvg9b/gemini_4_hydrogen_just_destroyed_claude_fable_52/",
-    "platform": "Reddit",
-    "title": "Gemini 4 Hydrogen just DESTROYED Claude Fable 5.2 & all other models in the latest benchmark.",
-    "author": {
-      "name": "/u/Pixelied",
-      "handle": "/u//u/Pixelied",
-      "avatar_color": "#ff4500"
-    },
-    "content": "Gemini 4 Hydrogen just DESTROYED Claude Fable 5.2 & all other models in the latest benchmark.",
-    "summary_ko": "Gemini 4 Hydrogen은 최신 벤치마크에서 Claude Fable 5.2 및 기타 모든 모델을 파괴했습니다.",
-    "url": "https://www.reddit.com/r/singularity/comments/1xwvg9b/gemini_4_hydrogen_just_destroyed_claude_fable_52/",
-    "image": "https://preview.redd.it/tie5rcqn2s1i1.jpeg?width=640&crop=smart&auto=webp&s=434ec541572b73be865891f71ec9d2893a403277",
-    "date": "2026-11-15T13:25:45.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.reddit.com/r/LocalLLaMA/comments/1xwr917/europa_the_eus_open_ai_model_is_aiming_for_nearly/",
-    "platform": "Reddit",
-    "title": "EUROPA, the EU's open AI model, is aiming for nearly 1 trillion parameters",
-    "author": {
-      "name": "/u/mawcopolow",
-      "handle": "/u//u/mawcopolow",
-      "avatar_color": "#ff4500"
-    },
-    "content": "EUROPA, the EU's open AI model, is aiming for nearly 1 trillion parameters",
-    "summary_ko": "EU의 개방형 AI 모델인 EUROPA는 거의 1조 개의 매개변수를 목표로 하고 있습니다.",
-    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xwr917/europa_the_eus_open_ai_model_is_aiming_for_nearly/",
-    "image": "https://external-preview.redd.it/MSmlR4nA4wNODy-Xmn0M4SW7f9Fw3NchCAuOxlWirII.jpeg?width=640&crop=smart&auto=webp&s=c2a574526c6d5e505ca553c58281cb6537428d8d",
-    "date": "2026-11-15T09:24:57.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.reddit.com/r/OpenAI/comments/1xwmzgl/built_a_factchecker_that_catches_politicians/",
-    "platform": "Reddit",
-    "title": "built a fact-checker that catches politicians lying in real-time",
-    "author": {
-      "name": "/u/Ok_Measurement5015",
-      "handle": "/u//u/Ok_Measurement5015",
-      "avatar_color": "#ff4500"
-    },
-    "content": "built a fact-checker that catches politicians lying in real-time",
-    "summary_ko": "거짓말하는 정치인을 실시간으로 잡아내는 팩트체커 구축",
-    "url": "https://www.reddit.com/r/OpenAI/comments/1xwmzgl/built_a_factchecker_that_catches_politicians/",
-    "image": "https://external-preview.redd.it/czBmNnQ3cjhscDFpMcpzDhl8bRN0zlXsgkiLQLRuyTuvB_rAh87TQk0U7O4i.png?width=640&crop=smart&auto=webp&s=dd98ab58721630a7e58017978e2f0583fb7ea90c",
-    "date": "2026-11-15T05:05:14.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.reddit.com/r/singularity/comments/1xw0rl8/ai_video_has_come_pretty_far/",
-    "platform": "Reddit",
-    "title": "AI video has come pretty far",
-    "author": {
-      "name": "/u/socoolandawesome",
-      "handle": "/u//u/socoolandawesome",
-      "avatar_color": "#ff4500"
-    },
-    "content": "AI video has come pretty far",
-    "summary_ko": "AI 영상은 꽤 멀리 왔다",
-    "url": "https://www.reddit.com/r/singularity/comments/1xw0rl8/ai_video_has_come_pretty_far/",
-    "image": "https://external-preview.redd.it/NXQ5dDJlc3JpazFpMQT18-fAMeKlBvImrg3gxG1zgMJX1veDC4XCWEC54BqT.jpeg?width=640&crop=smart&auto=webp&s=b114155296885f2020a0ce334baae78afbf0639f",
-    "date": "2026-11-14T12:01:52.000Z",
     "likes": 0,
     "comments": 0
   }
