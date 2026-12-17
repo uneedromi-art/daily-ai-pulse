@@ -1,5 +1,94 @@
 [
   {
+    "id": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
+    "platform": "Google",
+    "title": "Building planetary resilience against disease outbreaks",
+    "author": {
+      "name": "Google Research",
+      "handle": "@GoogleAI",
+      "avatar_color": "#4285F4",
+      "avatar_url": null
+    },
+    "content": "Earth AI",
+    "summary_ko": "질병 발생에 대비한 행성의 회복력 구축",
+    "url": "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
+    "image": null,
+    "date": "2026-12-16T21:50:44.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "hn-50921426",
+    "platform": "Hacker News",
+    "title": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+    "author": {
+      "name": "malshe",
+      "handle": "malshe",
+      "avatar_color": "#FF6600"
+    },
+    "content": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+    "summary_ko": "Google은 10억 달러를 지불하고 FTC 합의에서 학교는 AI 모드를 선택하지 않도록 허용.",
+    "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+    "image": null,
+    "date": "2026-12-16T15:54:59Z",
+    "likes": 558,
+    "comments": 222
+  },
+  {
+    "id": "https://www.cio.com/article/4261672/구글·ms-365-넘나드는-파일-공유-관제탑드롭박스.html",
+    "platform": "CIO",
+    "title": "구글·MS 365 넘나드는 ‘파일 공유 관제탑’…드롭박스 프로텍트 국내 출시",
+    "lang": "ko",
+    "author": {
+      "name": "CIO 코리아",
+      "handle": "@CIO_KR",
+      "avatar_color": "#E51937",
+      "avatar_url": null
+    },
+    "content": "구글·MS 365 넘나드는 ‘파일 공유 관제탑’…드롭박스 프로텍트 국내 출시",
+    "summary_ko": "외부 협력사와 진행한 프로젝트가 끝난 지 1년이 지났는데도 협력사 직원이 당시 공유한 설계 도면에 여전히 접근할 수 있다면 어떨까. 그 직원이 파일의 공유 링크를 생성형 AI에 입력해 주요 기술 정보를 분석할 수 있다면 문제는 더 커진다. 드롭박스는 16일 서울에서 기자간담회를 열고 이 같은 문제를 겨냥한 ‘드롭박스 프로텍트(Dropbox Protect)’의 국내 출시를 알렸다. 여러 클라우드 서비스에 흩어진 콘텐츠의 접근 권한과 외부 공유 현황을 통합 관리하는 제품이다. 드롭박스는 이날 AI 시대에 맞춘 제품 및 사업 전략도 함께 공개했다.",
+    "url": "https://www.cio.com/article/4261672/구글·ms-365-넘나드는-파일-공유-관제탑드롭박스.html",
+    "image": "https://b2b-contenthub.com/wp-content/uploads/2026/12/Dropbox261216-2.png?w=1024",
+    "date": "2026-12-16T12:24:00.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+    "platform": "Hugging Face",
+    "title": "Hugging Face Memo Series",
+    "author": {
+      "name": "Hugging Face Blog",
+      "handle": "@huggingface",
+      "avatar_color": "#FFD21E",
+      "avatar_url": null
+    },
+    "content": "Hugging Face Memo Series",
+    "summary_ko": "포옹 얼굴 메모 시리즈",
+    "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+    "image": null,
+    "date": "2026-12-16T12:20:44.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "hn-50917761",
+    "platform": "Hacker News",
+    "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+    "author": {
+      "name": "mbekhit",
+      "handle": "mbekhit",
+      "avatar_color": "#FF6600"
+    },
+    "content": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+    "summary_ko": "\"방사선 전문의 교육 중단\" 후 10년, AI는 전체 CT 보고서의 81~93% 실패",
+    "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+    "image": null,
+    "date": "2026-12-16T11:02:32Z",
+    "likes": 560,
+    "comments": 336
+  },
+  {
     "id": "https://www.cio.com/article/4261509/ai로-더-바빠지는-cio-2027년-새로-맡을-일과-내려놓을-일은.html",
     "platform": "CIO",
     "title": "AI로 더 바빠지는 CIO…2027년 새로 맡을 일과 내려놓을 일은?",
@@ -95,6 +184,77 @@
     "comments": 0
   },
   {
+    "id": "hn-50914441",
+    "platform": "Hacker News",
+    "title": "AI attack tools are making margin calls on tech debt",
+    "author": {
+      "name": "notfried",
+      "handle": "notfried",
+      "avatar_color": "#FF6600"
+    },
+    "content": "AI attack tools are making margin calls on tech debt",
+    "summary_ko": "AI 공격 도구가 기술 부채에 대한 마진 콜을 하고 있습니다.",
+    "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+    "image": null,
+    "date": "2026-12-16T03:26:39Z",
+    "likes": 500,
+    "comments": 288
+  },
+  {
+    "id": "https://huggingface.co/blog/tokenizers-v1-release",
+    "platform": "Hugging Face",
+    "title": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+    "author": {
+      "name": "Hugging Face Blog",
+      "handle": "@huggingface",
+      "avatar_color": "#FFD21E",
+      "avatar_url": null
+    },
+    "content": "tokenizers v1.0.0: Faster. Correct. Everywhere.",
+    "summary_ko": "토크나이저 v1. 0. 0: 더 빠릅니다. 옳은.",
+    "url": "https://huggingface.co/blog/tokenizers-v1-release",
+    "image": null,
+    "date": "2026-12-16T00:00:00.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+    "platform": "OpenAI",
+    "title": "How Deutsche Telekom turns conversation into connection",
+    "author": {
+      "name": "OpenAI News",
+      "handle": "@OpenAI",
+      "avatar_color": "#10A37F",
+      "avatar_url": null
+    },
+    "content": "Discover how Deutsche Telekom uses Open AI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+    "summary_ko": "Deutsche Telekom이 Open AI 모델과 Codex를 사용하여 전화 통화에 대한 실시간 AI 번역을 구축하고 언어 장벽을 허물고 혁신을 가속화하는 방법을 알아보세요.",
+    "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+    "image": null,
+    "date": "2026-12-16T00:00:00.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+    "platform": "OpenAI",
+    "title": "How Brex is testing Daybreak to speed up security reviews",
+    "author": {
+      "name": "OpenAI News",
+      "handle": "@OpenAI",
+      "avatar_color": "#10A37F",
+      "avatar_url": null
+    },
+    "content": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+    "summary_ko": "Brex는 애플리케이션 보안에서 Daybreak를 테스트하고 있습니다. 신뢰 책임자는 초기 검토 중에 경고 우선 순위 지정에 대해 엔지니어가 배운 내용을 공유합니다.",
+    "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+    "image": null,
+    "date": "2026-12-16T00:00:00.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
     "id": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
     "platform": "Google",
     "title": "Google Research 2026: Asking bold questions, accelerating breakthroughs",
@@ -108,7 +268,7 @@
     "summary_ko": "Google Research 2026: 대담한 질문을 던지고 혁신을 가속화합니다.",
     "url": "https://research.google/blog/asking-bold-questions-accelerating-breakthroughs/",
     "image": null,
-    "date": "2026-12-15T20:59:02.000Z",
+    "date": "2026-12-15T20:59:00.000Z",
     "likes": 0,
     "comments": 0
   },
@@ -216,8 +376,8 @@
     "url": "https://go.dev/blog/llm-era",
     "image": null,
     "date": "2026-12-15T14:53:47Z",
-    "likes": 429,
-    "comments": 151
+    "likes": 516,
+    "comments": 198
   },
   {
     "id": "https://www.cio.com/article/4260798/코딩만-잘해서는-안-된다-fde에게-필요한-3가지-역량은.html",
@@ -2900,57 +3060,6 @@
     "url": "https://www.cio.com/article/4249471/데이터이쿠-헤드리스로-코딩-에이전트와-거버.html",
     "image": null,
     "date": "2026-11-17T04:47:39.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.reddit.com/r/OpenAI/comments/1xxt2il/barack_obama_the_machines_are_starting_to_teach/",
-    "platform": "Reddit",
-    "title": "Barack Obama: “The machines are starting to teach themselves. We're now hitting the hockey stick where the models are getting smarter and smarter at an exponential pace.\" ... \"If they start setting their own agendas, you may get misalignment between what they want to do vs what we want them to do.\"",
-    "author": {
-      "name": "/u/Puzzleheaded-King584",
-      "handle": "/u//u/Puzzleheaded-King584",
-      "avatar_color": "#ff4500"
-    },
-    "content": "Barack Obama: “The machines are starting to teach themselves. We're now hitting the hockey stick where the models are getting smarter and smarter at an exponential pace.\" ... \"If they start setting their own agendas, you may get misalignment between what they want to do vs what we want them to do.\"",
-    "summary_ko": "버락 오바마: \"기계가 스스로 학습하기 시작했습니다. 이제 우리는 모델이 기하급수적인 속도로 점점 더 똑똑해지는 하키 스틱을 치고 있습니다. \" ... \"그들이 스스로 의제를 설정하기 시작하면 그들이 원하는 것과 우리가 원하는 것 사이에 불일치가 생길 수 있습니다.",
-    "url": "https://www.reddit.com/r/OpenAI/comments/1xxt2il/barack_obama_the_machines_are_starting_to_teach/",
-    "image": "https://external-preview.redd.it/ODM5Zm02bzN6ejFpMaOJGW7BPLA6ohrLi4VN7TdcDVRG1A6aq_VOVj6IoDPR.png?width=640&crop=smart&auto=webp&s=26e0d49bf0f7ec6d196d022d1dc8e4c9c4b88e7e",
-    "date": "2026-11-16T16:00:18.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.reddit.com/r/singularity/comments/1xxolvw/increase_productivity/",
-    "platform": "Reddit",
-    "title": "Increase Productivity",
-    "author": {
-      "name": "/u/ToasterBotnet",
-      "handle": "/u//u/ToasterBotnet",
-      "avatar_color": "#ff4500"
-    },
-    "content": "Increase Productivity",
-    "summary_ko": "생산성 향상",
-    "url": "https://www.reddit.com/r/singularity/comments/1xxolvw/increase_productivity/",
-    "image": "https://preview.redd.it/cxsqc1mt1z1i1.jpeg?width=320&crop=smart&auto=webp&s=4c645aee4db039e8edf847a535ee047dfa1e42cc",
-    "date": "2026-11-16T12:53:32.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.reddit.com/r/LocalLLaMA/comments/1xxlich/the_beginning_of_the_becoming_of_the_beginning/",
-    "platform": "Reddit",
-    "title": "The beginning of the becoming of the beginning begins",
-    "author": {
-      "name": "/u/Subulicious",
-      "handle": "/u//u/Subulicious",
-      "avatar_color": "#ff4500"
-    },
-    "content": "The beginning of the becoming of the beginning begins",
-    "summary_ko": "시작의 시작이 시작된다",
-    "url": "https://www.reddit.com/r/LocalLLaMA/comments/1xxlich/the_beginning_of_the_becoming_of_the_beginning/",
-    "image": "https://preview.redd.it/czvg7r846y1i1.jpeg?width=640&crop=smart&auto=webp&s=0d95847d857439747ef780d17c267701e20384b5",
-    "date": "2026-11-16T09:55:51.000Z",
     "likes": 0,
     "comments": 0
   }
