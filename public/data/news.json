@@ -1,5 +1,185 @@
 [
   {
+    "id": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+    "platform": "Google",
+    "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
+    "author": {
+      "name": "Google Research",
+      "handle": "@GoogleAI",
+      "avatar_color": "#4285F4",
+      "avatar_url": null
+    },
+    "content": "Machine Intelligence",
+    "summary_ko": "유럽의 검색 데이터 공유 의무가 사용자의 개인 정보를 위험에 빠뜨리는 이유",
+    "url": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
+    "image": null,
+    "date": "2026-12-18T22:05:00.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+    "platform": "Google",
+    "title": "Mathematical proof discovery with Gemini",
+    "author": {
+      "name": "Google Research",
+      "handle": "@GoogleAI",
+      "avatar_color": "#4285F4",
+      "avatar_url": null
+    },
+    "content": "Algorithms & Theory",
+    "summary_ko": "Gemini를 이용한 수학적 증명 발견",
+    "url": "https://research.google/blog/mathematical-proof-discovery-with-gemini/",
+    "image": null,
+    "date": "2026-12-18T19:40:00.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "https://openai.com/index/human-oversight-of-ai-research",
+    "platform": "OpenAI",
+    "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+    "author": {
+      "name": "OpenAI News",
+      "handle": "@OpenAI",
+      "avatar_color": "#10A37F",
+      "avatar_url": null
+    },
+    "content": "Open AI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+    "summary_ko": "Open AI는 AI 연구에서 인간의 감독을 측정하고 Codex가 실험을 설계할 때 내리는 결정과 연구자가 이를 식별할 수 있는 빈도를 추적합니다.",
+    "url": "https://openai.com/index/human-oversight-of-ai-research",
+    "image": null,
+    "date": "2026-12-18T11:30:00.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "hn-50948647",
+    "platform": "Hacker News",
+    "title": "Lies, Damned Lies, and AI Benchmarks",
+    "author": {
+      "name": "matt_d",
+      "handle": "matt_d",
+      "avatar_color": "#FF6600"
+    },
+    "content": "Lies, Damned Lies, and AI Benchmarks",
+    "summary_ko": "거짓말, 저주받은 거짓말, AI 벤치마크",
+    "url": "https://hamel.dev/blog/posts/benchmarks/",
+    "image": null,
+    "date": "2026-12-18T08:44:07Z",
+    "likes": 460,
+    "comments": 170
+  },
+  {
+    "id": "https://openai.com/index/how-we-built-intelligent-ui",
+    "platform": "OpenAI",
+    "title": "How we built Intelligent UI in ChatGPT",
+    "author": {
+      "name": "OpenAI News",
+      "handle": "@OpenAI",
+      "avatar_color": "#10A37F",
+      "avatar_url": null
+    },
+    "content": "Learn how Open AI built Intelligent UI in Chat GPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+    "summary_ko": "Open AI가 새로운 응답 형식, 서버 측 컴파일러, 클라이언트 런타임 및 플랫폼 기반 렌더러를 사용하여 Chat GPT에서 지능형 UI를 구축한 방법을 알아보세요.",
+    "url": "https://openai.com/index/how-we-built-intelligent-ui",
+    "image": null,
+    "date": "2026-12-18T08:00:00.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "https://www.cio.com/article/4262951/ai-보안-투자-ceo가-직접-나서야오픈ai·kisa·고려대·.html",
+    "platform": "CIO",
+    "title": "“AI 보안 투자, CEO가 직접 나서야”…오픈AI·KISA·고려대·삼성SDS가 짚은 사이버 방어 과제",
+    "lang": "ko",
+    "author": {
+      "name": "CIO 코리아",
+      "handle": "@CIO_KR",
+      "avatar_color": "#E51937",
+      "avatar_url": null
+    },
+    "content": "“AI 보안 투자, CEO가 직접 나서야”…오픈AI·KISA·고려대·삼성SDS가 짚은 사이버 방어 과제",
+    "summary_ko": "제이슨 권 오픈AI 최고전략책임자(CSO)는 17일 한국에서 열린 기자간담회에서 이 같은 내용을 담은 ‘한국 사이버 행동 계획(Korea Cyber Action Plan)’의 후속 전략을 발표했다. 오픈AI는 ‘사이버 아카데미(Cyber Academy)’를 통해 2027년 국내 1,000명에게 AI 기반 사이버 보안 실습 교육을 제공하는 것을 목표로 한다. 교육 대상에는 화이트해커와 보안 전문가, 개발자, IT 담당자 등 현업 종사자는 물론 학생과 보안 분야 취업 희망자도 포함된다. 우선 시범 교육을 진행한 뒤 운영 경험을 토대로 프로그램을 확대할 계획이다.",
+    "url": "https://www.cio.com/article/4262951/ai-보안-투자-ceo가-직접-나서야오픈ai·kisa·고려대·.html",
+    "image": "https://b2b-contenthub.com/wp-content/uploads/2026/12/jason_kwon_2026dec.jpg?quality=50&amp;strip=all&amp;w=1024",
+    "date": "2026-12-18T07:14:37.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "hn-50947359",
+    "platform": "Hacker News",
+    "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+    "author": {
+      "name": "bigwhite",
+      "handle": "bigwhite",
+      "avatar_color": "#FF6600"
+    },
+    "content": "Open-source ~30 MB Go alternative to OpenAI Skydive",
+    "summary_ko": "OpenAI Skydive의 오픈 소스 ~30MB Go 대안",
+    "url": "https://github.com/web-casa/divemakeup",
+    "image": null,
+    "date": "2026-12-18T05:30:04Z",
+    "likes": 271,
+    "comments": 117
+  },
+  {
+    "id": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+    "platform": "Hugging Face",
+    "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+    "author": {
+      "name": "Hugging Face Blog",
+      "handle": "@huggingface",
+      "avatar_color": "#FFD21E",
+      "avatar_url": null
+    },
+    "content": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+    "summary_ko": "NVIDIA Nemotron 3.5 Transcribe를 사용한 아랍어 ASR: 프롬프트 언어가 중요한 이유.",
+    "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+    "image": null,
+    "date": "2026-12-18T05:00:13.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "https://www.cio.com/article/4262870/시놀로지-ai-시대-데이터-인프라-재설계-필요10곳-중-7.html",
+    "platform": "CIO",
+    "title": "시놀로지 “AI 시대, 데이터 인프라 재설계 필요”…10곳 중 7곳 “보호 수준 확신 못 해”",
+    "lang": "ko",
+    "author": {
+      "name": "CIO 코리아",
+      "handle": "@CIO_KR",
+      "avatar_color": "#E51937",
+      "avatar_url": null
+    },
+    "content": "시놀로지 “AI 시대, 데이터 인프라 재설계 필요”…10곳 중 7곳 “보호 수준 확신 못 해”",
+    "summary_ko": "시놀로지(Synology)는 17일 서울에서 ‘AI 시대, 엔터프라이즈 데이터 인프라의 재설계’를 주제로 기자간담회를 열고 국내 기업의 데이터 보호 현황과 향후 사업 전략을 발표했다. 빅터 왕(Victor Wang) 시놀로지 한국사업본부 총괄은 “AI가 제 역할을 하려면 무엇보다 출발점인 데이터를 어떻게 관리하느냐가 중요하다”며 “데이터 가치가 커질수록 위협도 함께 커지는 만큼, AI 시대 기업에는 데이터를 안정적으로 저장하고 보호해 업무에 활용하는 것은 물론 현장의 영상 데이터까지 아우르는 인프라가 필요하다”고 말했다.",
+    "url": "https://www.cio.com/article/4262870/시놀로지-ai-시대-데이터-인프라-재설계-필요10곳-중-7.html",
+    "image": null,
+    "date": "2026-12-18T02:02:31.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "https://huggingface.co/blog/qwen4-harness-adapters",
+    "platform": "Hugging Face",
+    "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+    "author": {
+      "name": "Hugging Face Blog",
+      "handle": "@huggingface",
+      "avatar_color": "#FFD21E",
+      "avatar_url": null
+    },
+    "content": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+    "summary_ko": "최고의 Qwen4 하네스 어댑터: 모든 추론 수준에서 효율적인 에이전트 코딩을 위한 단일 Lo RA 어댑터.",
+    "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+    "image": null,
+    "date": "2026-12-18T00:00:00.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
     "id": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
     "platform": "Hugging Face",
     "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
@@ -16,6 +196,23 @@
     "date": "2026-12-17T22:51:03.000Z",
     "likes": 0,
     "comments": 0
+  },
+  {
+    "id": "hn-50943084",
+    "platform": "Hacker News",
+    "title": "AI companies said the quiet part out loud",
+    "author": {
+      "name": "coryalthoff",
+      "handle": "coryalthoff",
+      "avatar_color": "#FF6600"
+    },
+    "content": "AI companies said the quiet part out loud",
+    "summary_ko": "AI 기업들은 조용한 부분을 큰 소리로 말했다",
+    "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+    "image": null,
+    "date": "2026-12-17T21:33:07Z",
+    "likes": 141,
+    "comments": 209
   },
   {
     "id": "https://huggingface.co/blog/allenai/molmo3-vllm",
@@ -52,6 +249,23 @@
     "date": "2026-12-17T17:00:00.000Z",
     "likes": 0,
     "comments": 0
+  },
+  {
+    "id": "hn-50935626",
+    "platform": "Hacker News",
+    "title": "If AI takes all the jobs, what will people do all day?",
+    "author": {
+      "name": "tosh",
+      "handle": "tosh",
+      "avatar_color": "#FF6600"
+    },
+    "content": "If AI takes all the jobs, what will people do all day?",
+    "summary_ko": "AI가 모든 일을 대신한다면 사람들은 하루 종일 무엇을 하게 될까요?",
+    "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
+    "image": null,
+    "date": "2026-12-17T13:40:46Z",
+    "likes": 171,
+    "comments": 472
   },
   {
     "id": "https://openai.com/business/customer-stories/perfectted",
@@ -3014,82 +3228,6 @@
     "url": "https://research.google/blog/a-game-you-cannot-win-unless-you-have-a-quantum-computer/",
     "image": null,
     "date": "2026-11-19T20:03:00.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.cio.com/article/4250017/f5-기업-ai-전환의-동반자로···2027년-보안-화두는-소.html",
-    "platform": "CIO",
-    "title": "F5 “기업 AI 전환의 동반자로”···2027년 보안 화두는 소버린 AI·멀티모델·자동화 대응",
-    "lang": "ko",
-    "author": {
-      "name": "CIO 코리아",
-      "handle": "@CIO_KR",
-      "avatar_color": "#E51937",
-      "avatar_url": null
-    },
-    "content": "F5 “기업 AI 전환의 동반자로”···2027년 보안 화두는 소버린 AI·멀티모델·자동화 대응",
-    "summary_ko": "애플리케이션 전송 컨트롤러(ADC) 기업으로 알려진 F5는 이날 보안 기업으로의 전환을 강조하며, 개별 솔루션 공급을 넘어 국내 기업의 AI 전환 과정 전반을 지원하겠다는 전략을 밝혔다. ADC 강자에서 AI 보안 동반자로 이형욱 F5 코리아 지사장은 F5가 지향하는 기업상부터 설명했다. 이 지사장은 “F5를 ADC 기업으로 기억하는 분들이 많지만 지금은 보안 회사로 여러 변화를 꾀하고 있다”라며 “단순히 보안 회사라고 선언하는 것보다 시장이 실제로 어떻게 인식하는지가 중요하다”라고 말했다.",
-    "url": "https://www.cio.com/article/4250017/f5-기업-ai-전환의-동반자로···2027년-보안-화두는-소.html",
-    "image": null,
-    "date": "2026-11-18T05:15:49.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.cio.com/article/4249986/ai-속도에-뒤처지는-장기-it-프로젝트-글로벌-cio는-이렇게.html",
-    "platform": "CIO",
-    "title": "AI 속도에 뒤처지는 장기 IT 프로젝트, 글로벌 CIO는 이렇게 대응한다",
-    "lang": "ko",
-    "author": {
-      "name": "CIO 코리아",
-      "handle": "@CIO_KR",
-      "avatar_color": "#E51937",
-      "avatar_url": null
-    },
-    "content": "AI 속도에 뒤처지는 장기 IT 프로젝트, 글로벌 CIO는 이렇게 대응한다",
-    "summary_ko": "오랫동안 IT 조직을 이끌어 온 모한 산카라라만 퍼스트 호라이즌 CIO는 혁신을 바라보는 관점이 달라졌다. 과거에는 수년에 걸친 대규모 IT 프로그램으로 혁신을 추진했다. 이제는 업무가 이뤄지는 방식을 바꾸는 데 집중한다. 한 번에 손대는 범위는 작아졌지만, 그 변화가 업무에 미치는 영향은 여전히 크다. 산카라라만은 “혁신의 정의가 달라졌다. 10년 전만 해도 대규모 IT 혁신을 추진할 때는 목표 상태를 정하고, 세부 프로젝트를 묶어 2~3년에 걸쳐 실행했다. 이제는 시작과 끝을 정해 둘 수 없다.",
-    "url": "https://www.cio.com/article/4249986/ai-속도에-뒤처지는-장기-it-프로젝트-글로벌-cio는-이렇게.html",
-    "image": null,
-    "date": "2026-11-18T02:49:32.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.cio.com/article/4249998/마이크로소프트-장애가-보여준-예방-투자의-경제학.html",
-    "platform": "CIO",
-    "title": "칼럼 | 마이크로소프트 장애가 보여준 ‘예방 투자의 경제학’",
-    "lang": "ko",
-    "author": {
-      "name": "CIO 코리아",
-      "handle": "@CIO_KR",
-      "avatar_color": "#E51937",
-      "avatar_url": null
-    },
-    "content": "칼럼 | 마이크로소프트 장애가 보여준 ‘예방 투자의 경제학’",
-    "summary_ko": "업무 프로세스에서 가장 가치 있는 요소 중에는 겉으로 보기에 별다른 일을 하지 않는 것들이 있다. 백업 서버는 대기 상태에 있다. 검증 단계는 배포를 늦춘다. 롤백 기능은 아무도 쓰지 않을 때도 계속 투자해야 한다. 효율을 중시하는 경영진에게는 비용 절감에 본격적으로 나서는 순간 손대기 좋은 지출 항목으로 보일 수 있다. 물론 다른 모든 것이 멈추면 이들이 어떤 경제적 가치를 제공하는지 훨씬 분명해진다. 11월 12~13일 발생한 마이크로소프트의 대규모 장애가 대표적인 사례다. 익스체인지 온라인에서 시작된 장애는 마이크로소프트 365 생태계의 다른 영역으로 확산됐다.",
-    "url": "https://www.cio.com/article/4249998/마이크로소프트-장애가-보여준-예방-투자의-경제학.html",
-    "image": null,
-    "date": "2026-11-18T02:48:25.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.cio.com/article/4249981/ai는-사이버-공격을-어떻게-바꾸고-있나.html",
-    "platform": "CIO",
-    "title": "AI는 사이버 공격을 어떻게 바꾸고 있나",
-    "lang": "ko",
-    "author": {
-      "name": "CIO 코리아",
-      "handle": "@CIO_KR",
-      "avatar_color": "#E51937",
-      "avatar_url": null
-    },
-    "content": "AI는 사이버 공격을 어떻게 바꾸고 있나",
-    "summary_ko": "AI는 사이버 공격자가 더 빠르게, 더 큰 규모로 움직일 수 있도록 돕는다. 공격의 핵심 목표와 각 단계에서 쓰이는 기법은 여전히 대체로 같다. 보안 전문가들에 따르면 AI 도구의 악용으로 숙련도가 낮은 공격자도 더 적은 비용으로 쉽게 공격을 시도할 수 있게 됐다. 피싱, 악성코드, 취약점 악용은 여전히 주된 공격 수단이다. 애플리케이션 보안 기업 블랙덕의 로널드 루이스 사이버 보안 거버넌스 디렉터는 “공격자는 여전히 표적을 고르고 정찰한 뒤, 침투 거점을 확보하고 내부 시스템으로 이동한다. 목표를 달성하면 흔적을 지우고 다음 표적으로 넘어간다.",
-    "url": "https://www.cio.com/article/4249981/ai는-사이버-공격을-어떻게-바꾸고-있나.html",
-    "image": null,
-    "date": "2026-11-18T02:31:16.000Z",
     "likes": 0,
     "comments": 0
   }
