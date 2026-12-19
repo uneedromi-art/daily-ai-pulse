@@ -1,5 +1,39 @@
 [
   {
+    "id": "hn-50964854",
+    "platform": "Hacker News",
+    "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+    "author": {
+      "name": "pseudolus",
+      "handle": "pseudolus",
+      "avatar_color": "#FF6600"
+    },
+    "content": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+    "summary_ko": "전직 직원들은 OpenAI와 Anthropic이 안전보다 우선시했다고 말합니다.",
+    "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+    "image": null,
+    "date": "2026-12-19T13:39:22Z",
+    "likes": 319,
+    "comments": 201
+  },
+  {
+    "id": "hn-50960304",
+    "platform": "Hacker News",
+    "title": "Expanding our safeguards on AI research",
+    "author": {
+      "name": "surprisetalk",
+      "handle": "surprisetalk",
+      "avatar_color": "#FF6600"
+    },
+    "content": "Expanding our safeguards on AI research",
+    "summary_ko": "AI 연구에 대한 보호 장치 확대",
+    "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+    "image": null,
+    "date": "2026-12-19T01:45:19Z",
+    "likes": 747,
+    "comments": 765
+  },
+  {
     "id": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
     "platform": "Google",
     "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
@@ -56,19 +90,19 @@
   {
     "id": "hn-50948647",
     "platform": "Hacker News",
-    "title": "Lies, Damned Lies, and AI Benchmarks",
+    "title": "Lies, damned lies, and AI benchmarks",
     "author": {
       "name": "matt_d",
       "handle": "matt_d",
       "avatar_color": "#FF6600"
     },
-    "content": "Lies, Damned Lies, and AI Benchmarks",
+    "content": "Lies, damned lies, and AI benchmarks",
     "summary_ko": "거짓말, 저주받은 거짓말, AI 벤치마크",
     "url": "https://hamel.dev/blog/posts/benchmarks/",
     "image": null,
     "date": "2026-12-18T08:44:07Z",
-    "likes": 460,
-    "comments": 170
+    "likes": 544,
+    "comments": 190
   },
   {
     "id": "https://openai.com/index/how-we-built-intelligent-ui",
@@ -121,8 +155,8 @@
     "url": "https://github.com/web-casa/divemakeup",
     "image": null,
     "date": "2026-12-18T05:30:04Z",
-    "likes": 271,
-    "comments": 117
+    "likes": 293,
+    "comments": 124
   },
   {
     "id": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
@@ -3210,24 +3244,6 @@
     "url": "https://www.cio.com/article/4251093/ai-허니문은-끝났다-이제는-성과다cio코리아-cio.html",
     "image": null,
     "date": "2026-11-20T01:49:25.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://research.google/blog/a-game-you-cannot-win-unless-you-have-a-quantum-computer/",
-    "platform": "Google",
-    "title": "A game you cannot win unless you have a quantum computer",
-    "author": {
-      "name": "Google Research",
-      "handle": "@GoogleAI",
-      "avatar_color": "#4285F4",
-      "avatar_url": null
-    },
-    "content": "Quantum",
-    "summary_ko": "양자컴퓨터가 없으면 이길 수 없는 게임",
-    "url": "https://research.google/blog/a-game-you-cannot-win-unless-you-have-a-quantum-computer/",
-    "image": null,
-    "date": "2026-11-19T20:03:00.000Z",
     "likes": 0,
     "comments": 0
   }
