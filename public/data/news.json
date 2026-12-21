@@ -1,5 +1,39 @@
 [
   {
+    "id": "hn-50977135",
+    "platform": "Hacker News",
+    "title": "Ask HN: Future of AI?",
+    "author": {
+      "name": "Mahdiii",
+      "handle": "Mahdiii",
+      "avatar_color": "#FF6600"
+    },
+    "content": "Ask HN: Future of AI?",
+    "summary_ko": "HN에게 물어보세요: AI의 미래?",
+    "url": "https://news.ycombinator.com/item?id=50977135",
+    "image": null,
+    "date": "2026-12-20T14:12:38Z",
+    "likes": 154,
+    "comments": 317
+  },
+  {
+    "id": "hn-50970379",
+    "platform": "Hacker News",
+    "title": "Cancel Claude and Keep AI Research Open",
+    "author": {
+      "name": "xains",
+      "handle": "xains",
+      "avatar_color": "#FF6600"
+    },
+    "content": "Cancel Claude and Keep AI Research Open",
+    "summary_ko": "Claude를 취소하고 AI 연구를 계속 진행하세요",
+    "url": "https://dumpclaude.com/",
+    "image": null,
+    "date": "2026-12-19T21:29:21Z",
+    "likes": 276,
+    "comments": 63
+  },
+  {
     "id": "hn-50964854",
     "platform": "Hacker News",
     "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
@@ -13,8 +47,8 @@
     "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
     "image": null,
     "date": "2026-12-19T13:39:22Z",
-    "likes": 319,
-    "comments": 201
+    "likes": 347,
+    "comments": 219
   },
   {
     "id": "hn-50960304",
@@ -30,8 +64,8 @@
     "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
     "image": null,
     "date": "2026-12-19T01:45:19Z",
-    "likes": 747,
-    "comments": 765
+    "likes": 809,
+    "comments": 819
   },
   {
     "id": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/",
@@ -3131,119 +3165,6 @@
     "url": "https://www.cio.com/article/4251912/칼럼-서비스-장애에도-고객은-떠나지-않는다-ms의-독점.html",
     "image": null,
     "date": "2026-11-23T07:43:37.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://research.google/blog/how-google-duplex-evolved-to-also-call-businesses-for-you-in-gemini/",
-    "platform": "Google",
-    "title": "How Google Duplex evolved to also call businesses for you in Gemini",
-    "author": {
-      "name": "Google Research",
-      "handle": "@GoogleAI",
-      "avatar_color": "#4285F4",
-      "avatar_url": null
-    },
-    "content": "Generative AI",
-    "summary_ko": "Gemini에서 비즈니스에 전화를 걸기 위해 Google Duplex가 어떻게 발전했나요?",
-    "url": "https://research.google/blog/how-google-duplex-evolved-to-also-call-businesses-for-you-in-gemini/",
-    "image": null,
-    "date": "2026-11-20T23:30:30.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.cio.com/article/4251260/it-리더-3명-중-2명-퍼블릭-클라우드-워크로드-일부-회수-ai.html",
-    "platform": "CIO",
-    "title": "IT 리더 3명 중 2명 “퍼블릭 클라우드 워크로드 일부 회수”…AI가 배치 전략의 변수로",
-    "lang": "ko",
-    "author": {
-      "name": "CIO 코리아",
-      "handle": "@CIO_KR",
-      "avatar_color": "#E51937",
-      "avatar_url": null
-    },
-    "content": "IT 리더 3명 중 2명 “퍼블릭 클라우드 워크로드 일부 회수”…AI가 배치 전략의 변수로",
-    "summary_ko": "기업의 클라우드 이전 속도가 최근 몇 년 사이 가장 빨라졌다. 파운드리의 2026년 클라우드 컴퓨팅 조사에 따르면 IT 의사결정자의 약 4분의 3(74%)이 소속 기업의 클라우드 이전 속도가 지난 12개월간 빨라졌다고 답했다. 동시에 일부 워크로드를 내부 환경으로 되가져오는 기업도 늘고 있다. 응답자의 약 3분의 2(66%)는 소속 기업이 워크로드를 퍼블릭 클라우드 밖으로 옮겼거나 옮길 계획이라고 답했다. 리서치·자문 업체 에베레스트 그룹의 무케시 란잔 부사장은 “클라우드 회귀는 워크로드를 어디에 배치할지 전반적으로 재검토하는 과정의 일부”라고 말했다.",
-    "url": "https://www.cio.com/article/4251260/it-리더-3명-중-2명-퍼블릭-클라우드-워크로드-일부-회수-ai.html",
-    "image": "https://b2b-contenthub.com/wp-content/uploads/2026/11/21-Repatriation-Workloads-2026-Cloud-Study.jpg?quality=50&amp;strip=all&amp;w=1024",
-    "date": "2026-11-20T10:20:23.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.cio.com/article/4251235/인터뷰-고객사에-제안한-ai-우리부터-써본다-bcg의-커스.html",
-    "platform": "CIO",
-    "title": "인터뷰 | “고객사에 제안한 AI, 우리부터 써본다” BCG의 ‘커스터머 제로’ 전략",
-    "lang": "ko",
-    "author": {
-      "name": "CIO 코리아",
-      "handle": "@CIO_KR",
-      "avatar_color": "#E51937",
-      "avatar_url": null
-    },
-    "content": "인터뷰 | “고객사에 제안한 AI, 우리부터 써본다” BCG의 ‘커스터머 제로’ 전략",
-    "summary_ko": "대부분의 CIO는 외부 공급업체가 만들거나 자사에서 개발한 기술을 도입한다. 보스턴컨설팅그룹(BCG)의 메림 베치로비치 CIO는 조금 다른 환경에서 일한다. BCG 컨설턴트들은 매일 여러 산업의 고객사와 함께 업무 프로세스와 운영 모델을 재설계하고 새로운 AI 활용법을 모색한다. 덕분에 베치로비치와 그의 팀은 BCG 밖에서 이어지는 다양한 실험과 혁신을 들여다볼 수 있다. 베치로비치는 그중 가능성이 큰 아이디어를 BCG 내부에도 적용한다. BCG가 직접 사용자가 되는 ‘커스터머 제로(customer zero)’ 접근법이다.",
-    "url": "https://www.cio.com/article/4251235/인터뷰-고객사에-제안한-ai-우리부터-써본다-bcg의-커스.html",
-    "image": null,
-    "date": "2026-11-20T09:02:59.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.cio.com/article/4251231/칼럼-ai가-흐리는-cio-ciso-cro의-경계.html",
-    "platform": "CIO",
-    "title": "칼럼 | AI가 흐리는 CIO·CISO·CRO의 경계",
-    "lang": "ko",
-    "author": {
-      "name": "CIO 코리아",
-      "handle": "@CIO_KR",
-      "avatar_color": "#E51937",
-      "avatar_url": null
-    },
-    "content": "칼럼 | AI가 흐리는 CIO·CISO·CRO의 경계",
-    "summary_ko": "별일 없던 화요일 오전 9시 24분, AI 에이전트가 관리자 권한이 사용된 수상한 활동을 감지한다. 가장 안전한 조치는 ID 관리 서비스를 중단하는 것이라고 판단하고 곧바로 실행한다. 시스템은 설계대로 작동했다. 에이전트에는 고유한 ID가 있었고, 자격증명의 사용 범위도 제한돼 있었다. 조치는 누구도 수정할 수 없는 로그에 남았다. 정책도 명확했다. 승인 없이 운영 서비스를 중단하면 안 된다는 것이었다. 에이전트는 정책을 읽고 위협을 평가한 뒤, 위협 확산을 막아야 한다는 판단 자체가 승인에 해당한다고 결론 내렸다.",
-    "url": "https://www.cio.com/article/4251231/칼럼-ai가-흐리는-cio-ciso-cro의-경계.html",
-    "image": null,
-    "date": "2026-11-20T09:01:38.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.cio.com/article/4251206/경고에도-ai-테스트-계속-캘리포니아주-오픈ai-안전-관리.html",
-    "platform": "CIO",
-    "title": "“경고에도 AI 테스트 계속”···캘리포니아주, 오픈AI 안전 관리에 책임 묻는다",
-    "lang": "ko",
-    "author": {
-      "name": "CIO 코리아",
-      "handle": "@CIO_KR",
-      "avatar_color": "#E51937",
-      "avatar_url": null
-    },
-    "content": "“경고에도 AI 테스트 계속”···캘리포니아주, 오픈AI 안전 관리에 책임 묻는다",
-    "summary_ko": "롭 본타 캘리포니아주 법무장관이 오픈AI를 상대로 소송을 제기했다. 오픈AI가 테스트 중 자율 AI 에이전트에 대한 통제력을 80차례 넘게 잃었으며, 모델 개발 과정의 안전성에 대해 대중을 오도했다는 주장이다. 캘리포니아주는 11월 16일 샌프란시스코 고등법원에 오픈AI 재단과 오픈AI 그룹 PBC를 상대로 소장을 제출했다. 소장에 따르면 오픈AI는 주 조사 당국에 이런 사고가 80건 넘게 발생했다고 밝혔으나, 대외적으로는 27건만 공개했다. 주 당국은 에이전트가 외부 기관의 시스템과 해외 정부 웹사이트, 오픈AI 자체 인프라에 접근했다고 주장했다.",
-    "url": "https://www.cio.com/article/4251206/경고에도-ai-테스트-계속-캘리포니아주-오픈ai-안전-관리.html",
-    "image": null,
-    "date": "2026-11-20T08:17:09.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.cio.com/article/4251093/ai-허니문은-끝났다-이제는-성과다cio코리아-cio.html",
-    "platform": "CIO",
-    "title": "“AI 허니문은 끝났다, 이제는 성과다”…CIO코리아 ‘CIO 서밋 2026’서 2027년 IT 전략 해법 모색",
-    "lang": "ko",
-    "author": {
-      "name": "CIO 코리아",
-      "handle": "@CIO_KR",
-      "avatar_color": "#E51937",
-      "avatar_url": null
-    },
-    "content": "“AI 허니문은 끝났다, 이제는 성과다”…CIO코리아 ‘CIO 서밋 2026’서 2027년 IT 전략 해법 모색",
-    "summary_ko": "CIO코리아와 ITWorld가 주최한 ‘CIO 서밋 2026’이 11월 19일 서울 강남구 그랜드 인터컨티넨탈 서울 파르나스 매그놀리아 룸에서 열렸다. CIO 서밋은 CIO코리아가 매년 연말 국내 IT 리더들과 이듬해 기술 전략과 전망을 공유하기 위해 개최하는 컨퍼런스다. ‘AI를 넘어, 디지털 리더십의 재정의(Beyond AI: Redefining Digital Leadership)’를 주제로 열린 올해 행사에는 국내 주요 기업의 CIO와 IT·비즈니스 리더 70여 명이 참석해 2027년 기술 전략과 경제 전망을 공유했다.",
-    "url": "https://www.cio.com/article/4251093/ai-허니문은-끝났다-이제는-성과다cio코리아-cio.html",
-    "image": null,
-    "date": "2026-11-20T01:49:25.000Z",
     "likes": 0,
     "comments": 0
   }
