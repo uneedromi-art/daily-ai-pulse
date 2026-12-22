@@ -1,5 +1,240 @@
 [
   {
+    "id": "https://www.cio.com/article/4264153/잘-돌아가는-오픈시프트-4-왜-5로-바꿔야-할까···레드.html",
+    "platform": "CIO",
+    "title": "잘 돌아가는 오픈시프트 4, 왜 5로 바꿔야 할까?···레드햇의 답은 ‘양자내성암호’",
+    "lang": "ko",
+    "author": {
+      "name": "CIO 코리아",
+      "handle": "@CIO_KR",
+      "avatar_color": "#E51937",
+      "avatar_url": null
+    },
+    "content": "잘 돌아가는 오픈시프트 4, 왜 5로 바꿔야 할까?···레드햇의 답은 ‘양자내성암호’",
+    "summary_ko": "이날 발표를 맡은 김상곤 한국레드햇 시니어 스페셜리스트 솔루션 아키텍트 겸 이사는 오픈시프트 5의 주요 변화로 ▲에이전틱 AI 기반 운영 지원 ▲제품 지원 수명주기 연장 ▲양자내성암호를 비롯한 보안 강화 등 3가지를 꼽았다. 김 이사는 AI 시대에 보안 패치와 업데이트 수요가 늘어나는 상황에서 인프라 운영자가 보다 안정적으로 시스템을 관리할 수 있도록 지원하는 데 개발 초점을 맞췄다고 설명했다. 문서 검색에서 장애 원인 추적까지···AI 에이전트로 운영 자동화 오픈시프트는 주요 버전이 바뀔 때마다 새로운 인프라 기술을 도입해 왔다.",
+    "url": "https://www.cio.com/article/4264153/잘-돌아가는-오픈시프트-4-왜-5로-바꿔야-할까···레드.html",
+    "image": null,
+    "date": "2026-12-22T00:54:36.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "hn-50996047",
+    "platform": "Hacker News",
+    "title": "Upload your agent logs to accelerate open-source LLM research",
+    "author": {
+      "name": "MonLiH",
+      "handle": "MonLiH",
+      "avatar_color": "#FF6600"
+    },
+    "content": "Upload your agent logs to accelerate open-source LLM research",
+    "summary_ko": "오픈 소스 LLM 연구를 가속화하려면 에이전트 로그를 업로드하세요.",
+    "url": "https://commontraces.org/",
+    "image": null,
+    "date": "2026-12-21T19:52:37Z",
+    "likes": 471,
+    "comments": 52
+  },
+  {
+    "id": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+    "platform": "Hugging Face",
+    "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+    "author": {
+      "name": "Hugging Face Blog",
+      "handle": "@huggingface",
+      "avatar_color": "#FFD21E",
+      "avatar_url": null
+    },
+    "content": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+    "summary_ko": "DFlash2 드래프터가 탑재된 노트북 및 휴대폰에서 최대 4.5배 더 빠른 LFM3",
+    "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+    "image": null,
+    "date": "2026-12-21T18:12:39.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+    "platform": "Hugging Face",
+    "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+    "author": {
+      "name": "Hugging Face Blog",
+      "handle": "@huggingface",
+      "avatar_color": "#FFD21E",
+      "avatar_url": null
+    },
+    "content": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+    "summary_ko": "프롬프트에서 실행까지: Isaac Sim 및 Jetson Orin Nano에서 Microduck의 에이전트 제어.",
+    "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+    "image": null,
+    "date": "2026-12-21T17:08:49.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "https://openai.com/index/voyager",
+    "platform": "OpenAI",
+    "title": "Introducing OpenAI Voyager",
+    "author": {
+      "name": "OpenAI News",
+      "handle": "@OpenAI",
+      "avatar_color": "#10A37F",
+      "avatar_url": null
+    },
+    "content": "Open AI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+    "summary_ko": "Open AI Voyager는 기업과 연구자가 AI 기능의 차세대 도약에 액세스하여 오랜 문제를 해결하고 이전에는 불가능했던 결과를 달성할 수 있도록 하는 새로운 프로그램입니다.",
+    "url": "https://openai.com/index/voyager",
+    "image": null,
+    "date": "2026-12-21T14:00:00.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "hn-50990681",
+    "platform": "Hacker News",
+    "title": "OpenAI Voyager",
+    "author": {
+      "name": "thm",
+      "handle": "thm",
+      "avatar_color": "#FF6600"
+    },
+    "content": "OpenAI Voyager",
+    "summary_ko": "오픈AI 보이저",
+    "url": "https://openai.com/index/voyager/",
+    "image": null,
+    "date": "2026-12-21T13:58:01Z",
+    "likes": 551,
+    "comments": 398
+  },
+  {
+    "id": "https://www.cio.com/article/4263645/칼럼-ai-네이티브-cio가-되려면-2027년을-좌우할-5가지-실천-과.html",
+    "platform": "CIO",
+    "title": "칼럼 | ‘AI 네이티브 CIO’가 되려면…2027년을 좌우할 5가지 실천 과제",
+    "lang": "ko",
+    "author": {
+      "name": "CIO 코리아",
+      "handle": "@CIO_KR",
+      "avatar_color": "#E51937",
+      "avatar_url": null
+    },
+    "content": "칼럼 | ‘AI 네이티브 CIO’가 되려면…2027년을 좌우할 5가지 실천 과제",
+    "summary_ko": "새로운 문제가 생겼을 때 가장 먼저 던지는 질문이 달라졌다. 예전에는 누가 도움을 줄 수 있을지 고민했다. 이제는 나와 우리 팀이 문제를 해결하는 데 AI가 어떤 도움을 줄 수 있을지부터 생각한다. 그런 다음 실제 비즈니스 관점에서 타당성을 검토한다. 이 습관 하나가 지금까지 구매한 그 어떤 도구보다 내 업무 방식을 크게 바꿔 놓았다. 앞서가는 CIO에게서도 비슷한 변화가 나타난다. AI 도입 단계는 저마다 다르지만 실질적인 성과를 내는 CIO에게는 공통점이 있다. AI 활용을 리더십의 일부로 여긴다는 점이다.",
+    "url": "https://www.cio.com/article/4263645/칼럼-ai-네이티브-cio가-되려면-2027년을-좌우할-5가지-실천-과.html",
+    "image": null,
+    "date": "2026-12-21T07:44:35.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "https://www.cio.com/article/4263635/연-1회-점검으론-늦다-ai-로드맵-4개월마다-재검토해야.html",
+    "platform": "CIO",
+    "title": "“연 1회 점검으론 늦다”…AI 로드맵, 4개월마다 재검토해야 하는 이유",
+    "lang": "ko",
+    "author": {
+      "name": "CIO 코리아",
+      "handle": "@CIO_KR",
+      "avatar_color": "#E51937",
+      "avatar_url": null
+    },
+    "content": "“연 1회 점검으론 늦다”…AI 로드맵, 4개월마다 재검토해야 하는 이유",
+    "summary_ko": "결제 처리 및 데이터 서비스 기업 디럭스(Deluxe)는 비즈니스와 기술 부서, 고객 서비스 등 3개 영역에서 AI 활용을 확대하는 것을 기업 전략으로 삼아왔다. 최근 디럭스 경영진은 전략의 방향을 더욱 명확히 하기 위해 ‘AI로 수익을 창출하라(Make AI Pay)’라는 행동 지침을 추가했다. 디럭스의 최고디지털기술책임자(CDTO) 요그스 자야프라카삼은 “이제는 ‘성과를 보여달라’는 분위기로 바뀌었다. 이에 따라 AI로 재무적 성과를 내야 한다는 점을 강조하고 있다.",
+    "url": "https://www.cio.com/article/4263635/연-1회-점검으론-늦다-ai-로드맵-4개월마다-재검토해야.html",
+    "image": null,
+    "date": "2026-12-21T06:37:15.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "https://www.cio.com/article/4263619/칼럼-우선순위를-추가할-때-무엇을-포기할까-cso에게-필.html",
+    "platform": "CIO",
+    "title": "칼럼 | 우선순위를 추가할 때 무엇을 포기할까…CSO에게 필요한 ‘전략적 빼기’",
+    "lang": "ko",
+    "author": {
+      "name": "CIO 코리아",
+      "handle": "@CIO_KR",
+      "avatar_color": "#E51937",
+      "avatar_url": null
+    },
+    "content": "칼럼 | 우선순위를 추가할 때 무엇을 포기할까…CSO에게 필요한 ‘전략적 빼기’",
+    "summary_ko": "기업의 전략 실행을 조율하는 역할을 맡았다고 상상해 보자. 최고재무책임자(CFO)는 자금을 관리하고, 최고운영책임자(COO)는 운영 역량의 상당 부분을 관할한다. 각 사업부 책임자에게는 저마다 달성해야 할 사업 목표가 있다. 기술 및 인사 담당 임원은 거의 모든 부서가 의존하는 핵심 역량을 관리한다. 최고경영자(CEO)는 새로운 기회를 모색하고 이사회는 성과를 기대한다. 그렇다면 당신의 역할은 무엇일까? 이 모든 일이 원활하게 돌아가도록 돕는 것이다. 이것이 바로 최고전략책임자(Chief Strategy Officer, CSO)가 마주한 현실이다.",
+    "url": "https://www.cio.com/article/4263619/칼럼-우선순위를-추가할-때-무엇을-포기할까-cso에게-필.html",
+    "image": null,
+    "date": "2026-12-21T06:13:05.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "https://openai.com/index/gpt-ada-physics",
+    "platform": "OpenAI",
+    "title": "GPT-Ada helps physicists make progress on decades-old problems",
+    "author": {
+      "name": "OpenAI News",
+      "handle": "@OpenAI",
+      "avatar_color": "#10A37F",
+      "avatar_url": null
+    },
+    "content": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+    "summary_ko": "두 개의 사전 출판물에서 물리학자들은 GPT-Ada가 어떻게 가속 우주를 모델링하고 실시간으로 표준 모델 시뮬레이션에 더 가까워지는 데 도움이 되었는지 설명합니다.",
+    "url": "https://openai.com/index/gpt-ada-physics",
+    "image": null,
+    "date": "2026-12-21T06:00:00.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "https://www.cio.com/article/4263599/미스트랄-연매출-10억-달러-초과-기업에-최신-ai-모델-무.html",
+    "platform": "CIO",
+    "title": "미스트랄, 연매출 10억 달러 초과 기업에 최신 AI 모델 무료 사용 제한",
+    "lang": "ko",
+    "author": {
+      "name": "CIO 코리아",
+      "handle": "@CIO_KR",
+      "avatar_color": "#E51937",
+      "avatar_url": null
+    },
+    "content": "미스트랄, 연매출 10억 달러 초과 기업에 최신 AI 모델 무료 사용 제한",
+    "summary_ko": "프랑스 AI 기업 미스트랄(Mistral)이 기존 주력 모델보다 코딩 성능이 뛰어나다는 오픈 웨이트(가중치 공개) 모델 ‘미스트랄 5’ 2종을 공개했다. 다만 연매출이 10억 달러(약 1조 원)를 초과하는 기업이나 기관은 해당 모델을 사용하려면 미스트랄과 별도 계약을 체결해야 한다. 미스트랄은 블로그를 통해 ‘네모청크스(Nemo Chonks)’로 통칭하는 미스트랄 5 플래시(Mistral 5 Flash)와 미스트랄 5 나노(Mistral 5 Nano)를 프리뷰 버전으로 공개했다고 밝혔다.",
+    "url": "https://www.cio.com/article/4263599/미스트랄-연매출-10억-달러-초과-기업에-최신-ai-모델-무.html",
+    "image": null,
+    "date": "2026-12-21T05:54:06.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "hn-50984048",
+    "platform": "Hacker News",
+    "title": "Anthropic to block Claude from being used to pretrain new AI models",
+    "author": {
+      "name": "pcvarmint",
+      "handle": "pcvarmint",
+      "avatar_color": "#FF6600"
+    },
+    "content": "Anthropic to block Claude from being used to pretrain new AI models",
+    "summary_ko": "Anthropic은 Claude가 새로운 AI 모델을 사전 훈련하는 데 사용되는 것을 차단합니다.",
+    "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+    "image": null,
+    "date": "2026-12-21T01:30:52Z",
+    "likes": 564,
+    "comments": 128
+  },
+  {
+    "id": "hn-50983657",
+    "platform": "Hacker News",
+    "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+    "author": {
+      "name": "zanek",
+      "handle": "zanek",
+      "avatar_color": "#FF6600"
+    },
+    "content": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+    "summary_ko": "Anthropic의 최종 게임: 법으로 시행되고 암호화로 검증된 AI 가드레일",
+    "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+    "image": null,
+    "date": "2026-12-21T00:41:17Z",
+    "likes": 597,
+    "comments": 217
+  },
+  {
     "id": "hn-50977135",
     "platform": "Hacker News",
     "title": "Ask HN: Future of AI?",
