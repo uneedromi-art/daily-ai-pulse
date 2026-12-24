@@ -1,5 +1,170 @@
 [
   {
+    "id": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+    "platform": "Google",
+    "title": "Transforming raw NMR spectra into precise molecular structures",
+    "author": {
+      "name": "Google Research",
+      "handle": "@GoogleAI",
+      "avatar_color": "#4285F4",
+      "avatar_url": null
+    },
+    "content": "General Science",
+    "summary_ko": "원시 NMR 스펙트럼을 정밀한 분자 구조로 변환",
+    "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
+    "image": null,
+    "date": "2026-12-23T15:21:10.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "hn-51020354",
+    "platform": "Hacker News",
+    "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+    "author": {
+      "name": "fouc",
+      "handle": "fouc",
+      "avatar_color": "#FF6600"
+    },
+    "content": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+    "summary_ko": "HN에게 물어보세요: \"AI 안전 및 가드레일\"이 궁극적으로 우리를 디스토피아로 이끌까요?",
+    "url": "https://news.ycombinator.com/item?id=51020354",
+    "image": null,
+    "date": "2026-12-23T08:57:45Z",
+    "likes": 512,
+    "comments": 418
+  },
+  {
+    "id": "https://www.cio.com/article/4264693/맡은-일은-하는데-존재감은-없다-경영진이-it에-박한-평.html",
+    "platform": "CIO",
+    "title": "“맡은 일은 하는데 존재감은 없다”…경영진이 IT에 박한 평가 내리는 10가지 이유",
+    "lang": "ko",
+    "author": {
+      "name": "CIO 코리아",
+      "handle": "@CIO_KR",
+      "avatar_color": "#E51937",
+      "avatar_url": null
+    },
+    "content": "“맡은 일은 하는데 존재감은 없다”…경영진이 IT에 박한 평가 내리는 10가지 이유",
+    "summary_ko": "IT 조직은 비즈니스 성과로 이어지는 혁신과 전환을 추진해야 한다는 압박을 받고 있다. 하지만 IT 조직이 이런 역할을 해낼 수 있을지 확신하지 못하는 경영진이 적지 않다. 딜로이트의 2026년 글로벌 기술 리더십 연구에 따르면 경영진의 41%는 IT 조직이 비즈니스 요구를 충족하지 못한다고 답했다. IT 조직이 더 큰 신뢰를 얻지 못하는 이유는 무엇일까? 경영진은 IT 부서가 맡은 업무를 충실히 수행하고 준수한 성과를 내고 있지만, 눈에 띄게 뛰어난 성과를 보여주는 경우는 드물다고 평가했다. IT 부서가 탁월한 성과를 내지 못하는 데는 여러 이유가 있다.",
+    "url": "https://www.cio.com/article/4264693/맡은-일은-하는데-존재감은-없다-경영진이-it에-박한-평.html",
+    "image": null,
+    "date": "2026-12-23T03:32:00.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "https://www.cio.com/article/4264710/팩트앤파트너스-기고-미국에-진출한-한국-스타.html",
+    "platform": "CIO",
+    "title": "팩트앤파트너스 기고 | 미국에 진출한 한국 스타트업, 첫 현지 사업 책임자는 언제 뽑아야 할까?",
+    "lang": "ko",
+    "author": {
+      "name": "CIO 코리아",
+      "handle": "@CIO_KR",
+      "avatar_color": "#E51937",
+      "avatar_url": null
+    },
+    "content": "팩트앤파트너스 기고 | 미국에 진출한 한국 스타트업, 첫 현지 사업 책임자는 언제 뽑아야 할까?",
+    "summary_ko": "필자도 동의한다. 특히 미국 고객을 대상으로 사업을 시작하는 초기 단계에서 딥테크 기업을 대표하기에 창업자만큼 적합한 사람은 없다. 다만 창업자가 서울에서 기술 개발을 총괄하고 투자 유치까지 진행하면서 한국과 캘리포니아를 오가는 데는 한계가 있다. 결국 창업자가 공들여 구축한 고객 관계를 전담할 사람이 필요해진다. 관련 기사 : “20~30% 더 좋은 기술로는 부족하다”…한국 기술 스타트업의 미국 진출 성공 조건 그렇다면 한국 기술 기업은 언제 미국 현지 사업 책임자를 채용해야 하며, 어떤 인재를 영입하는 것이 적절할까?",
+    "url": "https://www.cio.com/article/4264710/팩트앤파트너스-기고-미국에-진출한-한국-스타.html",
+    "image": null,
+    "date": "2026-12-23T03:31:19.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "https://www.cio.com/article/4264695/ai-도입-속도전은-끝났다-cio가-속도보다-중시하는-3가지.html",
+    "platform": "CIO",
+    "title": "AI 도입 속도전은 끝났다…CIO가 속도보다 중시하는 3가지",
+    "lang": "ko",
+    "author": {
+      "name": "CIO 코리아",
+      "handle": "@CIO_KR",
+      "avatar_color": "#E51937",
+      "avatar_url": null
+    },
+    "content": "AI 도입 속도전은 끝났다…CIO가 속도보다 중시하는 3가지",
+    "summary_ko": "많은 IT 리더가 AI 도구 도입 경쟁에 제동을 걸었다. 조직이 감당할 수 있는 한 최대한 많은 AI 시범 프로젝트를 추진하던 데서 벗어나 보안과 규제 준수, 데이터 통제에 우선순위를 두기 시작했다. 전반적인 AI 지출은 여전히 둔화할 기미를 보이지 않는다. 다만 IT 리더들이 실질적인 성과를 내면서도 보안을 확보할 수 있는 프로젝트에 역량을 집중하면서 많은 기업에서 실제 도입하는 AI 프로젝트 수는 줄고 있다.",
+    "url": "https://www.cio.com/article/4264695/ai-도입-속도전은-끝났다-cio가-속도보다-중시하는-3가지.html",
+    "image": null,
+    "date": "2026-12-23T01:37:56.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "https://www.cio.com/article/4264685/오픈ai-기업-rd-예산까지-겨냥-ai-공동-개발-프로그램-보이.html",
+    "platform": "CIO",
+    "title": "오픈AI, 기업 R&D 예산까지 겨냥…AI 공동 개발 프로그램 ‘보이저’ 출시",
+    "lang": "ko",
+    "author": {
+      "name": "CIO 코리아",
+      "handle": "@CIO_KR",
+      "avatar_color": "#E51937",
+      "avatar_url": null
+    },
+    "content": "오픈AI, 기업 R&D 예산까지 겨냥…AI 공동 개발 프로그램 ‘보이저’ 출시",
+    "summary_ko": "오픈AI가 일부 기업에 자사의 최첨단 AI 기술을 먼저 이용할 기회를 제공하고, 각 기업의 비즈니스 요구에 맞는 기능을 공동 개발하는 프로그램을 출시했다. ‘보이저(Voyager)’라는 이름의 이 프로그램은 초청제로 운영되며, 초기에는 소수의 기업과 연구기관만 참여할 수 있다. 오픈AI는 참여 희망 기업과 기관이 해결하려는 구체적인 과제를 기준으로 참여 여부를 결정할 방침이라고 밝혔다. 프로젝트에 따라 참여 기업이 직접 모델을 사용하거나 오픈AI 연구진이 실험 단계의 모델을 활용해 해결 방안을 테스트할 수 있다.",
+    "url": "https://www.cio.com/article/4264685/오픈ai-기업-rd-예산까지-겨냥-ai-공동-개발-프로그램-보이.html",
+    "image": null,
+    "date": "2026-12-23T01:32:04.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "https://www.cio.com/article/4264681/오케스트로-29일-ax-전략-웨비나-개최기업-ai-투자-성과.html",
+    "platform": "CIO",
+    "title": "오케스트로, 29일 AX 전략 웨비나 개최…기업 AI 투자 성과 높이는 4가지 조건 제시",
+    "lang": "ko",
+    "author": {
+      "name": "CIO 코리아",
+      "handle": "@CIO_KR",
+      "avatar_color": "#E51937",
+      "avatar_url": null
+    },
+    "content": "오케스트로, 29일 AX 전략 웨비나 개최…기업 AI 투자 성과 높이는 4가지 조건 제시",
+    "summary_ko": "이번 웨비나에서는 AI를 통한 개인의 생산성 향상을 기업의 경영 성과로 연결하기 위한 AI 전환(AX) 전략을 소개한다. 오케스트로 그룹은 2027년에는 기업 고유의 데이터와 업무 지식을 얼마나 효과적으로 활용하느냐가 AI 투자 성과를 좌우할 것으로 전망했다. AI 에이전트가 사내 시스템과 연계해 업무를 처리하려면 기업별 업무 규정과 의사결정 기준을 정확히 반영해야 한다는 설명이다. 발표는 AI 전문 계열사 오케스트로 AGI의 공상휘 AI사업본부장이 맡는다.",
+    "url": "https://www.cio.com/article/4264681/오케스트로-29일-ax-전략-웨비나-개최기업-ai-투자-성과.html",
+    "image": null,
+    "date": "2026-12-23T01:28:54.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "hn-51016411",
+    "platform": "Hacker News",
+    "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+    "author": {
+      "name": "brushfoot",
+      "handle": "brushfoot",
+      "avatar_color": "#FF6600"
+    },
+    "content": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+    "summary_ko": "Cloudflare의 Responsible AI 페이지에서 데이터에 대해 LLM을 교육하지 않는다는 메시지가 더 이상 표시되지 않습니다.",
+    "url": "https://news.ycombinator.com/item?id=51016411",
+    "image": null,
+    "date": "2026-12-23T00:28:03Z",
+    "likes": 811,
+    "comments": 105
+  },
+  {
+    "id": "https://openai.com/index/animating-worlds",
+    "platform": "OpenAI",
+    "title": "Animating worlds",
+    "author": {
+      "name": "OpenAI News",
+      "handle": "@OpenAI",
+      "avatar_color": "#10A37F",
+      "avatar_url": null
+    },
+    "content": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+    "summary_ko": "애니메이션 세계. 아티스트가 AI를 사용하여 완전히 편집 가능한 애니메이션을 만들고 다듬는 방법에 대한 심층 미리보기입니다.",
+    "url": "https://openai.com/index/animating-worlds",
+    "image": null,
+    "date": "2026-12-23T00:00:00.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
     "id": "https://openai.com/index/chatgpt-financial-services-updates",
     "platform": "OpenAI",
     "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
@@ -31,8 +196,8 @@
     "url": "https://mistral.ai/news/mistral-discovery/",
     "image": null,
     "date": "2026-12-22T15:58:09Z",
-    "likes": 1271,
-    "comments": 257
+    "likes": 1563,
+    "comments": 328
   },
   {
     "id": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
@@ -84,8 +249,8 @@
     "url": "https://news.ycombinator.com/item?id=51004044",
     "image": null,
     "date": "2026-12-22T09:36:14Z",
-    "likes": 1247,
-    "comments": 552
+    "likes": 1313,
+    "comments": 578
   },
   {
     "id": "https://www.cio.com/article/4264194/ceo-대시보드부터-만들지-마라팔란티어가-제시.html",
@@ -3451,81 +3616,6 @@
     "url": "https://www.cio.com/article/4252355/젠슨-황-복귀에-한숨-돌린-ai-업계-공급망-집중-리스크는.html",
     "image": null,
     "date": "2026-11-24T01:37:00.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://research.google/blog/supercharging-transformer-residual-connections/",
-    "platform": "Google",
-    "title": "Supercharging transformer residual connections",
-    "author": {
-      "name": "Google Research",
-      "handle": "@GoogleAI",
-      "avatar_color": "#4285F4",
-      "avatar_url": null
-    },
-    "content": "Algorithms & Theory",
-    "summary_ko": "과급 변압기 잔류 연결",
-    "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
-    "image": null,
-    "date": "2026-11-23T17:21:12.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.cio.com/article/4251923/클라우드-워크로드-되가져오기-전에-점검할-5가지-용.html",
-    "platform": "CIO",
-    "title": "클라우드 워크로드 되가져오기 전에 점검할 5가지···용량·네트워크·AI·운영·인력",
-    "lang": "ko",
-    "author": {
-      "name": "CIO 코리아",
-      "handle": "@CIO_KR",
-      "avatar_color": "#E51937",
-      "avatar_url": null
-    },
-    "content": "클라우드 워크로드 되가져오기 전에 점검할 5가지···용량·네트워크·AI·운영·인력",
-    "summary_ko": "지난 15년간 기업 IT 인프라는 한 방향으로 움직였다. 자체 데이터센터를 떠나 퍼블릭 클라우드로 이전하는 것이었다. 하드웨어 담당 인력은 줄어들었고, 데이터센터 임대 계약은 갱신되지 않았다. ‘클라우드 우선(Cloud First)’ 전략은 어느새 ‘클라우드 전용(Cloud Only)’ 전략으로 바뀌었다. 그러나 이런 흐름이 끝나가고 있다. 클라우드 자체가 실패했기 때문은 아니다. 많은 기업이 워크로드를 어디에 배치할지 충분히 검토하지 않은 채 클라우드 이전을 결정했고, 모든 워크로드에 적합할 것이라고 가정했기 때문이다.",
-    "url": "https://www.cio.com/article/4251923/클라우드-워크로드-되가져오기-전에-점검할-5가지-용.html",
-    "image": null,
-    "date": "2026-11-23T08:02:20.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.cio.com/article/4251918/시맨틱-지식-그래프란-무엇인가-ai-에이전트에-필요한.html",
-    "platform": "CIO",
-    "title": "시맨틱 지식 그래프란 무엇인가…AI 에이전트에 필요한 ‘업무 맥락’",
-    "lang": "ko",
-    "author": {
-      "name": "CIO 코리아",
-      "handle": "@CIO_KR",
-      "avatar_color": "#E51937",
-      "avatar_url": null
-    },
-    "content": "시맨틱 지식 그래프란 무엇인가…AI 에이전트에 필요한 ‘업무 맥락’",
-    "summary_ko": "기존 데이터베이스는 정보를 표로 정리한다. 한 열에는 사람의 이름을, 다른 열에는 그 사람이 다니는 회사를 적는 식이다. 그래프 데이터베이스는 같은 정보를 노드와 엣지로 저장한다. 사람과 회사가 각각 노드라면, 두 노드 사이의 연결이 엣지다. 어떤 노드든 다른 노드와 연결할 수 있어 그래프 데이터베이스는 구조가 유연하다. 관련 항목을 찾으려면 한 노드에서 엣지를 따라 다른 노드로 이동하면 된다. 공급망의 의존 관계를 파악하거나, 사기를 탐지하거나, 사용자 선호도를 파악해 추천의 품질을 높이는 데 활용할 수 있다. 이런 기능은 AI 에이전트에도 유용하다.",
-    "url": "https://www.cio.com/article/4251918/시맨틱-지식-그래프란-무엇인가-ai-에이전트에-필요한.html",
-    "image": null,
-    "date": "2026-11-23T07:52:23.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.cio.com/article/4251912/칼럼-서비스-장애에도-고객은-떠나지-않는다-ms의-독점.html",
-    "platform": "CIO",
-    "title": "칼럼 | 서비스 장애에도 고객은 떠나지 않는다···MS의 독점적 지배력이 만든 현실",
-    "lang": "ko",
-    "author": {
-      "name": "CIO 코리아",
-      "handle": "@CIO_KR",
-      "avatar_color": "#E51937",
-      "avatar_url": null
-    },
-    "content": "칼럼 | 서비스 장애에도 고객은 떠나지 않는다···MS의 독점적 지배력이 만든 현실",
-    "summary_ko": "지난주 미국에서는 수백만 명이 거의 24시간 동안 업무에 필요한 도구를 사용하지 못했다. 마이크로소프트(MS)의 글로벌 서비스 장애로 12알 목요일 오후부터 13일 금요일까지 아웃룩, 팀즈, 코파일럿이 먹통이 됐다. 의회 회기 종료를 앞두고 안건 처리가 몰린 상황에서 의회 업무가 중단됐다. 병원, 학교, 공공시설 운영기관, 필수 공공서비스를 제공하는 정부기관은 내부 직원과 연락할 수단을 잃었고, 상당수는 대체 수단조차 없었다. 이들에게 남은 선택지는 MS가 자체 네트워크를 복구할 때까지 기다리는 것뿐이었다.",
-    "url": "https://www.cio.com/article/4251912/칼럼-서비스-장애에도-고객은-떠나지-않는다-ms의-독점.html",
-    "image": null,
-    "date": "2026-11-23T07:43:37.000Z",
     "likes": 0,
     "comments": 0
   }
