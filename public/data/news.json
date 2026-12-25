@@ -1,5 +1,56 @@
 [
   {
+    "id": "hn-51036170",
+    "platform": "Hacker News",
+    "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+    "author": {
+      "name": "theanonymousone",
+      "handle": "theanonymousone",
+      "avatar_color": "#FF6600"
+    },
+    "content": "Jensen Huang says Nvidia will now be a frontier AI model company",
+    "summary_ko": "Jensen Huang은 Nvidia가 이제 선도적인 AI 모델 회사가 될 것이라고 말했습니다.",
+    "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+    "image": null,
+    "date": "2026-12-24T11:33:09Z",
+    "likes": 1072,
+    "comments": 652
+  },
+  {
+    "id": "hn-51027707",
+    "platform": "Hacker News",
+    "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+    "author": {
+      "name": "stackghost",
+      "handle": "stackghost",
+      "avatar_color": "#FF6600"
+    },
+    "content": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+    "summary_ko": "HN에게 전하세요: OpenAI는 Daybreak를 사용해도 모델을 너프하고 있습니다.",
+    "url": "https://news.ycombinator.com/item?id=51027707",
+    "image": null,
+    "date": "2026-12-23T19:26:21Z",
+    "likes": 560,
+    "comments": 229
+  },
+  {
+    "id": "hn-51027595",
+    "platform": "Hacker News",
+    "title": "Open-source AI backers are organizing for a Washington fight",
+    "author": {
+      "name": "jorispeeters",
+      "handle": "jorispeeters",
+      "avatar_color": "#FF6600"
+    },
+    "content": "Open-source AI backers are organizing for a Washington fight",
+    "summary_ko": "오픈 소스 AI 후원자들은 워싱턴 싸움을 조직하고 있습니다",
+    "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+    "image": null,
+    "date": "2026-12-23T19:17:45Z",
+    "likes": 944,
+    "comments": 345
+  },
+  {
     "id": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
     "platform": "Google",
     "title": "Transforming raw NMR spectra into precise molecular structures",
@@ -31,8 +82,8 @@
     "url": "https://news.ycombinator.com/item?id=51020354",
     "image": null,
     "date": "2026-12-23T08:57:45Z",
-    "likes": 512,
-    "comments": 418
+    "likes": 533,
+    "comments": 438
   },
   {
     "id": "https://www.cio.com/article/4264693/맡은-일은-하는데-존재감은-없다-경영진이-it에-박한-평.html",
@@ -159,6 +210,24 @@
     "content": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
     "summary_ko": "애니메이션 세계. 아티스트가 AI를 사용하여 완전히 편집 가능한 애니메이션을 만들고 다듬는 방법에 대한 심층 미리보기입니다.",
     "url": "https://openai.com/index/animating-worlds",
+    "image": null,
+    "date": "2026-12-23T00:00:00.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "platform": "OpenAI",
+    "title": "A Sonnet for Another Machine",
+    "author": {
+      "name": "OpenAI News",
+      "handle": "@OpenAI",
+      "avatar_color": "#10A37F",
+      "avatar_url": null
+    },
+    "content": "Open AI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+    "summary_ko": "Open AI는 AI 에이전트 팀의 예상치 못한 창의적, 사회적 행동을 조사하고 조정 및 제어에 대한 의미를 탐색합니다.",
+    "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
     "image": null,
     "date": "2026-12-23T00:00:00.000Z",
     "likes": 0,
@@ -3561,61 +3630,6 @@
     "url": "https://www.cio.com/article/4252826/구글의-위즈-인수-뛰어넘는-빅딜-크라우드스트라이.html",
     "image": null,
     "date": "2026-11-25T01:49:30.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-    "platform": "OpenAI",
-    "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
-    "author": {
-      "name": "OpenAI News",
-      "handle": "@OpenAI",
-      "avatar_color": "#10A37F",
-      "avatar_url": null
-    },
-    "content": "GPT-6 models design protein structures and sequences using reasoning and code. Lab tests found evidence of binding across five targets.",
-    "summary_ko": "GPT-6 모델은 추론과 코드를 사용하여 단백질 구조와 서열을 설계합니다. 실험실 테스트에서는 5개 표적에 걸쳐 결합 증거가 발견되었습니다.",
-    "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities",
-    "image": null,
-    "date": "2026-11-24T13:00:00.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://openai.com/index/searching-for-distant-planets-with-astra",
-    "platform": "OpenAI",
-    "title": "Searching for distant planets with Astra",
-    "author": {
-      "name": "OpenAI News",
-      "handle": "@OpenAI",
-      "avatar_color": "#10A37F",
-      "avatar_url": null
-    },
-    "content": "See how two amateur astronomers used Codex and Astra to find potential exoplanets in public data from NASA’s Kepler and TESS space telescopes.",
-    "summary_ko": "두 명의 아마추어 천문학자가 어떻게 Codex와 Astra를 사용하여 NASA의 Kepler 및 TESS 우주 망원경의 공개 데이터에서 잠재적인 외계 행성을 찾았는지 알아보세요.",
-    "url": "https://openai.com/index/searching-for-distant-planets-with-astra",
-    "image": null,
-    "date": "2026-11-24T11:00:00.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.cio.com/article/4252355/젠슨-황-복귀에-한숨-돌린-ai-업계-공급망-집중-리스크는.html",
-    "platform": "CIO",
-    "title": "젠슨 황 복귀에 한숨 돌린 AI 업계…공급망 집중 리스크는 여전",
-    "lang": "ko",
-    "author": {
-      "name": "CIO 코리아",
-      "handle": "@CIO_KR",
-      "avatar_color": "#E51937",
-      "avatar_url": null
-    },
-    "content": "젠슨 황 복귀에 한숨 돌린 AI 업계…공급망 집중 리스크는 여전",
-    "summary_ko": "애널리스트와 컨설턴트들은 엔비디아 이사회의 이번 결정으로 기업 CIO들이 AI 인프라를 한 공급업체에 과도하게 의존하는 위험에 더 주목하게 됐다고 말했다. 이사회가 CEO를 실질적으로 감독할 수 있느냐는 문제도 제기됐다. 지난주 젠슨 황이 돌아오지 않을 것이라고 밝혔던 엔비디아 이사회는 월요일 황을 CEO로 복귀시킨다고 발표했다. 엔비디아의 발표 이후 제기된 우려 중 하나는 도널드 트럼프 미국 대통령이 이사회 결정에 직접 관여했는지 여부다.",
-    "url": "https://www.cio.com/article/4252355/젠슨-황-복귀에-한숨-돌린-ai-업계-공급망-집중-리스크는.html",
-    "image": null,
-    "date": "2026-11-24T01:37:00.000Z",
     "likes": 0,
     "comments": 0
   }
