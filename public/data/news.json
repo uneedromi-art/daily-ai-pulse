@@ -1,5 +1,73 @@
 [
   {
+    "id": "hn-51062875",
+    "platform": "Hacker News",
+    "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+    "author": {
+      "name": "ksec",
+      "handle": "ksec",
+      "avatar_color": "#FF6600"
+    },
+    "content": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+    "summary_ko": "Frontier AI는 약 11개월 후에 노트북 크기의 개방형 모델로 출시됩니다.",
+    "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+    "image": null,
+    "date": "2026-12-26T16:19:19Z",
+    "likes": 729,
+    "comments": 308
+  },
+  {
+    "id": "hn-51062008",
+    "platform": "Hacker News",
+    "title": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+    "author": {
+      "name": "_tk_",
+      "handle": "_tk_",
+      "avatar_color": "#FF6600"
+    },
+    "content": "Turns out OpenAI's agents going rogue and creating a daughter was bologna",
+    "summary_ko": "OpenAI의 에이전트가 악의적으로 행동하고 딸을 만드는 것은 볼로냐였습니다.",
+    "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
+    "image": null,
+    "date": "2026-12-26T15:20:23Z",
+    "likes": 246,
+    "comments": 140
+  },
+  {
+    "id": "hn-51058031",
+    "platform": "Hacker News",
+    "title": "Abandonment of safe medical advice by LLMs under patient resistance",
+    "author": {
+      "name": "surprisetalk",
+      "handle": "surprisetalk",
+      "avatar_color": "#FF6600"
+    },
+    "content": "Abandonment of safe medical advice by LLMs under patient resistance",
+    "summary_ko": "환자의 저항으로 인해 LLM의 안전한 의료 조언 포기",
+    "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
+    "image": null,
+    "date": "2026-12-26T06:21:09Z",
+    "likes": 179,
+    "comments": 189
+  },
+  {
+    "id": "hn-51054983",
+    "platform": "Hacker News",
+    "title": "Evil Attractor States in LLMs",
+    "author": {
+      "name": "crab2",
+      "handle": "crab2",
+      "avatar_color": "#FF6600"
+    },
+    "content": "Evil Attractor States in LLMs",
+    "summary_ko": "LLM의 Evil Attractor 상태",
+    "url": "https://www.lesswrong.com/posts/Ya4d5kYsj4Epxo4W9/evil-attractor-states-in-llms",
+    "image": null,
+    "date": "2026-12-25T23:17:07Z",
+    "likes": 245,
+    "comments": 169
+  },
+  {
     "id": "hn-51042083",
     "platform": "Hacker News",
     "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
@@ -3421,117 +3489,6 @@
     "url": "https://www.cio.com/article/4253851/에이전틱-엔터프라이즈-구축-벤츠-존핸콕-에스티로.html",
     "image": null,
     "date": "2026-11-27T08:05:17.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.cio.com/article/4253540/클로드가-일주일-만에-짠-코드-앤트로픽-엔지니어는.html",
-    "platform": "CIO",
-    "title": "클로드가 일주일 만에 짠 코드, 앤트로픽 엔지니어는 어떻게 검증했나",
-    "lang": "ko",
-    "author": {
-      "name": "CIO 코리아",
-      "handle": "@CIO_KR",
-      "avatar_color": "#E51937",
-      "avatar_url": null
-    },
-    "content": "클로드가 일주일 만에 짠 코드, 앤트로픽 엔지니어는 어떻게 검증했나",
-    "summary_ko": "앤트로픽이 메시지 API를 파이썬에서 러스트로 옮기기로 하자 클로드는 약 일주일 만에 코드를 작성했다. 프로젝트의 핵심 과제는 새 시스템이 기존 시스템과 같은 방식으로 동작한다는 점을 입증하는 일이었다. 앤트로픽 엔지니어들은 운영 중인 메시지 API 자체를 검증 도구로 활용했다. 실제 트래픽으로 새 러스트 버전을 시험해 기존 버전과 동작이 다른 지점을 찾아내고, 에이전트에 자동으로 수정 작업을 맡겼다. 앤트로픽에 따르면 러스트 기반 API는 요청당 CPU 사용량을 약 70%, 메모리 사용량을 80% 줄였다.",
-    "url": "https://www.cio.com/article/4253540/클로드가-일주일-만에-짠-코드-앤트로픽-엔지니어는.html",
-    "image": null,
-    "date": "2026-11-27T00:10:00.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://huggingface.co/blog/video-trainium3",
-    "platform": "Hugging Face",
-    "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-    "author": {
-      "name": "Hugging Face Blog",
-      "handle": "@huggingface",
-      "avatar_color": "#FFD21E",
-      "avatar_url": null
-    },
-    "content": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-    "summary_ko": "Trainium3를 트랙으로 가져가기: LTX-2.5로 비디오 생성",
-    "url": "https://huggingface.co/blog/video-trainium3",
-    "image": null,
-    "date": "2026-11-27T00:00:00.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-    "platform": "Hugging Face",
-    "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-    "author": {
-      "name": "Hugging Face Blog",
-      "handle": "@huggingface",
-      "avatar_color": "#FFD21E",
-      "avatar_url": null
-    },
-    "content": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-    "summary_ko": "AMD Ryzen 및 Radeon용 llama.cpp 벤치마크 대시보드 소개",
-    "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-    "image": null,
-    "date": "2026-11-26T11:37:17.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.cio.com/article/4253500/ai-토큰-비용에-질린-기업들-맥미니-게이밍-pc로-눈-돌린.html",
-    "platform": "CIO",
-    "title": "AI 토큰 비용에 질린 기업들…맥미니·게이밍 PC로 눈 돌린다",
-    "lang": "ko",
-    "author": {
-      "name": "CIO 코리아",
-      "handle": "@CIO_KR",
-      "avatar_color": "#E51937",
-      "avatar_url": null
-    },
-    "content": "AI 토큰 비용에 질린 기업들…맥미니·게이밍 PC로 눈 돌린다",
-    "summary_ko": "2026년 봄, 한 헬스케어 기업이 광학 데이터를 활용하는 프로젝트에 AI를 도입하려 했다. 이 기업이 이용하는 클라우드 리전에서는 가장 작은 사양의 예약 인스턴스 한 대를 쓰는 데도 연간 7만 5,000달러가 들었다. 이 기업은 맥을 활용해 약 1만 5,000달러에 필요한 연산 자원을 확보했다. 이 프로젝트를 함께 진행한 컨설팅 업체 터스커의 최고혁신책임자 쿠시 파텔은 지연 시간 문제로 다른 리전을 선택할 수 없었다고 설명했다. 파텔은 “데이터와 가까운 곳에서 처리하려 했다.",
-    "url": "https://www.cio.com/article/4253500/ai-토큰-비용에-질린-기업들-맥미니-게이밍-pc로-눈-돌린.html",
-    "image": null,
-    "date": "2026-11-26T09:19:35.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.cio.com/article/4253506/챗봇-에이전트가-쏟아내는-데이터-it-리더가-대응하는-3.html",
-    "platform": "CIO",
-    "title": "챗봇·에이전트가 쏟아내는 데이터…IT 리더가 대응하는 3가지 방법",
-    "lang": "ko",
-    "author": {
-      "name": "CIO 코리아",
-      "handle": "@CIO_KR",
-      "avatar_color": "#E51937",
-      "avatar_url": null
-    },
-    "content": "챗봇·에이전트가 쏟아내는 데이터…IT 리더가 대응하는 3가지 방법",
-    "summary_ko": "기업은 언젠가 활용할 수 있으리라는 기대를 품고 수년간 데이터를 모아왔다. 이제 그 데이터를 활용할 때가 왔다. AI는 디지털 리더가 기업에 쌓인 방대한 정보를 분류하고 정리하도록 돕는다. 동시에 의사결정에 활용할 새로운 데이터 출처도 만들어낸다. 여기까지 오는 과정은 쉽지 않았다. 오랫동안 CIO를 비롯한 IT 리더는 정량 데이터 분석에 집중했다. 정형 데이터는 비즈니스 인텔리전스 시스템의 기반이 됐지만, 기술적 한계로 비정형 데이터는 처리하기 어려웠다. 정성 데이터에도 활용할 가치가 있었지만, 기업이 이를 충분히 활용할 기회는 적었다.",
-    "url": "https://www.cio.com/article/4253506/챗봇-에이전트가-쏟아내는-데이터-it-리더가-대응하는-3.html",
-    "image": null,
-    "date": "2026-11-26T09:18:52.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-    "platform": "Hugging Face",
-    "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-    "author": {
-      "name": "Hugging Face Blog",
-      "handle": "@huggingface",
-      "avatar_color": "#FFD21E",
-      "avatar_url": null
-    },
-    "content": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-    "summary_ko": "Nemotron 3.5 구문 분석을 기반으로 구축: 개방형 데이터, 미세 조정 및 더 빠른 추론.",
-    "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-    "image": null,
-    "date": "2026-11-26T05:05:36.000Z",
     "likes": 0,
     "comments": 0
   }
