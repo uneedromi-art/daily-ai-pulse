@@ -1,5 +1,39 @@
 [
   {
+    "id": "hn-51073598",
+    "platform": "Hacker News",
+    "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+    "author": {
+      "name": "acossta",
+      "handle": "acossta",
+      "avatar_color": "#FF6600"
+    },
+    "content": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+    "summary_ko": "Nvidia의 AI 칩은 전 세계 EUV 용량의 6~9%를 사용합니다. 이는 2023년 1%에서 증가한 수치입니다.",
+    "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+    "image": null,
+    "date": "2026-12-27T13:29:24Z",
+    "likes": 343,
+    "comments": 270
+  },
+  {
+    "id": "hn-51072023",
+    "platform": "Hacker News",
+    "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+    "author": {
+      "name": "DeepLogin",
+      "handle": "DeepLogin",
+      "avatar_color": "#FF6600"
+    },
+    "content": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+    "summary_ko": "일본의 올해의 단어는 AI에게 일자리를 빼앗긴다는 뜻의 '규라레루'",
+    "url": "https://www.nippon.com/en/articles/-/58275",
+    "image": null,
+    "date": "2026-12-27T09:16:39Z",
+    "likes": 499,
+    "comments": 248
+  },
+  {
     "id": "hn-51062875",
     "platform": "Hacker News",
     "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
@@ -13,8 +47,8 @@
     "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
     "image": null,
     "date": "2026-12-26T16:19:19Z",
-    "likes": 729,
-    "comments": 308
+    "likes": 1170,
+    "comments": 463
   },
   {
     "id": "hn-51062008",
@@ -30,8 +64,8 @@
     "url": "https://futurism.com/artificial-intelligence/story-openai-going-rogue-daughter-bologna",
     "image": null,
     "date": "2026-12-26T15:20:23Z",
-    "likes": 246,
-    "comments": 140
+    "likes": 275,
+    "comments": 147
   },
   {
     "id": "hn-51058031",
@@ -3470,25 +3504,6 @@
     "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
     "image": null,
     "date": "2026-11-30T00:00:00.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.cio.com/article/4253851/에이전틱-엔터프라이즈-구축-벤츠-존핸콕-에스티로.html",
-    "platform": "CIO",
-    "title": "에이전틱 엔터프라이즈를 구축하려면…벤츠·존핸콕·에스티로더 사례로 본 7가지 과제",
-    "lang": "ko",
-    "author": {
-      "name": "CIO 코리아",
-      "handle": "@CIO_KR",
-      "avatar_color": "#E51937",
-      "avatar_url": null
-    },
-    "content": "에이전틱 엔터프라이즈를 구축하려면…벤츠·존핸콕·에스티로더 사례로 본 7가지 과제",
-    "summary_ko": "블룸버그가 최근 HPE와 함께 개최한 ‘에이전틱 기업 구축’ 서밋에서는 기업의 에이전틱 AI 도입이 아직 초기 단계라는 점이 드러났다. 파일럿이나 적용 범위를 엄격히 제한한 활용 사례를 넘어선 기업은 드물었다. CIO들은 이 간극을 좁히려면 무엇보다 운영 모델을 바꿔야 한다고 봤다. 블룸버그 인텔리전스가 지난 9월 직원 5,000명 이상인 유럽과 미국 기업 100곳을 대상으로 토큰을 가장 많이 소비하는 용도를 물었다. 여러 단계의 작업을 에이전트가 수행하는 워크플로를 꼽은 응답은 9%에 그쳤다.",
-    "url": "https://www.cio.com/article/4253851/에이전틱-엔터프라이즈-구축-벤츠-존핸콕-에스티로.html",
-    "image": null,
-    "date": "2026-11-27T08:05:17.000Z",
     "likes": 0,
     "comments": 0
   }
