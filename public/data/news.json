@@ -1,5 +1,39 @@
 [
   {
+    "id": "hn-51086663",
+    "platform": "Hacker News",
+    "title": "SomebodyGPT – Humans Replace AI",
+    "author": {
+      "name": "djbonka",
+      "handle": "djbonka",
+      "avatar_color": "#FF6600"
+    },
+    "content": "SomebodyGPT – Humans Replace AI",
+    "summary_ko": "SomebodyGPT – 인간이 AI를 대체",
+    "url": "https://somebodygpt.com/",
+    "image": null,
+    "date": "2026-12-28T12:39:41Z",
+    "likes": 385,
+    "comments": 176
+  },
+  {
+    "id": "hn-51077249",
+    "platform": "Hacker News",
+    "title": "AI debt insurance cost surges to record level",
+    "author": {
+      "name": "cs702",
+      "handle": "cs702",
+      "avatar_color": "#FF6600"
+    },
+    "content": "AI debt insurance cost surges to record level",
+    "summary_ko": "AI 부채보험 비용 사상 최고치로 급등",
+    "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+    "image": null,
+    "date": "2026-12-27T19:28:49Z",
+    "likes": 236,
+    "comments": 165
+  },
+  {
     "id": "hn-51073598",
     "platform": "Hacker News",
     "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
@@ -13,8 +47,8 @@
     "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
     "image": null,
     "date": "2026-12-27T13:29:24Z",
-    "likes": 343,
-    "comments": 270
+    "likes": 433,
+    "comments": 341
   },
   {
     "id": "hn-51072023",
@@ -30,8 +64,8 @@
     "url": "https://www.nippon.com/en/articles/-/58275",
     "image": null,
     "date": "2026-12-27T09:16:39Z",
-    "likes": 499,
-    "comments": 248
+    "likes": 568,
+    "comments": 276
   },
   {
     "id": "hn-51062875",
@@ -217,7 +251,7 @@
     "summary_ko": "원시 NMR 스펙트럼을 정밀한 분자 구조로 변환",
     "url": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
     "image": null,
-    "date": "2026-12-23T15:21:10.000Z",
+    "date": "2026-12-23T15:21:00.000Z",
     "likes": 0,
     "comments": 0
   },
