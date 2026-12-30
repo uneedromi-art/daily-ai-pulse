@@ -1,5 +1,56 @@
 [
   {
+    "id": "hn-51102198",
+    "platform": "Hacker News",
+    "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+    "author": {
+      "name": "g0xA52A2A",
+      "handle": "g0xA52A2A",
+      "avatar_color": "#FF6600"
+    },
+    "content": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+    "summary_ko": "Sony는 사용자가 거부할 수 없는 AI 규칙으로 PlayStation 개인 정보 보호 정책을 업데이트했습니다.",
+    "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+    "image": null,
+    "date": "2026-12-29T11:37:46Z",
+    "likes": 693,
+    "comments": 392
+  },
+  {
+    "id": "hn-51098769",
+    "platform": "Hacker News",
+    "title": "Every \"rogue AI\" incident was prompted to go rogue",
+    "author": {
+      "name": "razorbeamz",
+      "handle": "razorbeamz",
+      "avatar_color": "#FF6600"
+    },
+    "content": "Every \"rogue AI\" incident was prompted to go rogue",
+    "summary_ko": "모든 \"불량 AI\" 사건은 불량으로 진행되도록 유도되었습니다.",
+    "url": "https://emeraldbook.org/news/dec-2526-2/",
+    "image": null,
+    "date": "2026-12-29T04:13:21Z",
+    "likes": 459,
+    "comments": 234
+  },
+  {
+    "id": "hn-51091536",
+    "platform": "Hacker News",
+    "title": "Mistral AI discloses breach, asks users to rotate credentials",
+    "author": {
+      "name": "pluc",
+      "handle": "pluc",
+      "avatar_color": "#FF6600"
+    },
+    "content": "Mistral AI discloses breach, asks users to rotate credentials",
+    "summary_ko": "Mistral AI는 위반 사항을 공개하고 사용자에게 자격 증명 교체를 요청합니다.",
+    "url": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+    "image": null,
+    "date": "2026-12-28T18:06:20Z",
+    "likes": 168,
+    "comments": 27
+  },
+  {
     "id": "hn-51086663",
     "platform": "Hacker News",
     "title": "SomebodyGPT – Humans Replace AI",
@@ -13,8 +64,8 @@
     "url": "https://somebodygpt.com/",
     "image": null,
     "date": "2026-12-28T12:39:41Z",
-    "likes": 385,
-    "comments": 176
+    "likes": 398,
+    "comments": 181
   },
   {
     "id": "hn-51077249",
@@ -3520,24 +3571,6 @@
     "url": "https://www.cio.com/article/4254274/gpt-6-2-한도-최대-40-더-빨리-소진-기업-ai-예산에-초과-사용료.html",
     "image": null,
     "date": "2026-11-30T01:55:26.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-    "platform": "OpenAI",
-    "title": "People must remain in control of the future",
-    "author": {
-      "name": "OpenAI News",
-      "handle": "@OpenAI",
-      "avatar_color": "#10A37F",
-      "avatar_url": null
-    },
-    "content": "Open AI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
-    "summary_ko": "Open AI는 AI의 능력이 향상됨에 따라 사람들이 통제권을 유지할 수 있도록 공유 AI 안전 표준의 출발점을 제안합니다.",
-    "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-    "image": null,
-    "date": "2026-11-30T00:00:00.000Z",
     "likes": 0,
     "comments": 0
   }
