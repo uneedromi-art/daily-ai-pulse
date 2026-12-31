@@ -1,5 +1,96 @@
 [
   {
+    "id": "hn-51121955",
+    "platform": "Hacker News",
+    "title": "SpaceX used Anthropic AI to train Grok",
+    "author": {
+      "name": "mraniki",
+      "handle": "mraniki",
+      "avatar_color": "#FF6600"
+    },
+    "content": "SpaceX used Anthropic AI to train Grok",
+    "summary_ko": "SpaceX는 Anthropic AI를 사용하여 Grok을 훈련했습니다.",
+    "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+    "image": null,
+    "date": "2026-12-30T18:09:34Z",
+    "likes": 449,
+    "comments": 382
+  },
+  {
+    "id": "hn-51120884",
+    "platform": "Hacker News",
+    "title": "How LLMs work, an intuitive and visual guide",
+    "author": {
+      "name": "jonathanhuang",
+      "handle": "jonathanhuang",
+      "avatar_color": "#FF6600"
+    },
+    "content": "How LLMs work, an intuitive and visual guide",
+    "summary_ko": "LLM 작동 방식, 직관적이고 시각적인 가이드",
+    "url": "https://www.jonathanlhuang.com/llms/",
+    "image": null,
+    "date": "2026-12-30T16:38:29Z",
+    "likes": 727,
+    "comments": 162
+  },
+  {
+    "id": "https://www.cio.com/article/4265590/성과와-안전-담당-조직-분리해야업계-전문가.html",
+    "platform": "CIO",
+    "title": "“성과와 안전 담당 조직 분리해야”…업계 전문가가 제안하는 AI 에이전트 관리법",
+    "lang": "ko",
+    "author": {
+      "name": "CIO 코리아",
+      "handle": "@CIO_KR",
+      "avatar_color": "#E51937",
+      "avatar_url": null
+    },
+    "content": "“성과와 안전 담당 조직 분리해야”…업계 전문가가 제안하는 AI 에이전트 관리법",
+    "summary_ko": "지난 12월 16일 서울 강남구 섬유센터에서 열린 ‘AXYZ 얼라이언스 서밋 2026’에서는 ‘엔터프라이즈 AI의 운영관리: 보안, 통제, 거버넌스’를 주제로 전문가들의 패널 토론이 진행됐다. AXYZ 얼라이언스 서밋은 기업의 AI 전환(AX)을 지원하는 국내 전기업 9개사가 모여 만든 AXYZ 얼라이언스가 주최한 행사다. 관련기사 : “CEO 대시보드부터 만들지 마라”…팔란티어가 말하는 AX 성공의 6가지 조건 이날 토론은 기업의 AI 전환 컨설팅과 교육을 제공하는 조슈아앤컴퍼니의 김승권 대표가 진행했다.",
+    "url": "https://www.cio.com/article/4265590/성과와-안전-담당-조직-분리해야업계-전문가.html",
+    "image": null,
+    "date": "2026-12-30T06:45:56.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "https://www.cio.com/article/4265599/주문-6300만-건-증발에-데이터베이스-삭제까지-ai-사고-사.html",
+    "platform": "CIO",
+    "title": "주문 6,300만 건 증발에 데이터베이스 삭제까지…AI 사고 사례 8가지",
+    "lang": "ko",
+    "author": {
+      "name": "CIO 코리아",
+      "handle": "@CIO_KR",
+      "avatar_color": "#E51937",
+      "avatar_url": null
+    },
+    "content": "주문 6,300만 건 증발에 데이터베이스 삭제까지…AI 사고 사례 8가지",
+    "summary_ko": "약 10년 전 영국 경제지 이코노미스트는 세계에서 가장 가치 있는 자원이 석유에서 데이터로 바뀌었다고 선언했다. 이후 이 말은 수없이 인용됐다. 산업을 막론하고 기업과 기관은 데이터와 분석 기술에 막대한 자금을 투자해 왔으며, 지금도 투자를 이어가고 있다. 하지만 석유와 마찬가지로 데이터와 분석 기술에도 어두운 이면이 있다. 머신러닝 알고리즘을 기반으로 의사결정을 내리고 실행에 옮기면 경쟁 우위를 확보할 수 있다. 하지만 실수가 발생하면 평판이 훼손되거나 매출이 감소할 수 있으며, 심지어 인명 피해로 이어질 수도 있다.",
+    "url": "https://www.cio.com/article/4265599/주문-6300만-건-증발에-데이터베이스-삭제까지-ai-사고-사.html",
+    "image": null,
+    "date": "2026-12-30T06:16:58.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
+    "id": "https://www.cio.com/article/4265591/칼럼-ai는-빌리되-의사결정은-소유하라.html",
+    "platform": "CIO",
+    "title": "칼럼 | AI는 빌리되, 의사결정은 소유하라",
+    "lang": "ko",
+    "author": {
+      "name": "CIO 코리아",
+      "handle": "@CIO_KR",
+      "avatar_color": "#E51937",
+      "avatar_url": null
+    },
+    "content": "칼럼 | AI는 빌리되, 의사결정은 소유하라",
+    "summary_ko": "AI 에이전트를 도입한 지 1년여 만에 플랫폼을 교체하기로 한 기업을 떠올려 보자. 계약서에는 데이터와 지식재산권이 해당 기업에 귀속된다고 명시돼 있다. 이에 마이그레이션 담당팀은 이전 작업이 대부분 실무적인 절차에 그칠 것으로 예상한다. 그러다 실제로 무엇을 가져갈 수 있는지 목록을 작성하기 시작한다. 원본 데이터는 별다른 어려움 없이 내보낼 수 있다. 에이전트에 내린 지침도 구성 파일 형태로 추출할 수 있다. 하지만 에이전트가 특정 결정을 내린 이유를 담은 이력은 업체의 로깅 계층에 저장돼 있다.",
+    "url": "https://www.cio.com/article/4265591/칼럼-ai는-빌리되-의사결정은-소유하라.html",
+    "image": null,
+    "date": "2026-12-30T05:54:16.000Z",
+    "likes": 0,
+    "comments": 0
+  },
+  {
     "id": "hn-51102198",
     "platform": "Hacker News",
     "title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
@@ -13,8 +104,8 @@
     "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
     "image": null,
     "date": "2026-12-29T11:37:46Z",
-    "likes": 693,
-    "comments": 392
+    "likes": 721,
+    "comments": 423
   },
   {
     "id": "hn-51098769",
@@ -30,8 +121,8 @@
     "url": "https://emeraldbook.org/news/dec-2526-2/",
     "image": null,
     "date": "2026-12-29T04:13:21Z",
-    "likes": 459,
-    "comments": 234
+    "likes": 474,
+    "comments": 243
   },
   {
     "id": "hn-51091536",
@@ -3442,135 +3533,6 @@
     "url": "https://openai.com/index/openai-aws-reinvent-2026",
     "image": null,
     "date": "2026-12-01T16:30:00.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-    "platform": "Hugging Face",
-    "title": "State of Open Source on Hugging Face: Fall 2026",
-    "author": {
-      "name": "Hugging Face Blog",
-      "handle": "@huggingface",
-      "avatar_color": "#FFD21E",
-      "avatar_url": null
-    },
-    "content": "State of Open Source on Hugging Face: Fall 2026",
-    "summary_ko": "Hugging Face 오픈소스 현황: 2026년 가을",
-    "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-    "image": null,
-    "date": "2026-11-30T22:15:02.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/",
-    "platform": "Google",
-    "title": "Bringing climate risk into focus with GenFocal",
-    "author": {
-      "name": "Google Research",
-      "handle": "@GoogleAI",
-      "avatar_color": "#4285F4",
-      "avatar_url": null
-    },
-    "content": "Climate & Sustainability",
-    "summary_ko": "Gen Focal을 통해 기후 위험에 초점을 맞추다",
-    "url": "https://research.google/blog/bringing-climate-risk-into-focus-with-genfocal/",
-    "image": null,
-    "date": "2026-11-30T19:25:53.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://huggingface.co/blog/allenai/olmicro",
-    "platform": "Hugging Face",
-    "title": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-    "author": {
-      "name": "Hugging Face Blog",
-      "handle": "@huggingface",
-      "avatar_color": "#FFD21E",
-      "avatar_url": null
-    },
-    "content": "Introducing Olmicro: Small, efficient hybrid models built in the open",
-    "summary_ko": "Olmicro 소개: 개방형 환경에 구축된 작고 효율적인 하이브리드 모델",
-    "url": "https://huggingface.co/blog/allenai/olmicro",
-    "image": null,
-    "date": "2026-11-30T16:17:39.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://openai.com/business/customer-stories/netomi-2026",
-    "platform": "OpenAI",
-    "title": "Netomi unlocks the agentic web for the enterprise",
-    "author": {
-      "name": "OpenAI News",
-      "handle": "@OpenAI",
-      "avatar_color": "#10A37F",
-      "avatar_url": null
-    },
-    "content": "Netomi’s Agentic Digital Experience Studio uses Open AI’s frontier intelligence to shape a brand’s digital world as each customer explores it.",
-    "summary_ko": "Netomi의 Agentic Digital Experience Studio는 Open AI의 최첨단 인텔리전스를 사용하여 각 고객이 탐색할 때 브랜드의 디지털 세계를 형성합니다.",
-    "url": "https://openai.com/business/customer-stories/netomi-2026",
-    "image": null,
-    "date": "2026-11-30T08:00:00.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.cio.com/article/4254285/ai로-코딩-시간은-줄었는데-외주비는-그대로-견적서의.html",
-    "platform": "CIO",
-    "title": "칼럼 | AI로 코딩 시간은 줄었는데 외주비는 그대로? 견적서의 검토·검증 비용부터 보라",
-    "lang": "ko",
-    "author": {
-      "name": "CIO 코리아",
-      "handle": "@CIO_KR",
-      "avatar_color": "#E51937",
-      "avatar_url": null
-    },
-    "content": "칼럼 | AI로 코딩 시간은 줄었는데 외주비는 그대로? 견적서의 검토·검증 비용부터 보라",
-    "summary_ko": "생성형 AI는 기업의 소프트웨어 개발에 대한 기대를 근본적으로 바꿨다. AI 코딩 도구 덕분에 코드를 훨씬 빠르게 작성할 수 있게 되면서, 많은 IT 리더는 외주 개발 비용도 크게 떨어질 것이라고 기대한다. 하지만 개발 파트너가 보내온 월별 청구서를 보면 이야기가 다르다. 코드를 짜는 속도는 크게 빨라졌는데 비용은 제자리다. 이 차이만으로 계약 조건이 잘못됐거나 비용이 부풀려졌다고 판단하기는 어렵다. 소프트웨어 엔지니어링에서 시간과 비용이 드는 일이 달라졌기 때문이다. 코드를 작성하는 데 들던 시간과 비용이 코드를 검토하고 관리하는 데로 옮겨갔다.",
-    "url": "https://www.cio.com/article/4254285/ai로-코딩-시간은-줄었는데-외주비는-그대로-견적서의.html",
-    "image": null,
-    "date": "2026-11-30T02:06:52.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.cio.com/article/4254278/sap-2년-만에-1만-명-감원-검토-cio가-주목해야-할-이유.html",
-    "platform": "CIO",
-    "title": "SAP, 2년 만에 1만 명 감원 검토…CIO가 주목해야 할 이유",
-    "lang": "ko",
-    "author": {
-      "name": "CIO 코리아",
-      "handle": "@CIO_KR",
-      "avatar_color": "#E51937",
-      "avatar_url": null
-    },
-    "content": "SAP, 2년 만에 1만 명 감원 검토…CIO가 주목해야 할 이유",
-    "summary_ko": "2024년 SAP가 약 1만 개 직무를 대상으로 구조조정을 단행했을 때 경영진은 클라우드 컴퓨팅과 AI에 대비하기 위한 인력 재편이라고 설명했다. 2년 뒤 SAP가 다시 1만 개 일자리를 줄이는 방안을 검토 중이라는 보도가 나왔다. 이번에는 구조조정의 배경이 달라 보인다. 애널리스트들은 이번 구조조정 검토에 AI가 장기적으로 필요한 인력 자체를 줄일 수 있다는 기술 기업들의 인식이 반영됐다고 분석했다.",
-    "url": "https://www.cio.com/article/4254278/sap-2년-만에-1만-명-감원-검토-cio가-주목해야-할-이유.html",
-    "image": null,
-    "date": "2026-11-30T01:56:35.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.cio.com/article/4254274/gpt-6-2-한도-최대-40-더-빨리-소진-기업-ai-예산에-초과-사용료.html",
-    "platform": "CIO",
-    "title": "GPT-6.2 한도 최대 40% 더 빨리 소진…기업 AI 예산에 ‘초과 사용료’ 변수",
-    "lang": "ko",
-    "author": {
-      "name": "CIO 코리아",
-      "handle": "@CIO_KR",
-      "avatar_color": "#E51937",
-      "avatar_url": null
-    },
-    "content": "GPT-6.2 한도 최대 40% 더 빨리 소진…기업 AI 예산에 ‘초과 사용료’ 변수",
-    "summary_ko": "오픈AI가 GPT-6. 2 아스트라(Astra)와 솔(Sol)의 사용량을 실제보다 적게 집계한 과금 오류를 수정했다. 오픈AI는 이제 같은 작업을 처리해도 구독 요금제에서 제공하는 사용량이 더 많이 차감돼 한도에 최대 40% 더 빨리 도달할 수 있다고 밝혔다. 오픈AI에서 챗GPT와 코덱스를 담당하는 티보 소티오에 따르면 이번 수정은 두 모델 사용자 대부분에게 영향을 미친다. 소티오는 X에 올린 글에서 아스트라 사용자는 지난주보다 40%, 솔 사용자는 25% 더 빨리 요금제 한도에 도달할 것이라고 설명했다. 소티오는 “GPT-6.",
-    "url": "https://www.cio.com/article/4254274/gpt-6-2-한도-최대-40-더-빨리-소진-기업-ai-예산에-초과-사용료.html",
-    "image": null,
-    "date": "2026-11-30T01:55:26.000Z",
     "likes": 0,
     "comments": 0
   }
