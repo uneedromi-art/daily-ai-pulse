@@ -1,5 +1,56 @@
 [
   {
+    "id": "hn-51147905",
+    "platform": "Hacker News",
+    "title": "The frustrations of Show HN in the AI age",
+    "author": {
+      "name": "tjansen",
+      "handle": "tjansen",
+      "avatar_color": "#FF6600"
+    },
+    "content": "The frustrations of Show HN in the AI age",
+    "summary_ko": "AI 시대 쇼HN의 좌절",
+    "url": "https://timjansen.id/p/feed/post/21",
+    "image": null,
+    "date": "2027-01-01T15:42:20Z",
+    "likes": 293,
+    "comments": 183
+  },
+  {
+    "id": "hn-51147543",
+    "platform": "Hacker News",
+    "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+    "author": {
+      "name": "kordlessagain",
+      "handle": "kordlessagain",
+      "avatar_color": "#FF6600"
+    },
+    "content": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+    "summary_ko": "AI에 대한 실리콘밸리의 집착은 종교와 많이 닮았다(2024)",
+    "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+    "image": null,
+    "date": "2027-01-01T15:04:49Z",
+    "likes": 434,
+    "comments": 387
+  },
+  {
+    "id": "hn-51146328",
+    "platform": "Hacker News",
+    "title": "Ask HN: What career will you switch to when AI replaces developers?",
+    "author": {
+      "name": "DGAP",
+      "handle": "DGAP",
+      "avatar_color": "#FF6600"
+    },
+    "content": "Ask HN: What career will you switch to when AI replaces developers?",
+    "summary_ko": "HN에게 물어보세요: AI가 개발자를 대체하면 어떤 직업으로 전환하시겠습니까?",
+    "url": "https://news.ycombinator.com/item?id=51146328",
+    "image": null,
+    "date": "2027-01-01T13:04:49Z",
+    "likes": 413,
+    "comments": 864
+  },
+  {
     "id": "hn-51130327",
     "platform": "Hacker News",
     "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
@@ -13,8 +64,26 @@
     "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
     "image": null,
     "date": "2026-12-31T09:16:33Z",
-    "likes": 494,
-    "comments": 509
+    "likes": 529,
+    "comments": 548
+  },
+  {
+    "id": "https://huggingface.co/blog/agentic-resource-discovery",
+    "platform": "Hugging Face",
+    "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+    "author": {
+      "name": "Hugging Face Blog",
+      "handle": "@huggingface",
+      "avatar_color": "#FFD21E",
+      "avatar_url": null
+    },
+    "content": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+    "summary_ko": "Agentic Resource Discovery 1.0 및 Banyan: 에이전트를 세계의 공개 데이터에 연결.",
+    "url": "https://huggingface.co/blog/agentic-resource-discovery",
+    "image": null,
+    "date": "2026-12-31T00:00:00.000Z",
+    "likes": 0,
+    "comments": 0
   },
   {
     "id": "hn-51121955",
@@ -121,24 +190,6 @@
     "url": "https://www.cio.com/article/4265591/칼럼-ai는-빌리되-의사결정은-소유하라.html",
     "image": null,
     "date": "2026-12-30T05:54:16.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://huggingface.co/blog/agentic-resource-discovery",
-    "platform": "Hugging Face",
-    "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-    "author": {
-      "name": "Hugging Face Blog",
-      "handle": "@huggingface",
-      "avatar_color": "#FFD21E",
-      "avatar_url": null
-    },
-    "content": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-    "summary_ko": "Agentic Resource Discovery 1.0 및 Banyan: 에이전트를 세계의 공개 데이터에 연결.",
-    "url": "https://huggingface.co/blog/agentic-resource-discovery",
-    "image": null,
-    "date": "2026-12-30T00:00:00.000Z",
     "likes": 0,
     "comments": 0
   },
@@ -3316,222 +3367,5 @@
     "date": "2026-12-03T05:01:31.000Z",
     "likes": 0,
     "comments": 0
-  },
-  {
-    "id": "hn-50736464",
-    "platform": "Hacker News",
-    "title": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-    "author": {
-      "name": "cpach",
-      "handle": "cpach",
-      "avatar_color": "#FF6600"
-    },
-    "content": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth",
-    "summary_ko": "Post Quantum WireGuard, WireGuard v2, 진행 중인 AI 발견 등.",
-    "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-    "image": null,
-    "date": "2026-12-02T21:26:00Z",
-    "likes": 988,
-    "comments": 231
-  },
-  {
-    "id": "hn-50735572",
-    "platform": "Hacker News",
-    "title": "Anthropic and OpenAI should release their secret internal models",
-    "author": {
-      "name": "jekude",
-      "handle": "jekude",
-      "avatar_color": "#FF6600"
-    },
-    "content": "Anthropic and OpenAI should release their secret internal models",
-    "summary_ko": "Anthropic과 OpenAI는 비밀 내부 모델을 공개해야 합니다",
-    "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
-    "image": null,
-    "date": "2026-12-02T20:28:54Z",
-    "likes": 868,
-    "comments": 559
-  },
-  {
-    "id": "https://openai.com/index/the-demand-for-frontier-intelligence",
-    "platform": "OpenAI",
-    "title": "The demand for frontier intelligence",
-    "author": {
-      "name": "OpenAI News",
-      "handle": "@OpenAI",
-      "avatar_color": "#10A37F",
-      "avatar_url": null
-    },
-    "content": "Open AI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
-    "summary_ko": "Open AI 경제 연구에서는 프론티어 추론 모델의 비즈니스 사용이 어떻게 증가하고 역할과 기능에 따라 사용량이 어떻게 달라지는지 조사합니다.",
-    "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
-    "image": null,
-    "date": "2026-12-02T20:00:00.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://huggingface.co/blog/allenai/molmoweb2",
-    "platform": "Hugging Face",
-    "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-    "author": {
-      "name": "Hugging Face Blog",
-      "handle": "@huggingface",
-      "avatar_color": "#FFD21E",
-      "avatar_url": null
-    },
-    "content": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
-    "summary_ko": "Molmo Web 2 소개: 강화 학습을 통해 개방형 시각적 웹 에이전트 발전",
-    "url": "https://huggingface.co/blog/allenai/molmoweb2",
-    "image": null,
-    "date": "2026-12-02T15:59:23.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-    "platform": "Hugging Face",
-    "title": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-    "author": {
-      "name": "Hugging Face Blog",
-      "handle": "@huggingface",
-      "avatar_color": "#FFD21E",
-      "avatar_url": null
-    },
-    "content": "EVA-Bench Goes Multilingual: What English Scores Don't Tell You",
-    "summary_ko": "EVA-Bench의 다국어 지원: 영어 점수가 알려주지 않는 것",
-    "url": "https://huggingface.co/blog/ServiceNow-AI/eva-bench-goes-multilingual",
-    "image": null,
-    "date": "2026-12-02T15:06:47.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "hn-50729515",
-    "platform": "Hacker News",
-    "title": "Objections to \"AI\"",
-    "author": {
-      "name": "speckx",
-      "handle": "speckx",
-      "avatar_color": "#FF6600"
-    },
-    "content": "Objections to \"AI\"",
-    "summary_ko": "\"AI\"에 대한 반대",
-    "url": "https://eugenrochko.com/robots",
-    "image": null,
-    "date": "2026-12-02T14:34:39Z",
-    "likes": 489,
-    "comments": 714
-  },
-  {
-    "id": "https://www.cio.com/article/4255552/지켜야-할-자산부터-파악하라김승주-교수가-짚은-ai.html",
-    "platform": "CIO",
-    "title": "지켜야 할 자산부터 파악하라…김승주 교수가 짚은 AI 시대 보안의 기본 3가지",
-    "lang": "ko",
-    "author": {
-      "name": "CIO 코리아",
-      "handle": "@CIO_KR",
-      "avatar_color": "#E51937",
-      "avatar_url": null
-    },
-    "content": "지켜야 할 자산부터 파악하라…김승주 교수가 짚은 AI 시대 보안의 기본 3가지",
-    "summary_ko": "김 교수는 2일 서울에서 열린 ‘2026 ACDC(AI Cyber Defense Contest·AI)’에서 ‘AI 해킹 시대에 기본이 중요해지는 이유’를 주제로 발표했다. 이번 행사는 과학기술정보통신부가 주최하고 한국인터넷진흥원(KISA)과 한국정보보호산업협회(KISIA)가 공동 주관했다. 고려대에서 CIO와 CISO 역할을 맡고 있는 그는 “출근하면 매일 하는 일이 업데이트다”라고 말했다. 취약점이 한꺼번에 쏟아지면 패치를 만드는 데도, 패치가 제대로 작동하는지 시험하는 데도 시간이 부족하다는 설명이다.",
-    "url": "https://www.cio.com/article/4255552/지켜야-할-자산부터-파악하라김승주-교수가-짚은-ai.html",
-    "image": null,
-    "date": "2026-12-02T06:07:00.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.cio.com/article/4255535/너도나도-ai-에이전트-플랫폼-출시-cio는-몇-개까지-허용.html",
-    "platform": "CIO",
-    "title": "너도나도 AI 에이전트 플랫폼 출시…CIO는 몇 개까지 허용해야 할까",
-    "lang": "ko",
-    "author": {
-      "name": "CIO 코리아",
-      "handle": "@CIO_KR",
-      "avatar_color": "#E51937",
-      "avatar_url": null
-    },
-    "content": "너도나도 AI 에이전트 플랫폼 출시…CIO는 몇 개까지 허용해야 할까",
-    "summary_ko": "AI 에이전트 도입이 본격화하면서 에이전틱 플랫폼 시장의 주도권 경쟁도 치열해질 전망이다. 대형 IT 업체와 수십 곳의 중소 업체가 시장에서 입지를 확보하기 위해 경쟁하고 있다. 업계에서는 에이전틱 AI를 둘러싼 공급업체 생태계가 복잡하게 형성되고 있다고 본다. 구글, 마이크로소프트, 앤트로픽, 오픈AI 등 대형 IT 업체들이 저마다 CIO의 선택을 받으려 하지만, 당분간 한두 곳이 뚜렷한 선두로 떠오르기는 어려워 보인다.",
-    "url": "https://www.cio.com/article/4255535/너도나도-ai-에이전트-플랫폼-출시-cio는-몇-개까지-허용.html",
-    "image": null,
-    "date": "2026-12-02T03:58:17.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.cio.com/article/4255543/쓰지-마라-승인받아라-현장에서-외면받는-ai-정책의-공.html",
-    "platform": "CIO",
-    "title": "“쓰지 마라, 승인받아라”…현장에서 외면받는 AI 정책의 공통점",
-    "lang": "ko",
-    "author": {
-      "name": "CIO 코리아",
-      "handle": "@CIO_KR",
-      "avatar_color": "#E51937",
-      "avatar_url": null
-    },
-    "content": "“쓰지 마라, 승인받아라”…현장에서 외면받는 AI 정책의 공통점",
-    "summary_ko": "올여름 EY는 매출 10억 달러가 넘는 미국 상장사의 AI 부문 고위 의사결정권자 202명을 조사했다. 응답자의 98%는 공식 AI 거버넌스 절차를 갖추고 있다고 답했다. 하지만 도입이 시급했을 때 이 절차를 건너뛴 응답자도 절반 가까이 됐다. 문제는 회사에 규정이 있다는 사실을 보여주기 위해 정책을 만들면서, 정작 그 규정을 지키며 어떻게 일할 수 있는지는 알려주지 않을 때 시작된다. 업무는 계속된다. 다만 회사가 파악하지 못하는 곳에서, 합의한 적도 없는 조건으로 진행된다. 다른 곳에 넘겼다고 여긴 책임도 여전히 회사에 남는다.",
-    "url": "https://www.cio.com/article/4255543/쓰지-마라-승인받아라-현장에서-외면받는-ai-정책의-공.html",
-    "image": null,
-    "date": "2026-12-02T03:57:06.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.cio.com/article/4255538/ai-에이전트의-집요함을-역이용하는-보안팀-가짜-취약.html",
-    "platform": "CIO",
-    "title": "AI 에이전트의 집요함을 역이용하는 보안팀…가짜 취약점으로 공격을 늦춘다",
-    "lang": "ko",
-    "author": {
-      "name": "CIO 코리아",
-      "handle": "@CIO_KR",
-      "avatar_color": "#E51937",
-      "avatar_url": null
-    },
-    "content": "AI 에이전트의 집요함을 역이용하는 보안팀…가짜 취약점으로 공격을 늦춘다",
-    "summary_ko": "AI 시대에 접어들면서 사이버 기만 기술이 빠르게 달라지고 있다. 보안팀은 새로운 도구와 기법을 활용해 내외부에서 위협이 되는 AI 에이전트를 탐지하고 함정으로 유인할 수 있게 됐다. AI가 등장하기 전에도 보안팀은 가짜 IT 자산을 미끼로 공격자를 디지털 함정에 빠뜨리는 사이버 기만 기술을 써왔다. 다만 정교한 기만 환경을 구축하려면 비용 부담이 컸다. 복잡한 허니팟이나 그 밖의 기만 작전에 값비싼 디지털·물리 인프라를 따로 할당하거나 ‘희생’할 여력이 있는 대형 기관과 정부가 주로 도입했다.",
-    "url": "https://www.cio.com/article/4255538/ai-에이전트의-집요함을-역이용하는-보안팀-가짜-취약.html",
-    "image": null,
-    "date": "2026-12-02T03:43:07.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "https://www.cio.com/article/4255529/ai-서비스가-멈춰도-업무는-계속되는가-cio가-준비할-플.html",
-    "platform": "CIO",
-    "title": "칼럼 | AI 서비스가 멈춰도 업무는 계속되는가…CIO가 준비할 ‘플랜 B’",
-    "lang": "ko",
-    "author": {
-      "name": "CIO 코리아",
-      "handle": "@CIO_KR",
-      "avatar_color": "#E51937",
-      "avatar_url": null
-    },
-    "content": "칼럼 | AI 서비스가 멈춰도 업무는 계속되는가…CIO가 준비할 ‘플랜 B’",
-    "summary_ko": "필자는 얼마 전 CIO. com에 기고한 칼럼를 계기로 동료들과 여러 이야기를 나눴다. 대화는 대부분 한 가지 질문으로 돌아왔다. 기업은 앞으로 AI를 어떻게 쓸지 얼마나 스스로 결정할 수 있을까? 그러던 중 지난주 일이 터졌다. 11월 12일 마이크로소프트에서 장애가 발생해 70개국 이상에서 아웃룩, 팀즈, 코파일럿을 사용할 수 없었다. 이튿날 미국 연방항공청(FAA)은 전국 항공편의 이륙을 4시간 넘게 중단시켰다. 워크데이에서도 장애가 발생해 여러 고객사가 거의 하루 동안 인사·급여 시스템을 쓰지 못했다.",
-    "url": "https://www.cio.com/article/4255529/ai-서비스가-멈춰도-업무는-계속되는가-cio가-준비할-플.html",
-    "image": null,
-    "date": "2026-12-02T03:31:32.000Z",
-    "likes": 0,
-    "comments": 0
-  },
-  {
-    "id": "hn-50724017",
-    "platform": "Hacker News",
-    "title": "Code-driven AI illustrations are more useful than images from image models",
-    "author": {
-      "name": "gmays",
-      "handle": "gmays",
-      "avatar_color": "#FF6600"
-    },
-    "content": "Code-driven AI illustrations are more useful than images from image models",
-    "summary_ko": "코드 기반 AI 일러스트레이션은 이미지 모델의 이미지보다 더 유용합니다.",
-    "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-    "image": null,
-    "date": "2026-12-02T01:56:11Z",
-    "likes": 443,
-    "comments": 196
   }
 ]
